@@ -1,8 +1,10 @@
 ### HUMAN RESOURCES INFORMATION SYSTEM
 
-24. Organization and talents management
-25. Hiring management
-26. Performance management
-27. Leave and attendance
-28. [Payroll management](https://github.com/inteacc/erphelp/wiki/Payroll-management)
-29. Learning & development
+1. Organization and talents management
+2. Hiring management
+3. Performance management
+4. Leave and attendance
+5. Loan management
+6. [Payroll management](https://github.com/inteacc/erphelp/wiki/Payroll-management)
+7. Learning & development
+8. Funds management
