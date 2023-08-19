@@ -1,0 +1,94 @@
+# Leave and attendance
+
+## Leave application
+
+
+## Outstation duty application
+
+
+## Daily attendance summary
+
+
+## Master data
+
+### Leave type
+The leave profile allows you to define various types of leaves applicable in your organization, such as vacation leave, sick leave, maternity/paternity leave, and more. 
+<img width="691" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/f34e6991-86bb-4a42-a303-fb3a4de4b3fc">
+
+
+### Leave profile
+Within the leave profile, each leave type can have specific rules and settings associated with it.
+Each employee is assigned a leave profile in the employee profile.
+
+<img width="1044" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c4605865-3811-4972-b963-c25dc1c60141">
+
+
+As you notice in the screen-shot above, one leave profile generally holder many leave types where you can configure each leave type for the leave profile. If the leave policy varies from one group of employees to different group, you may consider more than one leave profiles to fit requirements.
+
+To Create or modify the details configuration of a leave type, click on create or edit button that will bring the following screen to maintain the leave type withing the leave profile.
+
+<img width="1197" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/463295c4-4553-448c-b356-9b513a28c204">
+
+Select the leave type and the characteristics of the leave type you want to configure with.
+Here, let's discuss what those fields mean.
+
+01. **Limit vary by service length**:
+If you select this option you will notice a table appeared in the bottom area of the screen and will go away if unselected.
+When checked, select different scales of service length and related leave days entitled. If selected, the system will automatically calculate the leave days entitled based on this config and the service length of the employee.
+
+02. **Leave entitle period**:
+* Yearly - the day's calculation is based on a fixed number or days of a scaled number of days as the case may be
+* Job tenure - fixed for the lifetime of employment in the company. Any days used earlier are deducted from the entitlement of the employee.  
+* Depends on events - The leave is entitled only when any predefined events occur. If this option is checked, the #3, 4 & 5 will be relevant in defining the leave entitlement days limit and dependency.
+
+
+03. **Event limit applicable**:
+If checked, this will mean that the leave type is used only specific events occur. To further define the entitlement rules of the leave type, you will find two additional fields (#04 & 05) as described below.
+
+04. **Event limit** - This defines the maximum number of days of leave entitled per such event.
+05. **Max number of events** - This defines the maximum number of events allowed for calculating the entitled number of leave days
+
+06. **Leave without pay**: 
+If the leave type is configured by checking this option, the payroll system will automatically deduct the salary for the days like this taken off by the employee.
+
+07. **Can carry forward**: 
+This confirms whether the leave type can be carried forward from one year to the next.
+
+08. **Limit calc type**: 
+Defines how the carry forward days limit will be calculated. Here are those options #09 and : 
+* Max days - maximum fixed number of days that the system will automatically carry forward to the next leave year
+* Percentage of balance - % defined (#9 below) is applied to calculate the max and then applied.
+
+09. **Carry forward limit**: 
+This field is used for % or fixed days limit as to be defined in #8 above. This defines # of days that can be carried forward out of the current year's entitlement.
+10. Carry forward overall limit: This indicates overall, from current and previous years' days, how many days can be carried forward. 
+
+11. **Consec days limit applicable**: 
+This defines that, if selected, when the leave days in one occurrence exceed the pre-defined number
+ of days leave then it defines if there are any deductions. If this option is selected, a field "consec days limit" will appear where you set the limit.
+
+<img width="881" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/044ccdc6-2d03-4764-aca2-ea52c969da8d">
+
+The enforcement rules are:
+* Restrict
+* Enforce the document attached
+* Confirm the document sent
+
+When "Restrict" is selected, if the leave application is for more than the set limit here, the system will not allow the applicant to submit the leave application
+
+When "Enforce document attached" option is selected, the leave application system will not allow save/submit until the document is attached to the leave application as required.
+
+When "confirm document sent" option is selected, the leave application systems will need the user to confirm that s/he has sent the relevant documents to the appropriate person (e.g. HR)
+
+12. **Count holidays in WE range**: 
+If checked, any weekend falling within the range of leave applied for will be counted as leave days. If not checked, it will be considered as the weekend. 
+
+13. Prorate first year entitlement
+14. Min job length month:
+15. Min job length app day:
+16. Number of days per period: Number of days entitled for leave, if not defined in the table.
+
+17. Encash in empl - If checked, this will allow encashment of the leave balance
+18. Encash in final settlement - if checked, this will allow the system automatically calculate encashment of the leave days balance 
+19. Leave entitle adjustable: This will allow the authorized person to adjust the entitlement days as a special case. 
+
