@@ -1,0 +1,134 @@
+# Payroll management
+
+## SALARY - PAYSCALE employees
+Through this process, the salary is generated for the employees with the payscale defined. 
+
+Selection screen
+
+<img width="1631" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/2dceebdf-aa94-4348-b37b-b6b2f71be45d">
+
+### Create Salary payscale
+As a prerequisite for the first time, complete the configuration including the [Allowance rates](https://github.com/inteacc/erphelp/wiki/Payroll-management#allowance-rates). Once the allowance rates are defined, you don't need to define it every month as it is a common configuration, reused perpetually. 
+
+When you create a salary, the initial screen above will appear unfiled except it will be filled in by the default company of the user. In order to proceed, select the company code and operating location. The system will automatically populate the start and end date of the payroll. This is possible since the Inteacc payroll system knows as the last date the salary was paid. Therefore, you will find the "Date from" and "Date to" fields are read-only.
+
+### Pay period type
+Salary can be processed for the full month or fractions of it.
+
+<img width="366" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/8349b0dd-2374-4d54-8919-76eb03aba6fb">
+
+Based on what you select, the "Date to" is automatically updated.
+
+In case you process a faction of a month's salary, the next salary will take the "Date to"  plus 1 as "Date from" automatically, you don't have to worry about when as the last salary is processed.
+
+### Bonus only
+This indicates the processed salary includes only bonuses, not any salary of the employees. When this option is selected, selection of bonus order will be mandatory.
+
+### Bonus order: Company
+A salary can be only for a bonus or it can also be a salary + bonus. Before a bonus is processed, a bonus order needs to be created.
+
+### Other info:
+<img width="1418" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/e7a90eaf-2974-4ccf-a91f-f9e3a5bea152">
+
+Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
+
+## PROCESS SALARY
+After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
+
+<img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
+
+Select the "Salary payscale" by clicking on the checkbox on the left column, you will find all available option buttons are activated.
+ 
+<img width="170" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/befdb8d8-9fe4-4c53-a58c-ce0940c68a29">
+
+Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
+
+## VIEW SALARY
+Once the salary is processed (calc payroll as above), you can select the salary payscale and click on "Edit" button to open the "salary payscale" where you will find a 2nd tab on top named "Salary details" and one table in the bottom of the screen showing the Journal.
+
+When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
+<img width="1360" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/0f22dda7-65f7-4ebc-81a2-07c5d70c9099">
+
+The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by clicking, then the salary breakdown of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
+
+### Filtering
+In general, you may have hundreds or thousands of employees in one company + operating location, therefore, you will often need to filter employees. In this screen you will find filter options as follows:
+
+<img width="521" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/290f8b8b-b485-487b-9199-04c99ca001ff">
+
+Subject to user authorization, you can create, edit and maintain different filtering options and use when you/any user needs. This is fully user-definable and flexible.
+
+
+### Salary on-hold
+The salary of an employee can be on hold in the event of the following:
+* When the [employee separation](https://github.com/inteacc/erphelp/wiki/Organization-and-compensation#05-employee-separation) is initiated
+* Manually putting the salary of any employee on hold
+
+When any employee's salary is on-hold, actually the salary is still calculated in "Salary payscale". The salary is only processed up to the effective date if the effective date is falling within the month's salary processed. However, when creating the [Salary Payment](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-payment), the respective employee's salary is not included in the payment being on hold.
+
+The on-hold salary can be released anytime before the salary payment is created and if you reprocess salary payscale, the on-hold status of the salary will be removed automatically accordingly.
+
+If the payment has been created from the salary payscale, you can not release the on-hold salary to include it in the salary and payment anymore in order to keep consistency and control. In such cases, you will always have the option to create a Salary payment from salary on hold. 
+
+### Final settlement and salary on-hold
+In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
+
+
+## SALARY PAYMENT
+After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
+
+
+<img width="1006" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/a97b0204-f0c6-46f9-bc10-6248a19279f7">
+
+
+A Salary payment can be consisting of one or more Salary pay scales.
+
+<img width="1401" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d6eb7b0b-a768-413a-977c-eede50dc8805">
+
+
+Select the company, respective Bank account or Mobile bank account (from where the amounts are to be paid), Contact person, etc.
+
+Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
+
+## ALLOWANCE RATES
+Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
+
+For example, overtime pay is dependent on number of hours the employee worked over the standard working hours. This type of salary component can be defined by you as a user with appropriate access rights. Some examples are:
+
+* Overtime
+* Night allowance
+* Attendance bonus
+* Food allowance
+* Absent deduction
+* Late penalty
+
+<img width="1292" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c5f93082-1829-43b3-92e0-9b7bef2d9e91">
+
+### Header entry
+Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
+
+Calc on: Select the pre-defined calculation method of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
+
+### Detail definition of the rules
+Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
+
+A company/organization may have one or many different calculation methods depending on the size and complexities of the organization.
+
+Calc method: Select the calculation method to be used in calculating the allowance for the employees under the payroll group. The calc method is also user definable.
+
+### Exceptional employees
+You can define any exception for any specific employees from the above configuration by payroll group. Go to the employee tab and define accordingly. The exception can be to include or exclude or even for a calculation method.
+
+# LOAN MANAGEMENT
+## Loan type
+Loan type is user-definable including different attributes of the loan e.g. charging interest.
+
+Each loan may optionally have criteria for entitlements which is also user-definable.
+<img width="422" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/9efd4219-3190-46b8-b7d8-64b31409ce36">
+
+## Loan profile
+Company policy to define loan profiles that include attributes of loan like interest bearing or not, rate of interest, if there is any criteria to be fulfilled to get the loan etc.
+
+
+## Loan application
+Any employee can apply online for a loan. The loan applications can also be submitted by HR or an authorized person on behalf of others. 
