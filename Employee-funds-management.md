@@ -16,7 +16,9 @@ The rule of contribution is defined in the respective fund's profile.
 ## General ledger
 
 ## Loan management
-Loan criteria
+Loan process overview:
+<img width="1530" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/517cbe3b-3b56-4e57-be90-dac391c88a07">
+
 
 ## Collection of installments
 
