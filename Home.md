@@ -4,7 +4,7 @@
 2. Hiring management
 3. Performance management
 4. Leave and attendance
-5. Loan management
+5. [Loan Management](https://github.com/inteacc/hrishelp/wiki/LOAN-MANAGEMENT)
 6. [Payroll management](https://github.com/inteacc/erphelp/wiki/Payroll-management)
 7. Learning & development
 8. Funds management
