@@ -11,7 +11,22 @@ Company policy to define loan profiles that include attributes of loan like inte
 
 
 ## Loan application
-Any employee can apply online for a loan. The loan applications can also be submitted by HR or an authorized person on behalf of others.
+The loan applications can be created and submitted by the employee online or by the HR team for the employees.
+
+### Loan application by employee
+When the loan application is created by the employee, the application will have approval status 'Draft' (i.e. Process State = Draft). When the employee submits for approval, a workflow is triggered. The loan application moves on to the next steps only after approval.
+
+
+### Loan application by HR
+The loan application can also be created for an employee by an HR person. In this case, no approval workflow will be necessary. HR person will approve automatically.
+
+### Loan Payment
+Once the loan application is approved, it will be available in Bank-Cash transaction for payment in the fund management module. 
+
+### Loan Acct
+In case it is related to a payroll loan, and If it is not integrated with the accounting module, instead of payment through the Bank transaction, the payment info is to be updated in the loan account manually. On the other hand, in the fund module, when the payment is made (and posted) then Loan account will be created as well and this payment info is updated automatically.
+
+
 
 
 ## Early settlement
