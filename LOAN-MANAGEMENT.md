@@ -29,8 +29,10 @@ When the early settlement application is updated with the received amount (If th
 1. Approval
 1. Bank-cash transactions to receive from members
 
-The Bank-cash transaction is processed by the accounting department and automatically updates the followings:
+The Bank-cash transaction is processed by the accounting department and automatically updates the following:
 * Early settlement app
 * Loan account and installment payment schedule
  
+If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
+
 
