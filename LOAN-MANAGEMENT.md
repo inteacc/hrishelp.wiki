@@ -17,14 +17,14 @@ Any employee can apply online for a loan. The loan applications can also be subm
 ## Early settlement
 Here is the step-by-step process for early settlement:
 
-For Payroll advances or company loans
+### For Payroll advances or company loans
 1. Early settlement application
 1. Approval
 1. Early settlement amount receipt (manual update)
 
 When the early settlement application is updated with the received amount (If the payroll is integrated with Accounting systems, this is automated  like the fund accounting process below)
  
-For Funds loans early settlement
+### For Funds loans early settlement
 1. Early settlement application
 1. Approval
 1. Bank-cash transactions to receive from members
