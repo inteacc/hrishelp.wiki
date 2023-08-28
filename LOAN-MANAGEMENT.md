@@ -11,4 +11,26 @@ Company policy to define loan profiles that include attributes of loan like inte
 
 
 ## Loan application
-Any employee can apply online for a loan. The loan applications can also be submitted by HR or an authorized person on behalf of others. 
+Any employee can apply online for a loan. The loan applications can also be submitted by HR or an authorized person on behalf of others.
+
+
+## Early settlement
+Here is the step-by-step process for early settlement:
+
+For Payroll advances or company loans
+1. Early settlement application
+1. Approval
+1. Early settlement amount receipt (manual update)
+
+When the early settlement application is updated with the received amount (If the payroll is integrated with Accounting systems, this is automated  like the fund accounting process below)
+ 
+For Funds loans early settlement
+1. Early settlement application
+1. Approval
+1. Bank-cash transactions to receive from members
+
+The Bank-cash transaction is processed by the accounting department and automatically updates the followings:
+* Early settlement app
+* Loan account and installment payment schedule
+ 
+
