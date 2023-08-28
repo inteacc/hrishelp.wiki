@@ -28,8 +28,11 @@ On the other hand, there is no payment transaction for Payroll loans unless it i
 ## Loan Acct
 In case it is related to a payroll loan, and If it is not integrated with the accounting module, instead of payment through the Bank transaction, the payment info is to be updated in the loan account manually. Before the payment info is updated, a loan account needs to be created too. On the other hand, in case the loan is related to the fund module, when the payment is made (and posted) then the Loan account will be created as well and this payment info is updated automatically.
 
+## Loan installment deductions
+Loan installments are automatically deducted from the payroll module. The deduction is based on the deduct date of the installment schedule of the respective loan account.
 
-
+## Reschedule installments
+Change the deduct date from rescheduled manu.
 
 ## Early settlement
 Here is the step-by-step process for early settlement:
