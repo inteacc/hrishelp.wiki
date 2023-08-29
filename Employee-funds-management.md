@@ -27,6 +27,11 @@ Loan process overview:
 ## Early settlement of loans
 
 ## Investment
+Investment has two steps - 
+1. Bank-Cash entry for the investment made
+1. Creation of investment account
+
+When an investment is approved, the corresponding investment account is created automatically. 
 
 ## Income/expense and Profit distribution
 
