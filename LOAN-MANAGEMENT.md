@@ -35,8 +35,8 @@ Loan installments are automatically deducted from the payroll module. The deduct
 ## Reschedule installments
 Change the deduct date from the rescheduled menu.
 There are two different scenarios that can be managed in rescheduling i.e. 
-a) Change the date of any specific installment as one-off rescheduling.
-b) Change the total remaining number of installments. 
+* Change the date of any specific installment as a one-off rescheduling, e.g. move one month's installment to another month for deduction.
+* Change the total remaining number of installments. 
 
 
 
