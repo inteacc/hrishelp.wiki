@@ -13,7 +13,11 @@ The rule of contribution is defined in the respective fund's profile.
 
 ## Bank and cash accounts
 
+### Bank-cash transactions
+
 ## General ledger
+
+### Journals
 
 ## Loan management
 Loan process overview:
@@ -22,9 +26,6 @@ Loan process overview:
 
 ## Collection of installments
 
-## Reschedule loan
-
-## Early settlement of loans
 
 ## Investment
 Investment has two steps - 
