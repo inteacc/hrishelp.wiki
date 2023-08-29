@@ -23,11 +23,13 @@ The loan application can also be created for an employee by an HR person. In thi
 ## Loan Payment
 Once the loan application is approved, it will be available in Bank-Cash transaction for payment in the fund management module (i.e. Provident fund, gratuity fund etc).
  
-On the contrary, there is no payment transaction for Payroll loans unless it is integrated with the accounting module.
+Note that, for payroll loans, there is no payment transaction (unless it is integrated with the accounting module). 
 
 
-## Loan Acct
-In case it is related to a payroll loan, and If it is not integrated with the accounting module, instead of payment through the Bank transaction, the payment info is to be updated in the loan account manually. Before the payment info is updated, a loan account needs to be created too. On the other hand, in case the loan is related to the fund module, when the payment is made (and posted) then the Loan account will be created as well and this payment info is updated automatically.
+## Loan Account
+For any payroll loan payment info is updated in the loan account manually. Before the payment info is updated, a loan account needs to be created too. 
+
+For the loan account of Funds, the Loan account is created as well and this payment info is updated automatically when the payment is made (and posted).
 
 ## Loan installment deductions
 Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account.
