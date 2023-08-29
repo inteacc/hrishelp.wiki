@@ -29,9 +29,9 @@ Loan process overview:
 ## Investment
 Investment has two steps - 
 1. Bank-Cash entry for the investment made
-1. Creation of investment account
+1. Creation of the investment account
 
-When an investment is approved, the corresponding investment account is created automatically. 
+When step 1 above is approved (the investment), the corresponding investment account (step 2 above) is created automatically i.e. for end users, it is only one step (1). 
 
 ## Income/expense and Profit distribution
 
