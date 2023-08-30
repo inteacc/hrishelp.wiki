@@ -32,7 +32,10 @@ Investment has two steps -
 1. Bank-Cash entry for the investment made
 1. Creation of the investment account
 
-When step 1 above is approved (the investment), the corresponding investment account (step 2 above) is created automatically i.e. for end users, it is only one step (1). 
+When the invest entry (step 1 above) is approved, the corresponding investment account (step 2 above) is created automatically by the system i.e. for end users, it is only one step (1). 
+
+### Investment renewal
+When renewed, the interest rate is updated so that the interest can be calculated accurately with relevant rates for the periods.
 
 ## Income/expense and Profit distribution
 
