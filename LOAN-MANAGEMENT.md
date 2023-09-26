@@ -25,7 +25,9 @@ When the loan application is created by the employee, the application will have 
 The loan application can also be created for an employee by an HR person. In this case, no approval workflow will be necessary. HR person will approve automatically.
 
 ## Loan Payment
-Once the loan application is approved, it will be available in Bank-Cash transaction for payment in the fund management module (i.e. Provident fund, gratuity fund etc).
+Employee funds: Once the loan application is approved, Accounts payable are created automatically and it will be available in Bank-Cash module's transaction for payment (i.e. Provident fund, gratuity fund etc.).
+
+<img width="1486" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/308b66ff-ffb9-42c2-8524-4a9bd27519c3">
  
 Note that, for payroll loans, there is no payment transaction (unless it is integrated with the accounting module). 
 
