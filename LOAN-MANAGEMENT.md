@@ -14,6 +14,9 @@ Company policy to define loan profiles that include attributes of loan like inte
 * Fund loan: The loan applications can be created and submitted by the employee online or by the HR team for the employees.
 * Payroll lean: Loan application is processed by HR.
 
+<img width="1215" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a66be7b3-2283-4664-b1e9-7184fad33d3f">
+
+
 ### Loan application by employee
 When the loan application is created by the employee, the application will have approval status 'Draft' (i.e. Process State = Draft). When the employee submits for approval, a workflow is triggered. The loan application moves on to the next steps only after approval.
 
