@@ -17,9 +17,14 @@ Membership is transferred only when the employee is transferred from one company
 
 
 ## Contribution of the funds
-The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount).  
+The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. The deduction is the interfaced to members account of the fund electronically.
 
 The rule of contribution is defined in the respective fund's profile.
+
+## Final settlement
+A Member's account is finally settled due to the following events:
+- The member is separated from the company 
+- The member has voluntarily withdrawn his/her membership from the fund
 
 ## Bank and cash accounts
 
