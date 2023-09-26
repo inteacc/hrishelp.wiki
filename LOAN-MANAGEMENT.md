@@ -11,7 +11,8 @@ Company policy to define loan profiles that include attributes of loan like inte
 
 
 ## Loan application
-The loan applications can be created and submitted by the employee online or by the HR team for the employees.
+* Fund loan: The loan applications can be created and submitted by the employee online or by the HR team for the employees.
+* Payroll lean: Loan application is processed by HR.
 
 ### Loan application by employee
 When the loan application is created by the employee, the application will have approval status 'Draft' (i.e. Process State = Draft). When the employee submits for approval, a workflow is triggered. The loan application moves on to the next steps only after approval.
