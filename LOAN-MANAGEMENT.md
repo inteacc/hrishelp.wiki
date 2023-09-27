@@ -12,7 +12,7 @@ There are the following built-in criteria that user can consider while configuri
 - Month's gross salary. The value represents the multiplier to the actual monthly gross salary in order to calculate the maximum loan amount. The actual gross salary is automatically retrieved by the system from the database.
 - Month's basic salary. The value represents the multiplier to the actual monthly basic salary in order to calculate the maximum loan amount. The actual basic salary is automatically retrieved by the system from the database.
 - Permanent employee
-- Max percent of fund balance. This should be used in fund loan only
+- Max percent of fund balance. This should be used in fund loans only. Enter the value without the % mark i.e. 80 represents 80%
 
 
 For example, the admin user can select criteria applicable to the loan type and its value for assessment when the loan application is submitted.
