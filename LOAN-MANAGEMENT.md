@@ -6,6 +6,20 @@ Each loan may optionally have criteria for entitlements which is also user-defin
 
 <img width="422" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/9efd4219-3190-46b8-b7d8-64b31409ce36">
 
+There are the following built-in criteria that user can consider while configuring the loan type criteria:
+
+- Minimum length of service. The value to be entered in months
+- Month's gross salary. The value represents the multiplier to the actual monthly gross salary in order to calculate the maximum loan amount. The actual gross salary is automatically retrieved by the system from the database.
+- Month's basic salary. The value represents the multiplier to the actual monthly basic salary in order to calculate the maximum loan amount. The actual basic salary is automatically retrieved by the system from the database.
+- Permanent employee
+- Max percent of fund balance. This should be used in fund loan only
+
+
+For example, the admin user can select criteria applicable to the loan type and its value for assessment when the loan application is submitted.
+
+<img width="1107" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22ca88ef-fdff-4cc8-bd5a-d68fdb2f4dc5">
+
+
 
 ## Loan profile
 Company policy to define loan profiles that include attributes of loan like interest bearing or not, rate of interest, if there is any criteria to be fulfilled to get the loan, etc.
