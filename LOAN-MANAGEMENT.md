@@ -86,7 +86,7 @@ The Bank-cash transaction is processed by the accounting department and automati
  
 If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
 
-## Transfer of loan
+## Employee transfer and Transfer of loan
 When an employee is transferred from one company to another within the group, corresponding fund membership and loans are also transferred. This transfer of funds and loans happens automatically when the transfer is approved and posted to the employee profile. The following actions are executed:
 
 - Create FundMemTransfer
