@@ -93,4 +93,4 @@ When an employee is transferred from one company to another within the group, co
 - Create fund membership for the new company funds
 - Close membership of current funds (move to closing in progress)
 - Close loanAcct of current fund/company
-- Create loanAcct of new fund/company
+- Create loanAcct of new fund/company with the remaining principal amount and number of instalments outstanding 
