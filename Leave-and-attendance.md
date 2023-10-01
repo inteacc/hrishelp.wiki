@@ -5,6 +5,15 @@
 
 ## Outstation duty application
 
+## Employee work calendar schedule
+For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees etc.
+
+Here is a simple two steps process
+### Create a work schedule 
+
+
+### Generate a work calendar
+  
 
 ## Daily attendance summary
 
