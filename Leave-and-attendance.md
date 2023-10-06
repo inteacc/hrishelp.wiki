@@ -1,6 +1,9 @@
 # Leave and attendance
 
 ## Leave application
+The employees can submit their own leave application through the self-service menu. If there are some employees who don't have access to a computer or smartphone, the HR team can process leave entry too.
+
+<img width="1634" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/51e0fa19-2791-461a-aff8-21272d0c527b">
 
 
 ## Outstation duty application
