@@ -1,5 +1,6 @@
 # EMPLOYEE FUNDS MANAGEMENT
 
+## Fund category
 Employee funds could be either of the following categories -
 * Provident fund
 * Gratuity fund
