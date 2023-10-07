@@ -1,6 +1,6 @@
 # EMPLOYEE FUNDS MANAGEMENT
 
-Employee funds could be -
+Employee funds could be either of the following categories -
 * Provident fund
 * Gratuity fund
 * DPS fund
