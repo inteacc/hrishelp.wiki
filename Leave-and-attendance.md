@@ -28,16 +28,16 @@ The leave profile allows you to define various types of leaves applicable in you
 <img width="691" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/f34e6991-86bb-4a42-a303-fb3a4de4b3fc">
 
 
-### Leave profile
+### Leave profile and rules configuration
 Within the leave profile, each leave type can have specific rules and settings associated with it.
 Each employee is assigned a leave profile in the employee profile.
 
 <img width="1044" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c4605865-3811-4972-b963-c25dc1c60141">
 
 
-As you notice in the screen-shot above, one leave profile generally holder many leave types where you can configure each leave type for the leave profile. If the leave policy varies from one group of employees to different group, you may consider more than one leave profiles to fit requirements.
+As you notice in the screenshot above, one leave profile generally holds many leave types and you can configure each leave type for the leave profile. If the leave policy varies from one group of employees to a different group, you may consider more than one leave profile to fit requirements.
 
-To Create or modify the details configuration of a leave type, click on create or edit button that will bring the following screen to maintain the leave type withing the leave profile.
+To Create or modify the details configuration of a leave type, click on the create or edit button that will bring the following screen to maintain the leave type within the leave profile.
 
 <img width="1197" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/463295c4-4553-448c-b356-9b513a28c204">
 
@@ -46,7 +46,7 @@ Here, let's discuss what those fields mean.
 
 01. **Limit vary by service length**:
 If you select this option you will notice a table appeared in the bottom area of the screen and will go away if unselected.
-When checked, select different scales of service length and related leave days entitled. If selected, the system will automatically calculate the leave days entitled based on this config and the service length of the employee.
+When checked, select different scales of service length and related leave days. If selected, the system will automatically calculate the leave days entitled based on this config and the service length of the employee.
 
 02. **Leave entitle period**:
 * Yearly - the day's calculation is based on a fixed number or days of a scaled number of days as the case may be
@@ -55,7 +55,7 @@ When checked, select different scales of service length and related leave days e
 
 
 03. **Event limit applicable**:
-If checked, this will mean that the leave type is used only specific events occur. To further define the entitlement rules of the leave type, you will find two additional fields (#04 & 05) as described below.
+If checked, this will mean that the leave type is used only when specific events occur. To further define the entitlement rules of the leave type, you will find two additional fields (#04 & 05) as described below.
 
 04. **Event limit** - This defines the maximum number of days of leave entitled per such event.
 05. **Max number of events** - This defines the maximum number of events allowed for calculating the entitled number of leave days
@@ -88,9 +88,9 @@ The enforcement rules are:
 
 When "Restrict" is selected, if the leave application is for more than the set limit here, the system will not allow the applicant to submit the leave application
 
-When "Enforce document attached" option is selected, the leave application system will not allow save/submit until the document is attached to the leave application as required.
+When the "Enforce document attached" option is selected, the leave application system will not allow save/submit until the document is attached to the leave application as required.
 
-When "confirm document sent" option is selected, the leave application systems will need the user to confirm that s/he has sent the relevant documents to the appropriate person (e.g. HR)
+When the "confirm document sent" option is selected, the leave application systems will need the user to confirm that s/he has sent the relevant documents to the appropriate person (e.g. HR)
 
 12. **Count holidays in WE range**: 
 If checked, any weekend falling within the range of leave applied for will be counted as leave days. If not checked, it will be considered as the weekend. 
@@ -100,7 +100,7 @@ If checked, any weekend falling within the range of leave applied for will be co
 15. Min job length app day:
 16. Number of days per period: Number of days entitled for leave, if not defined in the table.
 
-17. Encash in empl - If checked, this will allow encashment of the leave balance
-18. Encash in final settlement - if checked, this will allow the system automatically calculate encashment of the leave days balance 
-19. Leave entitle adjustable: This will allow the authorized person to adjust the entitlement days as a special case. 
+17. Encash in employees - If checked, this will allow encashment of the leave balance
+18. Encash in final settlement - if checked, this will allow the system to automatically calculate encashment of the leave days balance 
+19. Leave entitlement adjustable: This will allow the authorized person to adjust the entitlement days as a special case. 
 
