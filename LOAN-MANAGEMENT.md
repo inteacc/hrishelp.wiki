@@ -5,6 +5,7 @@ Loan management overview
 
 ![image](https://github.com/inteacc/hrishelp/assets/96451852/2d1c9d22-51f3-46e6-9524-fa7271d288d0)
 
+
  
 ## Loan type
 Loan type is user-definable including different attributes of the loan e.g. charging interest.
@@ -51,7 +52,7 @@ Employee funds: Once the loan application is approved, Accounts payable are crea
 
 <img width="1486" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/308b66ff-ffb9-42c2-8524-4a9bd27519c3">
  
-Note that, for payroll loans, there is no payment transaction (unless it is integrated with the accounting module) that exists as it is related to accounting unless the Inteacc Accounting module is used. Instead, loan payment information is updated directly used in creating the respective loan account screen by the HR user. 
+Note that, for payroll loans, there is no direct payment transaction is required (unless it is integrated with the accounting module) unless the Inteacc Accounting module is used. Instead, loan payment information is updated directly in creating the respective loan account by the HR user. 
 
 
 ## Loan Account
@@ -60,6 +61,10 @@ Note that, for payroll loans, there is no payment transaction (unless it is inte
 However, the process is very simple and you only need two fields to be updated to complete it while the rest of the fields are updated automatically based on the loan app selected.
  
 * For the fund loans, the Loan account is created as well and this payment info is updated completely automatically when the payment is made (and posted).
+
+When any loan account is created (automatic for fund long and manual for a company loan) and approved, the entries are posted into the loanAcct table.
+
+On the other hand, when a salary is processed, the installment deducted from salary is posted automatically to loan acct.
 
 ## Loan installment deductions
 Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account.
