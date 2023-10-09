@@ -34,7 +34,7 @@ Company policy to define loan profiles that include attributes of loan like inte
 
 ## Loan application
 * Fund loan: The loan applications can be created and submitted by the employee online or by the HR team for the employees.
-* Payroll lean: Loan application is processed by HR.
+* Payroll loan: Loan application is processed by HR.
 
 <img width="1215" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a66be7b3-2283-4664-b1e9-7184fad33d3f">
 
@@ -47,17 +47,19 @@ When the loan application is created by the employee, the application will have 
 The loan application can also be created for an employee by an HR person. In this case, no approval workflow will be necessary. HR person will approve automatically.
 
 ## Loan Payment
-Employee funds: Once the loan application is approved, Accounts payable are created automatically and it will be available in Bank-Cash module's transaction for payment (i.e. Provident fund, gratuity fund etc.).
+Employee funds: Once the loan application is approved, Accounts payable are created automatically and they will be available in the Bank-Cash module's transaction for payment (i.e. Provident fund, gratuity fund, etc.).
 
 <img width="1486" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/308b66ff-ffb9-42c2-8524-4a9bd27519c3">
  
-Note that, for payroll loans, there is no payment transaction (unless it is integrated with the accounting module). 
+Note that, for payroll loans, there is no payment transaction (unless it is integrated with the accounting module) that exists as it is related to accounting unless the Inteacc Accounting module is used. Instead, loan payment information is updated directly used in creating the respective loan account screen by the HR user. 
 
 
 ## Loan Account
 * For any payroll loan, the payment info is updated in the loan account manually. Before the payment info is updated, a loan account needs to be created too. For payroll loans (e.g. salary advance), electronic submission of loan applications is not mandatory.
 
-* For the fund loans, the Loan account is created as well and this payment info is updated automatically when the payment is made (and posted).
+However, the process is very simple and you only need two fields to be updated to complete it while the rest of the fields are updated automatically based on the loan app selected.
+ 
+* For the fund loans, the Loan account is created as well and this payment info is updated completely automatically when the payment is made (and posted).
 
 ## Loan installment deductions
 Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account.
