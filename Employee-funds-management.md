@@ -24,10 +24,23 @@ There are different rules and parameters configured like..
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
 
 ## Withdrawal of membership
+A fund membership can be voluntarily withdrawn or terminated by the management or will be closed at the time of separation of the employee from the company.
+
 
 
 ## Contribution of the funds
-The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. The deduction is interfaced to members' accounts of the fund electronically.
+The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. The deduction and fund loan recovery data is interfaced to members' accounts of the fund electronically with a "One-click" process that updates 
+- Members Account detail
+- Member account balance
+- Journal entry for the Fund accounts
+
+This interface from Payroll module updates can be done in different ways:
+1. Nightly job schedule (fully automatic)
+2. One-click process from the Journal screen
+3. One-click process from the Member Acct detail screen
+
+<img width="1137" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2951b533-2ac8-4670-acee-3fab811e4c34">
+
 
 The rule of contribution is defined in the respective fund's profile.
 
@@ -43,6 +56,8 @@ A Member's account is finally settled due to the following events:
 ## General ledger
 
 ### Journals
+Journals can be created manually for accounting closing or they can be generated automatically when payroll data is interfaced into Employee funds.
+
 
 ## Loan management
 Loan process overview:
@@ -50,7 +65,7 @@ Loan process overview:
 
 
 ## Collection of installments
-
+The collection of loan installments is totally automatic based on the loan payment schedule of the respective loan account. The loan installment collection from Payroll to Employee funds is interfaced into the Fund account. Like in the Contribution of funds, this data can be interfaced in 3 different alternative ways.
 
 ## Investment
 Investment has two steps - 
