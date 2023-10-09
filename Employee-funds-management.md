@@ -39,6 +39,8 @@ This interface from Payroll module updates can be done in different ways:
 2. One-click process from the Journal screen
 3. One-click process from the Member Acct detail screen
 
+The payroll interface journal will be created once the salary payscale payroll "payment" has been created.
+
 <img width="1137" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2951b533-2ac8-4670-acee-3fab811e4c34">
 
 
