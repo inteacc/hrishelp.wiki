@@ -75,6 +75,7 @@ example:
 
 <img width="1636" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f08a85f6-3df8-4783-8777-ce21d07b2807">
 
+You may notice above that the amount paid column has the payment status "not paid". Due to the fact that the deduction is updated from payroll which is updating this amount deducted but the status will remain "not paid" until the salary is in "ready for payment" status.
 
 ## Reschedule installments
 Change the deduct date from the rescheduled menu.
