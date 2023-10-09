@@ -46,6 +46,8 @@ The payroll interface journal will be created once the salary payscale payroll "
 
 <img width="1137" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2951b533-2ac8-4670-acee-3fab811e4c34">
 
+The same Interface journal can be generated from 
+<img width="576" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/eca17810-9034-49d6-9ddd-a99604d4f067">
 
 The rule of contribution is defined in the respective fund's profile.
 
