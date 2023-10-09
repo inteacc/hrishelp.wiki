@@ -83,6 +83,10 @@ There are two different scenarios that can be managed in rescheduling i.e.
 * Change the date of any specific installment as a one-off rescheduling, e.g. move one month's installment to another month for deduction.
 * Change the total remaining number of installments. 
 
+## Loan installment deduction Journal from Payroll
+The loan deduction in Payroll has accounting integration. With the click of a button, it can be made fully automatic through a nightly background job to process Journals from the payroll module into respective Employee Fund accounts.
+
+<img width="1055" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/80c8cba2-c3e3-47a3-8334-58e02208d7e6">
 
 
 ## Early settlement
