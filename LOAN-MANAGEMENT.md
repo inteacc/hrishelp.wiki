@@ -50,7 +50,7 @@ The loan application can also be created for an employee by an HR person. In thi
 ## Loan Payment
 Employee funds: Once the loan application is approved, Accounts payable are created automatically and they will be available in the Bank-Cash module's transaction for payment (i.e. Provident fund, gratuity fund, etc.).
 
-<img width="1486" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/308b66ff-ffb9-42c2-8524-4a9bd27519c3">
+<img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/52e0c296-f10e-4476-968f-02532440b246">
  
 Note that, for payroll loans, there is no direct payment transaction is required (unless it is integrated with the accounting module) unless the Inteacc Accounting module is used. Instead, loan payment information is updated directly in creating the respective loan account by the HR user. 
 
