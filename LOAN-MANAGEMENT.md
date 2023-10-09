@@ -62,12 +62,19 @@ However, the process is very simple and you only need two fields to be updated t
  
 * For the fund loans, the Loan account is created as well and this payment info is updated completely automatically when the payment is made (and posted).
 
+The loan account has its repayment (installment) schedule.
+
 When any loan account is created (automatic for fund long and manual for a company loan) and approved, the entries are posted into the loanAcct table.
 
-On the other hand, when a salary is processed, the installment deducted from salary is posted automatically to loan acct.
+On the other hand, when a salary is processed, the installment deducted from the salary is posted automatically to the loan acct.
 
 ## Loan installment deductions
-Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account.
+Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account. When the salary is processed, any installments falling under the deduction date within the payroll period are deducted automatically. The deduction info is also updated in the installment schedule of LoanAcct.
+
+example:
+
+<img width="1636" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f08a85f6-3df8-4783-8777-ce21d07b2807">
+
 
 ## Reschedule installments
 Change the deduct date from the rescheduled menu.
