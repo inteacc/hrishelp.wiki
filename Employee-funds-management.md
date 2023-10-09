@@ -29,8 +29,11 @@ A fund membership can be voluntarily withdrawn or terminated by the management o
 
 
 ## Contribution of the funds
-The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. The deduction and fund loan recovery data is interfaced to members' accounts of the fund electronically with a "One-click" process that updates 
-- Members Account detail
+The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. 
+
+### Payroll interface journals
+The deduction and fund loan recovery data is interfaced with members' accounts of the fund electronically with a "One-click" process that updates 
+- Members' Account detail
 - Member account balance
 - Journal entry for the Fund accounts
 
