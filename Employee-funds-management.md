@@ -56,7 +56,11 @@ A Member's account is finally settled due to the following events:
 ## General ledger
 
 ### Journals
-Journals can be created manually for accounting closing or they can be generated automatically when payroll data is interfaced into Employee funds.
+Journals can be created manually for accounting closing
+
+Payroll data is 
+
+<img width="1055" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c2bf40ad-e2fa-45df-85c8-bd84faac15e3">
 
 
 ## Loan management
