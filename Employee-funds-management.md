@@ -59,9 +59,19 @@ A Member's account is finally settled due to the following events:
 ## Bank and cash accounts
 
 ### Bank-cash transactions
+Bank or cash transactions can be processed to deal with - 
+
+1 - General - payment of expenses and receipt of misc. revenues
+2 - Loan payments
+3 - Early loan repayments
+4 - Final settlements
 
 
 ## General ledger
+When Bank cash entries are posted, general ledger details and Trust gl account balance is updated e.g. a Fund loan of 60,000 paid reflected as follows in the Trust GL account details:
+
+<img width="1766" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/db4d524e-5b32-440d-81cf-930699010e1f">
+
 
 ### Journals
 Journals can be created manually for accounting closing apart from payroll interface journals.
