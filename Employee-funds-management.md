@@ -60,6 +60,7 @@ A Member's account is finally settled due to the following events:
 
 ### Bank-cash transactions
 
+
 ## General ledger
 
 ### Journals
