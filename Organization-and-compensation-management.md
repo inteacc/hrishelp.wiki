@@ -50,10 +50,7 @@ There are a number of configurations done at different master data levels that c
 
 As some separations are triggered by employees or employers and some are predefined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
 
-
-Notice period and the off-boarding process is defined at the Employee category level.
-
-<img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
+Notice period and the off-boarding process are defined at the [Employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) level.
 
 
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
@@ -62,5 +59,16 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 ### Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
 
+## Master data
+
+### Employee category
+
+<img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
+
+
+## Section
+Sections are part of a department where one or more sections make a department. A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
+
+<img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
 
 
