@@ -208,4 +208,8 @@ The pay scale structure defines how the total salary of an employee is structure
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
+### Pay scales
 
+
+### OT rounding rules
+Defines how the overtime hours are rounded to the nearest decimal places.
