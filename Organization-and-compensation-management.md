@@ -61,15 +61,29 @@ When a separation process is initiated, the [salary of the employee goes on hold
 
 ## Master data
 
+### Job family
+
 ### Department
 
 <img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
 
+## HR Coordinators
+
+## Offboarding
+
+### Offboarding activities
+
+### Offboarding checklist
+
+## Employee Group
+
+## Employee grade
 
 ### Employee category
 
 <img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
 
+### Designation
 
 ## Section
 Sections are part of a department where one or more sections make a department. A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
