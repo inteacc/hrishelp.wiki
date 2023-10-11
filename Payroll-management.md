@@ -32,6 +32,10 @@ A salary can be only for a bonus or it can also be a salary + bonus. Before a bo
 
 Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
 
+### Bonus order
+In order to process any bonus, a Bonus Order has tor created. The bonus order defines the criteria by which employees will be entitled for a full or partial bonus as well as parameters are used to calculate the amount of bonus.
+
+
 ## PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
 
@@ -172,13 +176,13 @@ A payroll rule configuration is used to steer different calculations and busines
 
 <br/>
 <br/>
-| Attribute                 | Description and usage                                                                         |
-|---------------------------|-----------------------------------------------------------------------------------------------|
-| rule no. and name.        | The code and name by when the rule can be searched or can be used to refer                    |
-| Company                   | The company this rule applies to. One company may have only one set of rules.                 |
-| Payroll month period.     | Defines how the payroll month is defined. <br/> 1 - Calendar month: The system will just follow the English calendar month for payroll. <br/> 2 - Specific day of the month: month starts from a specific day of the previous month e.g. starts from 26 March 20 25 April. |
-| Conso salary percent as base | In case of employees with consolidated salary, when any entitlement is canculated on the basic salary of the employee, the base salary is calculated from the consolidated salary by applying this factor |
-| 
 
+| Attribute          | Description and usage                                                                                                 |
+|----------------|----------------------------------------------------------------------------------------------------------------|
+| rule no. and name          | The code and name by which the rule can be searched or referred.                  |
+| Company  | The company to which this rule applies. Each company may have its own set of rules. |
+| Payroll month period | Defines how the payroll month is defined: <br/> 1 - Calendar month: The system follows the English calendar month for payroll. <br/> 2 - Specific day of the month: The month starts from a specific day of the previous month (e.g., starts from 26 March 2025 to 25 April 2025). |
+| Conso salary percent as base | For employees with consolidated salaries, when entitlements are calculated based on the employee's basic salary, the base salary is derived from the consolidated salary by applying this factor. |
+| Min job length bonus         | Company-wide rule for any employee to be entitled to getting a bonus. This rule is automatically applied in Bonus Order creation of the company. However, the parameters can be changed by authorized user in Bonus order. |
 
 
