@@ -146,6 +146,24 @@ The calculation method is user-definable and can configure the system. A calcula
 Here is a snapshot of typical calculation methods.
 
 <img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/673adb26-79fc-48f7-a514-cb8701d303fa">
+<br/>
+<br/>
+The below table shows how different value selections in different fields of the calculation method can change the calculation to your desired level.
+
+| Field          | Meaning and usage                                                                                                 |
+|----------------|----------------------------------------------------------------------------------------------------------------|
+| Name           | Name of the calculation rule that you can select in different calculation configurations                  |
+| Days of month  | Select the "Days of month" rule to let the system determine calculations for allowances or entitlements. You have various options to choose from when defining date assumptions, i.e., <br/> - Calendar days <br/> - Working days based on the company's holiday Calendar <br/> - Fixed number of days |
+| Calc on        | The calculation base can be one of the following: <br/> - Basic salary <br/> - Gross salary <br/> -Total salary <br/> - Fixed amount |
+| Fixed monthly days | This is applicable only when the fixed number of days option is selected in the "days of month" field. Dynamic value is automatically calculated/assigned |
+| Working hours per day | Enter the value based on the working hours per day of the company |
+| Factor         | This additional parameter can be used to supplement the calculation e.g. in overtime calculation, especially if that is based on the basic salary, factor 2 is used. In all other cases, the default value would be 1 |
+| Change base day to gross salary  | This is only applicable to "Basic salary" selected as Calc-on. When selecting this option, there will be another field appears named "change base day greater than" to select the max days. When the defined max days exceed, the system will automatically switch the calculation from Basic to gross salary as a base. This may be useful only in some exceptional cases. |
+<br/>
+<br/>
+
+### Payroll rules
+
 
 
 
