@@ -172,7 +172,7 @@ Create and maintain one payroll rule for every company.
 
 A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. Thus, Inteacc payroll system presents plenty of benefits in the management and execution of payrolls.
 
-<img width="1787" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/5e6949aa-feff-4308-b754-d3d90e91782a">
+<img width="1792" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9e3b200f-d60b-49bd-886c-7b48a92db678">
 
 <br/>
 <br/>
@@ -183,6 +183,19 @@ A payroll rule configuration is used to steer different calculations and busines
 | Company  | The company to which this rule applies. Each company may have its own set of rules. |
 | Payroll month period | Defines how the payroll month is defined: <br/> 1 - Calendar month: The system follows the English calendar month for payroll. <br/> 2 - Specific day of the month: The month starts from a specific day of the previous month (e.g., starts from 26 March 2025 to 25 April 2025). |
 | Conso salary percent as base | For employees with consolidated salaries, when entitlements are calculated based on the employee's basic salary, the base salary is derived from the consolidated salary by applying this factor. |
-| Min job length bonus         | Company-wide rule for any employee to be entitled to getting a bonus. This rule is automatically applied in Bonus Order creation of the company. However, the parameters can be changed by authorized user in Bonus order. |
+| Min job length bonus         | Company-wide rule for any employee to be entitled to getting a bonus. This rule is automatically applied in [Bonus order](https://github.com/inteacc/hrishelp/wiki/Payroll-management#bonus-order) creation of the company. However, the parameters can be changed by the authorized user in the Bonus order. This job length is measured by days | 
+|Allowance -Bonus | Select the allowance master data related to bonuses for the company.  |
+|Allowance -Tax deduction | Select the allowance master data related to the income tax of employees (TDS) for the company.  |
+|Retirement age | Define the age of the employees in years.  |
+|One manual entry per month | This rule applies to the manual entry of salary components. When checked, more than one transaction entry for any employee is restricted.  |
+|Payroll bank, cash, and mobile bank account | Create those master data first and then select from here so that when a salary payment is processed, system automatically use the respective bank/cash account |
+|Notice pay calc method | Select the calculation method used for notice pay, at the time of separation of the employees | 
+|Earned leave pay calc method | Select the calculation method used for calculating the notice pay, at the time of separation of the employees or encashed during employment, if the company has such policy |
+| Income tax auto calc.     | Checked, when the tax module of the country is integrated. In such a case, the income tax is automatically calculated and deducted from salary. |
+| Control account         | Selected control account (accounting) is used to use the relevant GL Accounts of the company during processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
+| Operating location and first salary month  | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from Inteacc Payroll system. |
+
+
+
 
 
