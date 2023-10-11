@@ -61,6 +61,11 @@ When a separation process is initiated, the [salary of the employee goes on hold
 
 ## Master data
 
+### Department
+
+<img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
+
+
 ### Employee category
 
 <img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
