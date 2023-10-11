@@ -114,7 +114,28 @@ Payroll group: Select the respective payroll group of the employees. The payroll
 
 A company/organization may have one or many different calculation methods depending on the size and complexities of the organization.
 
-Calc method: Select the calculation method to be used in calculating the allowance for the employees under the payroll group. The calc method is also user definable.
+Calc method: Select the calculation method to be used in calculating the allowance for the employees under the payroll group. The calc method is also user-defined.
 
 ### Exceptional employees
 You can define any exception for any specific employees from the above configuration by payroll group. Go to the employee tab and define accordingly. The exception can be to include or exclude or even for a calculation method.
+
+## Configuration and master data
+### Allowance
+Allowances are defined as master data with some important attributes that drive how the respective allowances are used and amount is calculated.
+
+<img width="1696" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9c37e3e4-ab52-4500-a4bc-f77bff3c97fa">
+
+An allowance may have either of the following attributes:
+
+
+| Attribute                        | Usage and behavior                                                                                                           |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------------------|
+| 1 - Managed in payscale         | These allowances are simply part of the pay scale or payscale structure. No calculation is necessary.                     |
+| 2 - Calc with dynamic attributes | These allowances are calculated automatically based on the selected option (listed below). You do not need to define it in the salary payscale structure or payscale. Inteacc Payroll system will dynamically pick as applicable and process the salary with this allowance automatically. This attribute may have one of the following three options: <br/> - Loan installment <br/> - Fund contribution <br/> - Bonus |
+| 3 - Calc with allowance rate     |                                                                                |
+| 4 - Manual entry                 |                                                                                |
+
+
+
+
+
