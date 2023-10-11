@@ -164,7 +164,21 @@ The below table shows how different value selections in different fields of the 
 
 ### Payroll rules
 
+Create and maintain one payroll rule for every company. 
 
+A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. Thus, Inteacc payroll system presents plenty of benefits in the management and execution of payrolls.
+
+<img width="1787" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/5e6949aa-feff-4308-b754-d3d90e91782a">
+
+<br/>
+<br/>
+| Attribute                 | Description and usage                                                                         |
+|---------------------------|-----------------------------------------------------------------------------------------------|
+| rule no. and name.        | The code and name by when the rule can be searched or can be used to refer                    |
+| Company                   | The company this rule applies to. One company may have only one set of rules.                 |
+| Payroll month period.     | Defines how the payroll month is defined. <br/> 1 - Calendar month: The system will just follow the English calendar month for payroll. <br/> 2 - Specific day of the month: month starts from a specific day of the previous month e.g. starts from 26 March 20 25 April. |
+| Conso salary percent as base | In case of employees with consolidated salary, when any entitlement is canculated on the basic salary of the employee, the base salary is calculated from the consolidated salary by applying this factor |
+| 
 
 
 
