@@ -195,7 +195,17 @@ A payroll rule configuration is used to steer different calculations and busines
 | Control account         | Selected control account (accounting) is used to use the relevant GL Accounts of the company during processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
 | Operating location and first salary month  | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from Inteacc Payroll system. |
 
+### Payscale structure
 
+The pay scale structure defines how the total salary of an employee is structured and calculations are made. 
+<br/>
+<img width="1793" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/910ed8dc-83bc-4036-ac40-0b617dab5c38">
 
+| Attribute          | Description and usage                                                                                                 |
+|----------------|----------------------------------------------------------------------------------------------------------------|
+| Payscale type          | There are different types profiles available that you can choose from: <br/> 1 - Percentage of basic and allowance to total salary  <br/>  2 - Percentage of basic and allowance to Gross salary  <br/>  3 - Percentage of allowance to Basic salary  <br/> 4 - Fixed amount   |
+| Ps net of secondary pmt  | Defines if the payscale is net of secondary payment amount where the input amount is divided into secondary and primary payment amounts |
+
+After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
 
