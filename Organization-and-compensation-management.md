@@ -78,10 +78,37 @@ When a separation process is initiated, the [salary of the employee goes on hold
 ## Employee Group
 
 ## Employee grade
+Define the grade and subgrade of the employees.
+<img width="899" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/86c9331b-fa1e-463f-b6e8-7ec48536bc5c">
+
 
 ### Employee category
-
+Employee category plays a very important role in terms of HR and pay rules configuration.
+<br/>
 <img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
+
+The configuration options are described as follows:
+
+| Attribute.     | Description and usage.                                                                  |
+|----------------|-----------------------------------------------------------------------------------------|
+| Is field-force | Flag for identifying an employee as field force or not.                                 |
+| Is regulated employee | If checked, this category of employees will be included in compliance reporting  |
+| Workshift rotated | Check this field when the employees are working in shifts which is rotated from time to time. When an employee profile is created, the value of this field from the selected employee category is copied to the employee profile. | 
+|Pay overtime.   | When checked, the overtime hours and overtime allowance is calculated automatically during the salary processing. This field-value is also copied from the employee category to the employee profile to sale data entry time.  |
+| Probation period -permanent employees | Probation period is calculated i.e. the confirmation due date is calculated for any new employee from the actual join date on the basis of the period defined in this field. |
+| Schedule work calendar | When this option is selected, the daily work calendar is generated for the employee. Such work calendar can be maintained e.g. change of weekend, change of work shift etc. |
+| Workflow group. | Update this field by selecting the appropriate workflow group where different workflows are selected. Such workflows are then used for all the employees under this employee category. |
+
+There are several other attributes you can select from few Tabs to configure the payroll and HR systems as follows:
+
+| Tab                    | Description                                                                                              |
+|------------------------|----------------------------------------------------------------------------------------------------------|
+| Company rules          | Define if there is ant late attendance penalty applicable. If applicable, the late penalty rule is applicable. The late penalty rule can also be defined by the users authorized. You can define such rules for multiple companies |
+| Leave rules            | Select the applicable leave profile for employees under this category, whether they can encash earned leave, and the minimum job length, if any, for the leave encashment option |
+| Offboarding process.   | Define the offboarding process step by step which is built on the checklist definable by the users too. It's configurable like many other functionalities. You also can define the minimum notice period required from both company and employee sides for different types of separations |
+| Payroll calc group      |   |
+
+
 
 ### Designation
 
