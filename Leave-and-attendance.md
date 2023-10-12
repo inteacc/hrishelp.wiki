@@ -108,4 +108,4 @@ If checked, any weekend falling within the range of leave applied for will be co
 
 ### Late penalty
 You can define one or many different late penalty rules that can be applicable to different employees.
-The company many have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. 
+The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here is used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
