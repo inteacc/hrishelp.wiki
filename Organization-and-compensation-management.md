@@ -103,7 +103,7 @@ There are several other attributes you can select from few Tabs to configure the
 
 | Tab                    | Description                                                                                              |
 |------------------------|----------------------------------------------------------------------------------------------------------|
-| Company rules          | Define if there is ant late attendance penalty applicable. If applicable, the late penalty rule is applicable. The late penalty rule can also be defined by the users authorized. You can define such rules for multiple companies |
+| Company rules          | Define if there is the late attendance penalty applicable and if so, the [late penalty rule](https://github.com/inteacc/hrishelp/wiki/Leave-and-attendance#late-penalty) is applicable. The late penalty rule can also be defined by the users authorized. You can define such rules for multiple companies |
 | Leave rules            | Select the applicable leave profile for employees under this category, whether they can encash earned leave, and the minimum job length, if any, for the leave encashment option |
 | Offboarding process.   | Define the offboarding process step by step which is built on the checklist definable by the users too. It's configurable like many other functionalities. You also can define the minimum notice period required from both company and employee sides for different types of separations |
 | Payroll calc group      |   |
