@@ -104,7 +104,7 @@ For example, overtime pay is dependent on number of hours the employee worked ov
 * Attendance bonus
 * Food allowance
 * Absent deduction
-* Late penalty
+* [Late penalty](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category)
 
 <img width="1292" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c5f93082-1829-43b3-92e0-9b7bef2d9e91">
 
