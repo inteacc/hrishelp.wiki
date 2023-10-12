@@ -104,3 +104,8 @@ If checked, any weekend falling within the range of leave applied for will be co
 18. Encash in final settlement - if checked, this will allow the system to automatically calculate encashment of the leave days balance 
 19. Leave entitlement adjustable: This will allow the authorized person to adjust the entitlement days as a special case. 
 
+<br/>
+
+### Late penalty
+You can define one or many different late penalty rules that can be applicable to different employees.
+The company many have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. 
