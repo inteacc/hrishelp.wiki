@@ -84,13 +84,15 @@ After the salary is processed, the next step is Salary payment. Before you can c
 
 <img width="1006" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/a97b0204-f0c6-46f9-bc10-6248a19279f7">
 
-
+<br/>
+<br/>
 A Salary payment can be consisting of one or more Salary pay scales.
 
-<img width="1401" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/d6eb7b0b-a768-413a-977c-eede50dc8805">
+
+<img width="1799" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f1bbd8cc-2fcf-472b-9108-aa126551441e">
 
 
-Select the company, respective Bank account or Mobile bank account (from where the amounts are to be paid), Contact person, etc.
+Select the company, respective Bank account, or Mobile bank account (from where the amounts are to be paid) will be selected automatically. But you can reselect it when the company may have multiple accounts to choose from and also the Contact person, etc.
 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
