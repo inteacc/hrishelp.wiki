@@ -45,9 +45,9 @@ This interface from Payroll module updates can be done in different ways:
 The payroll interface journal will be created once the salary payscale payroll "payment" has been created as the prerequisite.
 
 <img width="1137" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2951b533-2ac8-4670-acee-3fab811e4c34">
-
 <br/>
-The same Interface journal can be generated from 
+<br/>
+The same Interface journal can be generated from the member account detail screen.
 <br/>
 <img width="576" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/eca17810-9034-49d6-9ddd-a99604d4f067">
 
