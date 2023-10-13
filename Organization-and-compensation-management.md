@@ -136,3 +136,9 @@ Sections are part of a department where one or more sections make a department. 
 <img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
 
 There is another type of Control account exists that defines general ledger-level journals for the payroll system. This is maintained at within the payroll module ([Payroll rules](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#payroll-rules) master data)
+
+| Field name          | Description and usage                                                                                 |
+|---------------------|-------------------------------------------------------------------------------------------------------|
+| Department          | Name of the department under which the section is structured                                           |
+| Cost center         | The Cost center assigned to the Section. This cost center is used to process the Automatic journal of the payroll |
+| Control account pr. | The [Control account pr ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#control-account-pr) is used to classify payroll cost in different GL accounts for the employees under the section.   
