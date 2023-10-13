@@ -141,4 +141,4 @@ There is another type of Control account exists that defines general ledger-leve
 |---------------------|-------------------------------------------------------------------------------------------------------|
 | Department          | Name of the department under which the section is structured                                           |
 | Cost center         | The Cost center assigned to the Section. This cost center is used to process the Automatic journal of the payroll |
-| Control account pr. | The [Control account pr ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#control-account-pr) is used to classify payroll cost in different GL accounts for the employees under the section.   
+| Control account pr. | The [Control account pr ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#control-account-pr) is used to classify payroll cost in different GL accounts for the [employees](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#02-employee-profile) under the section.   
