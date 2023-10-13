@@ -33,7 +33,9 @@ A salary can be only for a bonus or it can also be a salary + bonus. Before a bo
 Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
 
 ### Bonus order
-In order to process any bonus, a Bonus Order has tor created. The bonus order defines the criteria by which employees will be entitled for a full or partial bonus as well as parameters are used to calculate the amount of bonus.
+In order to process any bonus, a Bonus Order has to be created and approved. The bonus order defines the criteria by which employees will be entitled to a full or partial bonus as well and parameters are used to calculate the amount of bonus. The bonus rule included in the bonus order applies to all employees by default. However, in some exceptional cases, this rule may differ from one group of employees to another as well and even it can be exceptional at any individual employee level. Considering these exceptional needs, there is an option where you can define the bonus order rule exception for any payroll group of employees or any employees in the same bonus order. 
+
+A bonus order can be created for one or multiple companies.
 
 
 ## PROCESS SALARY
