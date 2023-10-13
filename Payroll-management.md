@@ -238,7 +238,7 @@ After defining the rest of the attributes, click on the "Load allowance" button,
 ### Pay scales
 
 ### Control account Pr
-The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger.
+The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
 
 ### OT rounding rules
 Defines how the overtime hours are rounded to the nearest decimal places.
