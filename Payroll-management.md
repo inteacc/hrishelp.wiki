@@ -138,7 +138,7 @@ Employees attendance log interfaced data from the machine database, leave data, 
 ### Header entry
 Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
 
-Calc on: Select the pre-defined calculation method of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
+Calc on: Select the pre-defined [calculation methods](https://github.com/inteacc/hrishelp/wiki/Payroll-management#calc-method) of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
 
 ### Detail definition of the rules
 Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
