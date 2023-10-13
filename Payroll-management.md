@@ -7,6 +7,8 @@ The payroll is based on the following key enablers:
 3. Leave and work schedule is planned, where applicable
 4. Additional allowances and deductions rules configuration and entitlements are defined ([Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates))
 
+After the payroll system configuration is complete, it is then processed for payment.
+
 
 ## PROCESS SALARY - PAYSCALE employees
 Through this process, the salary is generated for the employees with the payscale defined. 
