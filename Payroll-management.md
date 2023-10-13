@@ -112,6 +112,17 @@ For example, overtime pay is dependent on number of hours the employee worked ov
 
 <img width="1292" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c5f93082-1829-43b3-92e0-9b7bef2d9e91">
 
+By design, it is a configurable system that you can define any type of allowances or deductions based on the following information where applicable to employees:
+
+- Overtime hours
+- Leave without pay days
+- Late attendance days
+- Absent days
+- Present days
+- Present nights
+- Punctual attendance etc.
+
+
 ### Header entry
 Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
 
