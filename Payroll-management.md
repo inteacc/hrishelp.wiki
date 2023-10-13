@@ -230,13 +230,15 @@ The pay scale structure defines how the total salary of an employee is structure
 
 | Attribute          | Description and usage                                                                                                 |
 |----------------|----------------------------------------------------------------------------------------------------------------|
-| Payscale type          | There are different types profiles available that you can choose from: <br/> 1 - Percentage of basic and allowance to total salary  <br/>  2 - Percentage of basic and allowance to Gross salary  <br/>  3 - Percentage of allowance to Basic salary  <br/> 4 - Fixed amount   |
+| Payscale type          | There are different types of profiles available that you can choose from - <br/> 1 - Percentage of basic and allowance to total salary  <br/>  2 - Percentage of basic and allowance to Gross salary  <br/>  3 - Percentage of allowance to Basic salary  <br/> 4 - Fixed amount   |
 | Ps net of secondary pmt  | Defines if the payscale is net of secondary payment amount where the input amount is divided into secondary and primary payment amounts |
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
 ### Pay scales
 
+### Control account Pr
+The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger.
 
 ### OT rounding rules
 Defines how the overtime hours are rounded to the nearest decimal places.
