@@ -1,6 +1,14 @@
 # Payroll management
 
-## SALARY - PAYSCALE employees
+## OVERVIEW of Inteacc payroll systems
+The payroll is based on the following key enablers:
+1. Salary is defined for individual employees (e.g. [payscale structure,](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#payscale-structure) salary pay scale)
+2. Attendance policy is configured in the system and attendance logs is interfaced from the attendance machine database
+3. Leave and work schedule is planned, where applicable
+4. Additional allowances and deductions rules configuration and entitlements are defined ([Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates))
+
+
+## PROCESS SALARY - PAYSCALE employees
 Through this process, the salary is generated for the employees with the payscale defined. 
 
 Selection screen
