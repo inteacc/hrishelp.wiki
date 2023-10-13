@@ -17,10 +17,6 @@ There are many master data that need to be created before an employee can be cre
 When an employee is created, the Job position is automatically populated by the respective employee profile.
 
 
-## 03. Employee salary approval
-In order put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
-
-
 ## 04. Job Confirmation
 Click on the job confirmation menu and display the list screen like below. As you see there are two sections, on your left, the table shows the list of employees whose job confirmation is not done yet. On your right-hand side table, this shows confirmation in progress or completed, depending on what options you have selected from the radio-button options you have. 
 
@@ -59,6 +55,28 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 ### Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
 
+## Compensation management
+
+## Initial salary of the employee
+The initial salary of any new employee is updated directly when the employee profile is created (tab: Salary).
+
+<img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ae17498e-955a-41e9-9fe7-0a82c400f964">
+
+Description, option, and usage of the fields:
+
+| Field                    | Description and usage                                                                                     |
+|--------------------------|-----------------------------------------------------------------------------------------------------------|
+| Pay type                 | The options are - <br/> - Pay scale <br/> - Consolidated monthly <br/>                                    |
+| Pr pmt method            | The payroll payment method is user-defined. For example, direct bank transfer, payment in cash, etc.       |
+| Pr pmt method second.    | Secondary payment method, if required. The options are the same as to "Pr pmt method" above.                 |
+| Pay overtime             | If this option is checked, the payroll system will automatically calculate overtime allowances of the employee based on hours of overtime worked and the configuration of overtime calculation rules defined. When you create a new employee, this field is automatically inherited from the [employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) selected. However, you can turn it on or off anytime as appropriate.                                  |
+| 
+
+### Employee salary approval
+In order to put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
+
+## 
+
 ## Master data
 
 ### Job family
@@ -85,7 +103,7 @@ Define the grade and subgrade of the employees.
 ### Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
-<img width="876" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/86b57bc5-0e2c-4c15-a884-f565cdc81dab">
+<img width="1656" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/be0a4dd9-b650-4c71-a003-3ad552cba6f1">
 
 The configuration options are described as follows:
 
