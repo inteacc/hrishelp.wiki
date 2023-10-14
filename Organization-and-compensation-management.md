@@ -103,7 +103,7 @@ Define the grade and subgrade of the employees.
 ### Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
-<img width="1656" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/be0a4dd9-b650-4c71-a003-3ad552cba6f1">
+<img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9920400e-1a61-4295-8857-b9e1c240098a">
 
 The configuration options are described as follows:
 
