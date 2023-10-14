@@ -112,7 +112,7 @@ The configuration options are described as follows:
 | Is field-force | Flag for identifying an employee as field force or not.                                 |
 | Is regulated employee | If checked, this category of employees will be included in compliance reporting  |
 | Workshift rotated | Check this field when the employees are working in shifts which is rotated from time to time. When an employee profile is created, the value of this field from the selected employee category is copied to the employee profile. | 
-|Pay overtime.   | When checked, the overtime hours and overtime allowance is calculated automatically during the salary processing. This field-value is also copied from the employee category to the employee profile to sale data entry time.  |
+|Pay overtime.   | When checked, the overtime hours and overtime allowance is calculated automatically during the salary processing. This field value is also copied from the employee category to the employee profile to sale data entry time.  |
 | Probation period -permanent employees | Probation period is calculated i.e. the confirmation due date is calculated for any new employee from the actual join date on the basis of the period defined in this field. |
 | Schedule work calendar | When this option is selected, the daily work calendar is generated for the employee. Such work calendar can be maintained e.g. change of weekend, change of work shift etc. |
 | Workflow group. | Update this field by selecting the appropriate workflow group where different workflows are selected. Such workflows are then used for all the employees under this employee category. |
@@ -121,7 +121,7 @@ There are several other attributes you can select from few Tabs to configure the
 
 | Tab                    | Description                                                                                              |
 |------------------------|----------------------------------------------------------------------------------------------------------|
-| Company rules          | Define if there is the late attendance penalty applicable and if so, the [late penalty rule](https://github.com/inteacc/hrishelp/wiki/Leave-and-attendance#late-penalty) is applicable. The late penalty rule can also be defined by the users authorized. You can define such rules for multiple companies |
+| Company rules          | Define if there is the late attendance penalty applicable and if so, the [late penalty rule](https://github.com/inteacc/hrishelp/wiki/Leave-and-attendance#late-penalty) is applicable, default calc Method. The late penalty rule can also be defined by the users authorized. You can define such rules for multiple companies. 
 | Leave rules            | Select the applicable leave profile for employees under this category, whether they can encash earned leave, and the minimum job length, if any, for the leave encashment option |
 | Offboarding process.   | Define the offboarding process step by step which is built on the checklist definable by the users too. It's configurable like many other functionalities. You also can define the minimum notice period required from both company and employee sides for different types of separations |
 | Payroll calc group      |   |
