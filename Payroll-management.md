@@ -154,6 +154,11 @@ Calc method: Select the calculation method to be used in calculating the allowan
 ### Exceptional employees
 You can define any exception for any specific employees from the above configuration by payroll group. Go to the employee tab and define accordingly. The exception can be to include or exclude or even for a calculation method.
 
+<img width="1556" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c5554c77-db5b-4e2c-aa5b-ad9b9f0b1e61">
+
+Use cases: When one or more employees are entitled to get specific allowances/deductions but they do not fall under the employee category entitled to. In such cases, include them. Another example of inclusion could be, that one or more employees are entitled to have the allowance/deductions calculated differently, then include them here with the specific calculation method. On the contrary, you can exclude one or more employees who fall under the employee category/payroll group who are entitled to have an allowance/deductions.
+
+
 ## CONFIGURATION AND MASTER DATA
 
 ### Allowance
