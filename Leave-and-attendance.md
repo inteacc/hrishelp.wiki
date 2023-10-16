@@ -5,6 +5,16 @@ The employees can submit their own leave application through the self-service me
 
 <img width="1634" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/51e0fa19-2791-461a-aff8-21272d0c527b">
 
+### Leave adjustments
+
+Leave days can be adjusted through this transaction for very exceptional cases. 
+
+<img width="1380" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d1e947b3-2df7-4f99-8332-c3a600062bd0">
+<br/>
+<br/>
+Note that, the leave types will be available for selection only those leave types that are marked to be "adjustable" as explained in [leave types and rules configuration](https://github.com/inteacc/hrishelp/wiki/Leave-and-attendance/_edit#leave-profile-and-rules-configuration) as you see in the image below:
+<img width="1487" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/bd6d7d80-1be5-49a0-aa88-fc2075ca68e1">
+
 
 ## Outstation duty application
 
@@ -16,6 +26,43 @@ Here is a simple two steps process
 
 
 ### Generate a work calendar
+
+
+## Attendance log -Manual entry
+There are events when attendance log may need manual entry or some group of employees may not have access to automated logs. Therefore, in order to update the system this manual option is available. There are two different options that can be used -
+
+1. Create one by one employee/day
+2. Generate mass-entries - multiple employees with a range of dates
+
+### 1. Create manual entry - one by one
+
+This is simply creating entries commonly used like clicking the create button to pop up the editor screen and fill in and save.
+
+<img width="1387" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ad924dfd-588a-4a07-bd28-92f93703acd3">
+
+You can select employees from 
+1) the machine code of the employee that used in the attendance system 
+2) Employee code
+3) Select the employee from the list of employee profiles (...)
+
+When you select the employee, the work shift will be selected automatically which will come from the work schedule or employee profile.
+
+You can choose either or both to be effective
+* Update check-in time
+* Update check-out time
+
+You can also adjust the check-in and check-out time by using buffer time if needed.
+
+### 2. Generate mass entries from a range of dates
+
+Simple and easy steps:
+- Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
+- Click the "select employee" button and select employees
+
+You will see all the records have been generated 
+
+
+## Attendance adjustment
   
 
 ## Daily attendance summary
