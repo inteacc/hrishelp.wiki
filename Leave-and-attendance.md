@@ -17,9 +17,11 @@ Note that, the leave types will be available for selection only those leave type
 
 
 ## Outstation duty application
+Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on-duty for the employee(s).
+
 
 ## Employee work calendar schedule
-For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees etc.
+For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
 
 Here is a simple two steps process
 ### Create a work schedule 
