@@ -59,6 +59,9 @@ Simple and easy steps:
 - Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
 - Click the "select employee" button and select employees
 
+<img width="1335" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/021f4d31-07cb-489a-b45b-ba3d624c40c5">
+
+
 You will see all the records have been generated 
 
 
