@@ -87,7 +87,7 @@ Each employee is assigned a leave profile in the employee profile.
 <img width="1044" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c4605865-3811-4972-b963-c25dc1c60141">
 
 
-As you notice in the screenshot above, one leave profile generally holds many leave types and you can configure each leave type for the leave profile. If the leave policy varies from one group of employees to a different group, you may consider more than one leave profile to fit requirements.
+As you may have noticed in the screenshot above, one leave profile generally holds many leave types and you can configure each leave type for the leave profile. If the leave policy varies from one group of employees to a different group, you may consider more than one leave profile to fit requirements.
 
 To Create or modify the details configuration of a leave type, click on the create or edit button that will bring the following screen to maintain the leave type within the leave profile.
 
