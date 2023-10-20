@@ -1,7 +1,7 @@
 ### HUMAN RESOURCES INFORMATION SYSTEM
 
 1. [Organization and talent management](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management)
-2. Hiring management
+2. [Hiring management](https://github.com/inteacc/hrishelp/wiki/Hiring-management)
 3. Performance management
 4. Leave and attendance
 5. [Loan Management](https://github.com/inteacc/hrishelp/wiki/LOAN-MANAGEMENT)
