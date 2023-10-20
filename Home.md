@@ -7,4 +7,4 @@
 5. [Loan Management](https://github.com/inteacc/hrishelp/wiki/LOAN-MANAGEMENT)
 6. [Payroll management](https://github.com/inteacc/erphelp/wiki/Payroll-management)
 7. Learning & development
-8. Funds management
+8. [Funds management](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management)
