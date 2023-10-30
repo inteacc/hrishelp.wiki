@@ -47,8 +47,11 @@ Some info is automatically populated based on the salary period e.g. calendar ye
 ### Bonus order
 In order to process any bonus, a Bonus Order has to be created and approved. The bonus order defines the criteria by which employees will be entitled to a full or partial bonus as well and parameters are used to calculate the amount of bonus. The bonus rule included in the bonus order applies to all employees by default. However, in some exceptional cases, this rule may differ from one group of employees to another as well and even it can be exceptional at any individual employee level. Considering these exceptional needs, there is an option where you can define the bonus order rule exception for any payroll group of employees or any employees in the same bonus order. 
 
-A bonus order can be created for one or multiple companies.
+A bonus order can be created for one or multiple companies and the "Selected" column of the table should be checked to indicate the bonus is applicable to the company.
 
+<img width="1084" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4e6e1740-dd29-4a7c-bca1-4f21e5fc5796">
+
+If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
 
 ## PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
