@@ -13,8 +13,28 @@ There is a comprehensive set of information that can be maintained for employees
 
 There are many master data that need to be created before an employee can be created.
 
-
 When an employee is created, the Job position is automatically populated by the respective employee profile.
+
+Some important fields of employee profile are:
+* Employment status: This field is used to indicate if the employee is Active or in some other status. This field is very important to have the salary of an employee processed in payroll.
+* Join date actual: This field is used to calculate the length of service and different entitlements defined based on the length of service. The first month's salary is also dependent on this date to calculate the partial month's salary.
+* Company, Operating location, etc.: These fields are in the "Organization" tab. that identifies where an employee belongs to.  
+* Payroll group: This is in the employment tab. This is used to classify and assign different employees in defining payroll rules.
+* Employee grade, sub-grade: this is used to guide employee compensation and promotion
+* Employee category: Different payroll rules are also defined at the employee category level. This is a very important field in the employee profile.
+
+* The usage of the following fields in the "Leave & attend config" tab:
+- Attend card ID: Use this field to have a reference field in the attendance system as employee ID.
+- Schedule work calendar: If checked, the employee will be included in work calendar scheduling
+- Attend latitude: Used when the mobile apps is used for attendance.
+- Attend longitude: Used when the mobile apps is used for attendance.
+- Holiday calendar: Holiday calendar for the employee
+- Leave calendar: Leave calendar applicable to the employee
+- Leave profile: Leave profile applicable to the employee
+- Work shift rotated: Check for those employees who works in shifts
+- Work shift: Default shift of the employee
+- Weekend day name: Default weekend of the employee
+ 
 
 
 ## 04. Job Confirmation
