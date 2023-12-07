@@ -35,6 +35,7 @@ Some important fields of employee profile are:
 - Work shift: Default shift of the employee
 - Weekend day name: Default weekend of the employee
  
+Salary is also defined in Employee profile in "Salary" tab
 
 
 ## 04. Job Confirmation
