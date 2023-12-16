@@ -1,0 +1,62 @@
+
+## Security and user access management
+
+### User roles
+
+User roles and business user roles are defined by the system administrator of the Inteacc HCM application. 
+
+There are two types of roles you can create -
+1) Resource roles
+2) Row-level roles
+
+The resource roles may contain one or more child resource roles. This is done mainly in two steps depending on how many hierarchies you choose to build on the user access management since a child resource role may contain children resource roles.
+
+* Resource role: This is created for individual transactions with full or sub-section of access privilege.
+* Resource role with children resource roles: One or more user roles can be used to create such roles.
+
+The resource roles name is a text field, therefore the system will accept any type of name you may consider. However, in order to organize it properly, we would recommend the following coding principle:
+
+
+| Segment Seq.| Digits | Name                | Description                                                |
+|-------------|--------|---------------------|------------------------------------------------------------|
+| 1           | 2      | Application module  | Enter the module code in 2 digits                          |
+| 2           | 3      | Role code           | 3 digits main role code. Use "-" between segments 1 and 2   |
+| 3           | 1      | CRUD privilage.     | CRUD action indicator in 1 digit                           |
+
+
+Example
+
+<img width="709" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1d3f68f3-70e9-4b6b-8ca3-5fe300dbfaf8"> <br>
+
+1. Segment 1: Application module codes
+
+| Module code  | Module name                                         |
+|--------------|-----------------------------------------------------|
+| 01           | Master data General                                 |
+| 02           | Organization and compensation management            |
+| 03           | Hiring management                                   |
+| 04           | Talents and succession planning                     |
+| 05           | Performance management                              |
+| 07           | Leave and attendance                                |
+| 08           | Payroll                                             |
+| 09           | Loan management                                     |
+| 08           | Income tax                                          |
+| 09           | Employee fund                                       |
+
+
+2. Segment 2 - Role code
+
+Start with 001 and increment by 1
+
+
+3. Segment 3 - CRUD privilage
+
+| Value | Meaning                                                                                         |
+|-------|-------------------------------------------------------------------------------------------------|
+| 1     | When the role is defined with all the access privileges i.e. CRUD - Create, Read, Update, Delete. |
+| 2     | Create privilege only                                                                           |
+| 3     | Read only                                                                                       |
+| 4     | Update only                                                                                     |
+| 5     | Delete only                                                                                     |
+| 6     | Create, Read, Update (no delete)                                                                |
+
