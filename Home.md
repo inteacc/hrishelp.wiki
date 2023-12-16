@@ -8,3 +8,4 @@
 6. [Payroll management](https://github.com/inteacc/erphelp/wiki/Payroll-management)
 7. Learning & development
 8. [Funds management](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management)
+9. System administration and technical guide
