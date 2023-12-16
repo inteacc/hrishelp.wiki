@@ -1,7 +1,7 @@
 
-## Security and user access management
+# Security and user access management
 
-### User roles
+## User roles
 
 User roles and business user roles are defined by the system administrator of the Inteacc HCM application. 
 
@@ -28,7 +28,7 @@ Example
 
 <img width="709" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1d3f68f3-70e9-4b6b-8ca3-5fe300dbfaf8"> <br>
 
-1. Segment 1: Application module codes
+### 1. Segment 1: Application module codes
 
 | Module code  | Module name                                         |
 |--------------|-----------------------------------------------------|
@@ -44,12 +44,12 @@ Example
 | 09           | Employee fund                                       |
 
 
-2. Segment 2 - Role code
+### 2. Segment 2 - Role code
 
 Start with 001 and increment by 1
 
 
-3. Segment 3 - CRUD privilage
+### 3. Segment 3 - CRUD privilage
 
 | Value | Meaning                                                                                         |
 |-------|-------------------------------------------------------------------------------------------------|
