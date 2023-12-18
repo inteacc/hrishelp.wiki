@@ -69,4 +69,5 @@ Start with 001 and increment by 1
 | 3     | Update only                                                                                     |
 | 4     | Delete only                                                                                     |
 | 5     | Create, Read, Update (no delete)                                                                |
+| 6     | Read entity and attributes only (no menu access)                                                |
 
