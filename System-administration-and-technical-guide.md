@@ -46,7 +46,16 @@ Example
 
 ### 2. Segment 2 - Role code
 
+Role codes will have 3 different categories for which the serial starts as defined below:
+
+
 Start with 001 and increment by 1
+
+| Category name   | Sequence                                                                                         |
+|-----------------|-------------------------------------------------------------------------------------------------|
+| Master data     | Start with 101. each role code will have 0 for all CRUD and part of CRUD as defined in section 3 below |
+| Transactions    | Start with 501
+| Business roles or parent role | 901        |                                                                           |
 
 
 ### 3. Segment 3 - CRUD privilage
