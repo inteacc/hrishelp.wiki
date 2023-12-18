@@ -20,13 +20,13 @@ The resource roles name is a text field, therefore the system will accept any ty
 | Segment Seq.| Digits | Name                | Description                                                |
 |-------------|--------|---------------------|------------------------------------------------------------|
 | 1           | 2      | Application module  | Enter the module code in 2 digits                          |
-| 2           | 3      | Role code           | 3 digits main role code. Use "-" between segments 1 and 2   |
+| 2           | 2      | Role code           | 2 digits main role code. Use "-" between segments 1 and 2   |
 | 3           | 1      | CRUD privilage.     | CRUD action indicator in 1 digit                           |
 
 
 Example
 
-<img width="989" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4abd70d4-0e1d-4358-b290-4cd3edf043e0">
+<img width="1066" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8e65a0ac-4d32-4a2d-b019-c2eec112b288">
 
 
 ### 1. Segment 1: Application module codes
@@ -54,9 +54,9 @@ Start with 001 and increment by 1
 
 | Category name   | Sequence                                                                                         |
 |-----------------|-------------------------------------------------------------------------------------------------|
-| Master data     | Start with 101. <br/> Each role code will have 0 for all CRUD and part of CRUD as defined in section 3 below |
-| Transactions    | Start with 501
-| Business roles or parent role | 901        |                                                                           |
+| Master data     | Start with 11. <br/> Each role code will have 0 for all CRUD and part of CRUD as defined in section 3 below |
+| Transactions    | Start with 41
+| Business roles or parent role | 91        |                                                                           |
 
 
 ### 3. Segment 3 - CRUD privilage
