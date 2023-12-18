@@ -63,10 +63,10 @@ Start with 001 and increment by 1
 
 | Value | Meaning                                                                                         |
 |-------|-------------------------------------------------------------------------------------------------|
-| 1     | When the role is defined with all the access privileges i.e. CRUD - Create, Read, Update, Delete. |
-| 2     | Create privilege only                                                                           |
-| 3     | Read only                                                                                       |
-| 4     | Update only                                                                                     |
-| 5     | Delete only                                                                                     |
-| 6     | Create, Read, Update (no delete)                                                                |
+| 0     | When the role is defined with all the access privileges i.e. CRUD - Create, Read, Update, Delete. |
+| 1     | Create privilege only                                                                           |
+| 2     | Read only                                                                                       |
+| 3     | Update only                                                                                     |
+| 4     | Delete only                                                                                     |
+| 5     | Create, Read, Update (no delete)                                                                |
 
