@@ -26,7 +26,8 @@ The resource roles name is a text field, therefore the system will accept any ty
 
 Example
 
-<img width="709" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1d3f68f3-70e9-4b6b-8ca3-5fe300dbfaf8"> <br>
+<img width="989" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4abd70d4-0e1d-4358-b290-4cd3edf043e0">
+
 
 ### 1. Segment 1: Application module codes
 
@@ -53,7 +54,7 @@ Start with 001 and increment by 1
 
 | Category name   | Sequence                                                                                         |
 |-----------------|-------------------------------------------------------------------------------------------------|
-| Master data     | Start with 101. each role code will have 0 for all CRUD and part of CRUD as defined in section 3 below |
+| Master data     | Start with 101. <br/> Each role code will have 0 for all CRUD and part of CRUD as defined in section 3 below |
 | Transactions    | Start with 501
 | Business roles or parent role | 901        |                                                                           |
 
