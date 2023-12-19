@@ -5,3 +5,11 @@ Hiring steps in the hiring plan are generated automatically when a hiring plan i
 
 When the user loads this screen, the system automatically displays only those tasks which is owned by the user as HR coordinator and it is ready for action by default.
 
+
+Selection
+
+<img width="1973" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7f584bb6-01b5-4b15-b9fd-fe31d2734686">
+
+For selection, you will find an Edit button to select the candidate and update the decision. If you select the candidate this edit button will be editable click it to open a dialog to edit
+
+
