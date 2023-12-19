@@ -1,3 +1,6 @@
+## Hiring management overview:
+
+<img width="1709" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8ce1b543-42c9-4dab-8174-60efa6bfdb62">
 
 
 ## Hiring process steps tracker
@@ -6,7 +9,7 @@ Hiring steps in the hiring plan are generated automatically when a hiring plan i
 When the user loads this screen, the system automatically displays only those tasks which is owned by the user as HR coordinator and it is ready for action by default.
 
 
-Selection
+## Selection
 
 <img width="1973" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7f584bb6-01b5-4b15-b9fd-fe31d2734686">
 
