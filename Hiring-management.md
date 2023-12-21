@@ -5,6 +5,9 @@
 
 
 ## Hiring plan
+Inteacc HCM Hiring system has a planning engine to automatically generate the hiring plan with pre-defined rules and standards of the company. This plan can be fine-tuned by the authorized user.
+
+<img width="1786" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/17621480-bf34-4ca5-aafc-5e73eb7d986f">
 
 
 ## Hiring process steps tracker
@@ -12,7 +15,10 @@ Hiring steps in the hiring plan are generated automatically when a hiring plan i
 
 When the user loads this screen, the system automatically displays only those tasks which is owned by the user as HR coordinator and it is ready for action by default.
 
-The hiring steps which are not an interview or not a test can be updated directly from the tracker. However, this the hiring plan step is related to an interview or test then it will show uneditable in the tracker. The completion status in integrated with the respective test schedule status. When all tests of the hiring process step is complete, the hiring process step status is automatically updated.
+<img width="1796" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2fdd0ba9-2970-4bbe-a4f6-72ef9ee7025b">
+
+
+The hiring steps which are not an interview or not a test can be updated directly from the tracker. However, if the hiring plan step is related to an interview or test then the "Update" button will not open the status update screen rather the user will get information that it is not editable directly from the tracker. The completion status is integrated with the status of the respective test scheduled. When all tests of the hiring process step are complete, the hiring process step status will automatically be updated.
 
 
 ## Selection
