@@ -78,4 +78,75 @@ Start with 001 and increment by 1
 Create the master data according to the following sequence
 
 ### General master data
+1. Business Industries
+1. Continents
+1. Currency
+1. Country and provinces
+1. Holiday
+1. Holiday Calendar
+1. Punctual attend criteria
+1. OT rounding rules
+1. Workshift
+1. Workshift rotate rules
+1. Operating location
+1. Unit of measure
+1. Religion
+1. District
+1. Hierarchy Group
+1. Hierarchies
+1. Company
+
+
+### Accounts
+1. Account Group
+1. Account
+1. Bank Category
+1. Bank
+1. Bank branch
+1. Bank account
+1. Cash account
+1. Cost centre category
+1. Cost centre group
+1. Cost centre
+1. Financial year
+
+### Tax
+1. Tax authority
+1. Tax profile
+
+
+### Organization
+1. Job family
+1. Functional area
+1. Department
+1. Section
+1. Employee group
+1. Empl grades
+1. Empl category
+1. Designation
+
+### Leave & attendance
+1. Leave type
+1. Late penalties
+1. Leave year
+1. Leave profile
+
+
+### Payroll
+1. Calc methods
+1. Income year
+1. Allowance
+1. Payroll rules
+1. Payscale structure
+1. Payscale
+1. OT rounding rules
+1. Control account Prs
+
+### Employee funds
+1. Employee fund profile
+1. Financial year
+1. Fund rules
+
+
+
 
