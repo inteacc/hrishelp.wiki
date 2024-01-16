@@ -31,7 +31,7 @@ Salary can be processed for the full month or fractions of it.
 
 Based on what you select, the "Date to" is automatically updated.
 
-In case you process a faction of a month's salary, the next salary will take the "Date to"  plus 1 as "Date from" automatically, you don't have to worry about when as the last salary is processed.
+In case you process a fraction of a month's salary, the next salary will take the "Date to"  plus 1 as "Date from" automatically, you don't have to worry about when the last salary is processed.
 
 ### Bonus only
 This indicates the processed salary includes only bonuses, not any salary of the employees. When this option is selected, selection of bonus order will be mandatory.
