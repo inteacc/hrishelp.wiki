@@ -15,7 +15,7 @@ In order to automatically update the approval status, you have two alternative o
 
 ### 2. Schedule the job in the database
 
-#### SQL Server
+#### SQL SERVER
 To run a stored procedure in SQL Server at regular intervals, you can use SQL Server Agent to create a SQL Server Agent Job. Here are the steps to create a job that runs your stored procedure every 5 minutes:
 
 a) Create a SQL Server Agent Job:
@@ -60,65 +60,66 @@ Now, the SQL Server Agent Job is configured to run your stored procedure every 5
 Note: The ability to create SQL Server Agent Jobs may require appropriate permissions. If you encounter any issues, check your permissions or consult with your database administrator.
 
 
-`-- ================================================`
-`-- Template generated from Template Explorer using:`
-`-- Create Procedure (New Menu).SQL`
-`--`
-`-- Use the Specify Values for Template Parameters `
-`-- command (Ctrl-Shift-M) to fill in the parameter `
-`-- values below.`
-`--`
-`-- This block of comments will not be included in`
-`-- the definition of the procedure.`
-`-- ================================================`
-`SET ANSI_NULLS ON`
-`GO`
-`SET QUOTED_IDENTIFIER ON`
-`GO`
-`-- =============================================`
-`-- Author:		<Author,,Name>`
-`-- Create date: <Create Date,,>`
-`-- Description:	<Description,,>`
-`-- =============================================`
-`ALTER PROCEDURE spWF_UpdateOriginalDocStatus `
-	`-- Add the parameters for the stored procedure here`
-	
-`AS`
-`BEGIN`
-	`-- SET NOCOUNT ON added to prevent extra result sets from`
-	`-- interfering with SELECT statements.`
-	`SET NOCOUNT ON;`
+```sql
+-- ================================================
+-- Template generated from Template Explorer using:
+-- Create Procedure (New Menu).SQL
+--
+-- Use the Specify Values for Template Parameters
+-- command (Ctrl-Shift-M) to fill in the parameter
+-- values below.
+--
+-- This block of comments will not be included in
+-- the definition of the procedure.
+-- ================================================
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:      <Author,,Name>
+-- Create date: <Create Date,,>
+-- Description: <Description,,>
+-- =============================================
+ALTER PROCEDURE spWF_UpdateOriginalDocStatus 
+    -- Add the parameters for the stored procedure here
 
-	`DECLARE @TableName NVARCHAR(255)`
-	`DECLARE @EntityIdColumn NVARCHAR(255)`
-	`DECLARE @IdColumn NVARCHAR(255)`
-	`DECLARE @UpdateQuery NVARCHAR(MAX)`
-	
-	`DECLARE @CursorStatus INT;`
-	`DECLARE @WorkflowStatus INT`
+AS
+BEGIN
+    -- SET NOCOUNT ON added to prevent extra result sets from
+    -- interfering with SELECT statements.
+    SET NOCOUNT ON;
 
-	`DECLARE UpdateCursor CURSOR LOCAL FAST_FORWARD FOR `
-		`SELECT DISTINCT ENTITY_NAME, ENTITY_ID, ID, WORKFLOW_STATUS FROM [dbo].[MDG_WF_MAIN_DOC_UPDATE]`
+    DECLARE @TableName NVARCHAR(255)
+    DECLARE @EntityIdColumn NVARCHAR(255)
+    DECLARE @IdColumn NVARCHAR(255)
+    DECLARE @UpdateQuery NVARCHAR(MAX)
 
-	`OPEN UpdateCursor`
+    DECLARE @CursorStatus INT;
+    DECLARE @WorkflowStatus INT
 
-	
-	`FETCH NEXT FROM UpdateCursor INTO @TableName, @EntityIdColumn, @IdColumn, @WorkflowStatus`
+    DECLARE UpdateCursor CURSOR LOCAL FAST_FORWARD FOR 
+        SELECT DISTINCT ENTITY_NAME, ENTITY_ID, ID, WORKFLOW_STATUS FROM [dbo].[MDG_WF_MAIN_DOC_UPDATE]
 
-	`WHILE @@FETCH_STATUS = 0`
-	`BEGIN`
-		`SET @UpdateQuery = 'UPDATE ' + QUOTENAME(@TableName) + ' SET [PROCESS_STATE] = CASE WHEN ' + CAST(@WorkflowStatus AS NVARCHAR(10)) + ' = 30 THEN 60 WHEN ' + CAST(@WorkflowStatus AS NVARCHAR(10)) + ' = 60 THEN 30 ELSE [PROCESS_STATE] END WHERE [ID] = ''' + REPLACE(@EntityIdColumn, '''', '''''') + '''';`
+    OPEN UpdateCursor
 
-		`EXEC sp_executesql @UpdateQuery`
+    FETCH NEXT FROM UpdateCursor INTO @TableName, @EntityIdColumn, @IdColumn, @WorkflowStatus
 
-		`UPDATE [dbo].[MDG_WF_MAIN_DOC_UPDATE] SET ORIGINAL_DOC_UPDATED = 1, ORIGINAL_DOC_UPDATE_DATE = CURRENT_TIMESTAMP WHERE ID = @IdColumn`
+    WHILE @@FETCH_STATUS = 0
+    BEGIN
+        SET @UpdateQuery = 'UPDATE ' + QUOTENAME(@TableName) + ' SET [PROCESS_STATE] = CASE WHEN ' + CAST(@WorkflowStatus AS NVARCHAR(10)) + ' = 30 THEN 60 WHEN ' + CAST(@WorkflowStatus AS NVARCHAR(10)) + ' = 60 THEN 30 ELSE [PROCESS_STATE] END WHERE [ID] = ''' + REPLACE(@EntityIdColumn, '''', '''''') + ''';'
 
-		`FETCH NEXT FROM UpdateCursor INTO @TableName, @EntityIdColumn, @IdColumn, @WorkflowStatus`
-	`END`
+        EXEC sp_executesql @UpdateQuery
 
-`END`
-`GO`
+        UPDATE [dbo].[MDG_WF_MAIN_DOC_UPDATE] SET ORIGINAL_DOC_UPDATED = 1, ORIGINAL_DOC_UPDATE_DATE = CURRENT_TIMESTAMP WHERE ID = @IdColumn
 
+        FETCH NEXT FROM UpdateCursor INTO @TableName, @EntityIdColumn, @IdColumn, @WorkflowStatus
+    END
+
+END
+GO
+
+```
 
 # Security and user access management
 
