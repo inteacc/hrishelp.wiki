@@ -1,4 +1,125 @@
 
+# Workflow
+## Create the workflow profile for the screen
+
+
+## Configure workflow
+
+
+## Background job
+You can schedule a background job to run a program to update the approval status of different documents e.g. When the workflow is fully approved/declined, the approval status of the original document e.g. Leave application, hiring request etc. to be updated automatically.
+
+In order to automatically update the approval status, you have two alternative options:
+1) Quartz job in Inteacc
+2) Schedule job in the database
+
+### 2. Schedule the job in the database
+
+#### SQL Server
+To run a stored procedure in SQL Server at regular intervals, you can use SQL Server Agent to create a SQL Server Agent Job. Here are the steps to create a job that runs your stored procedure every 5 minutes:
+
+a) Create a SQL Server Agent Job:
+
+Open SQL Server Management Studio (SSMS).
+Connect to your SQL Server instance.
+Expand the "SQL Server Agent" node in Object Explorer.
+Right-click on "Jobs" and choose "New Job..."
+
+b) Configure the Job:
+
+Provide a meaningful name for the job in the "Name" field.
+
+In the "Steps" section, click "New" to add a new job step.
+
+In the "General" tab of the New Job Step dialog:
+
+c) Enter a name for the step.
+Choose "Transact-SQL Script (T-SQL)" as the type.
+Enter the T-SQL code to execute your stored procedure, for example:
+sql
+Copy code
+`EXEC spWF_UpdateOriginalDocStatus;`
+
+In the "Advanced" tab, you can set the "On success action" and "On failure action" according to your requirements.
+
+Click "OK" to save the job step.
+
+d) Schedule the Job:
+
+In the "Schedules" section of the "New Job" dialog, click "New" to create a new schedule.
+In the "New Job Schedule" dialog:
+Enter a name for the schedule.
+Choose "Occurs every" and set the frequency to "5" minutes.
+Click "OK" to save the schedule.
+Review and Save:
+
+Review the configuration of your job.
+Click "OK" to save the job.
+Now, the SQL Server Agent Job is configured to run your stored procedure every 5 minutes. It's important to ensure that SQL Server Agent is running.
+
+Note: The ability to create SQL Server Agent Jobs may require appropriate permissions. If you encounter any issues, check your permissions or consult with your database administrator.
+
+
+`-- ================================================`
+`-- Template generated from Template Explorer using:`
+`-- Create Procedure (New Menu).SQL`
+`--`
+`-- Use the Specify Values for Template Parameters `
+`-- command (Ctrl-Shift-M) to fill in the parameter `
+`-- values below.`
+`--`
+`-- This block of comments will not be included in`
+`-- the definition of the procedure.`
+`-- ================================================`
+`SET ANSI_NULLS ON`
+`GO`
+`SET QUOTED_IDENTIFIER ON`
+`GO`
+`-- =============================================`
+`-- Author:		<Author,,Name>`
+`-- Create date: <Create Date,,>`
+`-- Description:	<Description,,>`
+`-- =============================================`
+`ALTER PROCEDURE spWF_UpdateOriginalDocStatus `
+	`-- Add the parameters for the stored procedure here`
+	
+`AS`
+`BEGIN`
+	`-- SET NOCOUNT ON added to prevent extra result sets from`
+	`-- interfering with SELECT statements.`
+	`SET NOCOUNT ON;`
+
+	`DECLARE @TableName NVARCHAR(255)`
+	`DECLARE @EntityIdColumn NVARCHAR(255)`
+	`DECLARE @IdColumn NVARCHAR(255)`
+	`DECLARE @UpdateQuery NVARCHAR(MAX)`
+	
+	`DECLARE @CursorStatus INT;`
+	`DECLARE @WorkflowStatus INT`
+
+	`DECLARE UpdateCursor CURSOR LOCAL FAST_FORWARD FOR `
+		`SELECT DISTINCT ENTITY_NAME, ENTITY_ID, ID, WORKFLOW_STATUS FROM [dbo].[MDG_WF_MAIN_DOC_UPDATE]`
+
+	`OPEN UpdateCursor`
+
+	
+	`FETCH NEXT FROM UpdateCursor INTO @TableName, @EntityIdColumn, @IdColumn, @WorkflowStatus`
+
+	`WHILE @@FETCH_STATUS = 0`
+	`BEGIN`
+		`SET @UpdateQuery = 'UPDATE ' + QUOTENAME(@TableName) + ' SET [PROCESS_STATE] = CASE WHEN ' + CAST(@WorkflowStatus AS NVARCHAR(10)) + ' = 30 THEN 60 WHEN ' + CAST(@WorkflowStatus AS NVARCHAR(10)) + ' = 60 THEN 30 ELSE [PROCESS_STATE] END WHERE [ID] = ''' + REPLACE(@EntityIdColumn, '''', '''''') + '''';`
+
+		`EXEC sp_executesql @UpdateQuery`
+
+		`UPDATE [dbo].[MDG_WF_MAIN_DOC_UPDATE] SET ORIGINAL_DOC_UPDATED = 1, ORIGINAL_DOC_UPDATE_DATE = CURRENT_TIMESTAMP WHERE ID = @IdColumn`
+
+		`FETCH NEXT FROM UpdateCursor INTO @TableName, @EntityIdColumn, @IdColumn, @WorkflowStatus`
+	`END`
+
+`END`
+`GO`
+
+
 # Security and user access management
 
 ## User roles
