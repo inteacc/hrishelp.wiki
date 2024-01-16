@@ -195,7 +195,7 @@ Start with 001 and increment by 1
 | 6     | Read entity and attributes only (no menu access)                                                |
 
 
-# Configuration and master data
+# 3 - Configuration and master data
 
 ## Master data: create 
 Create the master data according to the following sequence
