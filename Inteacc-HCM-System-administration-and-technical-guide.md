@@ -59,6 +59,7 @@ Now, the SQL Server Agent Job is configured to run your stored procedure every 5
 
 Note: The ability to create SQL Server Agent Jobs may require appropriate permissions. If you encounter any issues, check your permissions or consult with your database administrator.
 
+## Stored procedure - to update the main document approval status after workflow completion
 
 ```sql
 -- ================================================
