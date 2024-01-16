@@ -49,7 +49,7 @@ In order to process any bonus, a Bonus Order has to be created and approved. The
 
 A bonus order can be created for one or multiple companies and the "Selected" column of the table should be checked to indicate the bonus is applicable to the company.
 
-<img width="1084" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4e6e1740-dd29-4a7c-bca1-4f21e5fc5796">
+<img width="1572" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/0f113d08-a42a-436d-a27f-37e82be21a4c">
 
 If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
 
