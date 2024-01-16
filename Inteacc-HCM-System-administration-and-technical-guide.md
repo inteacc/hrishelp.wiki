@@ -1,19 +1,19 @@
 
 # 1 - Workflow
-## Create the workflow profile for the screen
+## 1.1 Create the workflow profile for the screen
 
 
-## Configure workflow
+## 1.2 Configure workflow
 
 
-## Background job
+## 1.3 Background job
 You can schedule a background job to run a program to update the approval status of different documents e.g. When the workflow is fully approved/declined, the approval status of the original document e.g. Leave application, hiring request etc. to be updated automatically.
 
 In order to automatically update the approval status, you have two alternative options:
 1) Quartz job in Inteacc
 2) Schedule job in the database
 
-### 2. Schedule the job in the database
+### 1.3.1. Schedule the job in the database
 
 #### SQL SERVER
 To run a stored procedure in SQL Server at regular intervals, you can use SQL Server Agent to create a SQL Server Agent Job. Here are the steps to create a job that runs your stored procedure every 5 minutes:
@@ -124,7 +124,7 @@ GO
 
 # 2 - Security and user access management
 
-## User roles
+## 2.1 User roles
 
 User roles and business user roles are defined by the system administrator of the Inteacc HCM application. 
 
@@ -197,7 +197,7 @@ Start with 001 and increment by 1
 
 # 3 - Configuration and master data
 
-## Master data: create 
+## 3.1 Master data: create 
 Create the master data according to the following sequence
 
 ### General master data
