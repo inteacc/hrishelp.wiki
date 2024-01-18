@@ -29,7 +29,7 @@ The concept is, that the interviewers will log in to the Inteacc HR system when 
 
 <img width="1800" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/33897d27-e642-45ae-99f1-fdc8e5c6cf40">
 
-When the score in qualitative assessment is done by the interviewer, the software system automatically calculates the total score in real-time.
+When the score in qualitative assessment is done by the interviewer, the software system automatically calculates the total score in real time.
 
 ## Selection
 
@@ -37,4 +37,5 @@ When the score in qualitative assessment is done by the interviewer, the softwar
 
 For selection, you will find an Edit button to select the candidate and update the decision. If you select the candidate this edit button will be editable click it to open a dialog to edit
 
+The candidates will be selected or put in pipelines (waiting list) from the next best candidates so that in case the selected candidate refuses to accept the job offer, the management can select from the pipelines.
 
