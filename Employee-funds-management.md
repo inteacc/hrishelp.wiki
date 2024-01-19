@@ -7,7 +7,7 @@ Employee funds could be either of the following categories -
 * DPS fund
 
 ## Membership
-From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund. On your right-hand side table that shows the new employees, you can select one or more employees and then click on "Add to member" (2) This will prompt a small window to input the Date (3) of membership. After you enter the membership date, the system will automatically create members.
+From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create the membership of those employees.
  
 <img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
 
