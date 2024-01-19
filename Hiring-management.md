@@ -28,6 +28,7 @@ The hiring steps which are not an interview or not a test can be updated directl
 The concept is, that the interviewers will log in to the Inteacc HR system when interviewing and update the scores in real time.
 
 <img width="1800" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/33897d27-e642-45ae-99f1-fdc8e5c6cf40">
+![interview_assessment](https://github.com/inteacc/hrishelp/assets/96451852/aa6f9a3d-81b1-4a94-82ab-c20c4af9fd60)
 
 When the score in qualitative assessment is done by the interviewer, the software system automatically calculates the total score in real time.
 
