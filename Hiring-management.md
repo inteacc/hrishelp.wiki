@@ -5,7 +5,12 @@
 
 
 ## Hiring plan
-Inteacc HCM Hiring system has a planning engine to automatically generate the hiring plan with pre-defined rules and standards of the company. This plan can be fine-tuned by the authorized user.
+Inteacc HCM Hiring system has a planning engine to automatically generate the hiring plan with pre-defined rules and standards of the company. 
+
+
+![hiringPlan](https://github.com/inteacc/hrishelp/assets/96451852/ca7d63b9-8341-4a3f-ab9f-d182983dee5f)
+
+This plan can be fine-tuned by the authorized user.
 
 <img width="1786" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/17621480-bf34-4ca5-aafc-5e73eb7d986f">
 
