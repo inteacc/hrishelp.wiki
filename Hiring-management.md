@@ -31,6 +31,7 @@ The hiring steps which are not an interview or not a test can be updated directl
 Schedule interview for the short-listed candidates. When you select a hiring request, the system will automatically select the right next hiring plan step as well as load all the short-listed applicants to set the interview date-time.
 
 <img width="1792" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c495e9e-1237-47ea-996e-cd92909ab619">
+
 <br/>
 To select interviewers, select the tab "Interviewers" and click the selection button which will show up the interviewers. You can select one or many by clicking the checkbox and hit Ok to populate them all in the interview of the interview schedule.
 
