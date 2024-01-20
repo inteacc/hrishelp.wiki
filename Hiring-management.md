@@ -33,6 +33,8 @@ The hiring steps which are not an interview or not a test can be updated directl
 
 Schedule interviews for the short-listed candidates. When you select a hiring request, the system will automatically select the right next hiring plan step as well as load all the short-listed applicants to set the interview date-time.
 
+![InterviewSchedule](https://github.com/inteacc/hrishelp/assets/96451852/5f210256-41ec-4da3-9171-67f2d9ceeec3)
+
 <img width="1792" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c495e9e-1237-47ea-996e-cd92909ab619">
 
 
