@@ -35,14 +35,10 @@ Schedule interviews for the short-listed candidates. When you select a hiring re
 
 ![InterviewSchedule](https://github.com/inteacc/hrishelp/assets/96451852/5f210256-41ec-4da3-9171-67f2d9ceeec3)
 
-<img width="1792" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c495e9e-1237-47ea-996e-cd92909ab619">
-
 
 
 To select interviewers, select the tab "Interviewers" and click the selection button which will show up the interviewers. You can select one or many by clicking the checkbox and hitting OK to populate them all in the interview of the interview schedule.
 
-
-<img width="1799" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9e316d08-05e7-4c03-8dbe-e5a4d29ab528">
 
 
 ## Interview - Assessment
