@@ -25,7 +25,7 @@ When the user loads this screen, the system automatically displays only those ta
 
 The hiring steps which are not an interview or not a test can be updated directly from the tracker. However, if the hiring plan step is related to an interview or test then the "Update" button will not open the status update screen rather the user will get information that it is not editable directly from the tracker. The completion status is integrated with the status of the respective test scheduled. When all tests of the hiring process step are complete, the hiring process step status will automatically be updated.
 
-
+<br/>
 ## Interview schedule
 
 Schedule interview for the short-listed candidates. When you select a hiring request, the system will automatically select the right next hiring plan step as well as load all the short-listed applicants to set the interview date-time.
