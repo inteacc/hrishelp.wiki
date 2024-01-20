@@ -28,6 +28,10 @@ The hiring steps which are not an interview or not a test can be updated directl
 
 ## Interview schedule
 
+Schedule interview for the short-listed candidates. When you select a hiring request, the system will automatically select the right next hiring plan step as well as load all the short-listed applicants to set the interview date-time.
+
+<img width="1792" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c495e9e-1237-47ea-996e-cd92909ab619">
+
 
 ## Interview - Assessment
 The concept is, that the interviewers will log in to the Inteacc HR system when interviewing and update the scores in real time.
