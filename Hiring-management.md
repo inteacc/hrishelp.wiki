@@ -18,7 +18,9 @@ This plan can be fine-tuned by the authorized user.
 ## Hiring process steps tracker
 Hiring steps in the hiring plan are generated automatically when a hiring plan is created. It is created based on the hiring plan configuration used. when a hiring plan is created the first activity is updated as "ready for action" = true while all other action items are updated as false. When a user updates the finish date of the activity, it automatically updates the next action "ready for action" and brings in the "toDo" list of the HR coordinator.
 
+
 When the user loads this screen, the system automatically displays only those tasks which is owned by the user as HR coordinator and it is ready for action by default.
+
 
 <img width="1796" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2fdd0ba9-2970-4bbe-a4f6-72ef9ee7025b">
 
@@ -35,7 +37,8 @@ Schedule interviews for the short-listed candidates. When you select a hiring re
 
 
 
-To select interviewers, select the tab "Interviewers" and click the selection button which will show up the interviewers. You can select one or many by clicking the checkbox and hit Ok to populate them all in the interview of the interview schedule.
+To select interviewers, select the tab "Interviewers" and click the selection button which will show up the interviewers. You can select one or many by clicking the checkbox and hitting OK to populate them all in the interview of the interview schedule.
+
 
 <img width="1799" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9e316d08-05e7-4c03-8dbe-e5a4d29ab528">
 
