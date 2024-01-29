@@ -95,8 +95,18 @@ Description, option, and usage of the fields:
 ### Employee salary approval
 In order to put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
 
-## 
+## Annual Salary review
+Annual salary review is generally done once a year based on the performance rating of the employees which is the result of employee performance appraisal. 
 
+### Salary review event
+As the first step of the salary review, the salary review event should be created that specifies the salary increment budget and % of rewards against different performance ratings.
+
+
+### Salary review and calibration
+When the performance management module is used within Inteacc HCM systems, the performance rating is automatically imported into the annual salary review system. However, in the absence of a performance rating or if the performance module is not used, the managers have the option to update the performance ratings of the employees with his/her scope within the annual review screen.
+
+There are two simple steps to complete the process:
+- Manger 
 ## Master data
 
 ### Job family
