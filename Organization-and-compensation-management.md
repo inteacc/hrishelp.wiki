@@ -75,9 +75,9 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 ### Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
 
-## Compensation management
+## 6 - Compensation management
 
-## Initial salary of the employee
+## 6.1 Initial salary of the employee
 The initial salary of any new employee is updated directly when the employee profile is created (tab: Salary).
 
 <img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ae17498e-955a-41e9-9fe7-0a82c400f964">
@@ -95,7 +95,7 @@ Description, option, and usage of the fields:
 ### Employee salary approval
 In order to put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
 
-## Annual Salary review
+## 6.2 Annual Salary review
 Annual salary review is generally done once a year based on the performance rating of the employees which is the result of employee performance appraisal. 
 
 ### Salary review event
@@ -106,31 +106,33 @@ As the first step of the salary review, the salary review event should be create
 When the performance management module is used within Inteacc HCM systems, the performance rating is automatically imported into the annual salary review system. However, in the absence of a performance rating or if the performance module is not used, the managers have the option to update the performance ratings of the employees with his/her scope within the annual review screen.
 
 There are two simple steps to complete the process:
-- Manger 
-## Master data
+- Manager 
 
-### Job family
+## 7 Offboarding
 
-### Department
+### 7.1 Offboarding activities
+
+### 7.2 Offboarding checklist
+
+
+## 8 Master data
+
+### 8.1 Job family
+
+### 8.2 Department
 
 <img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
 
-## HR Coordinators
+## 8.3 HR Coordinators
 
-## Offboarding
+## 8.4 Employee Group
 
-### Offboarding activities
-
-### Offboarding checklist
-
-## Employee Group
-
-## Employee grade
+## 8.5 Employee grade
 Define the grade and subgrade of the employees.
 <img width="899" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/86c9331b-fa1e-463f-b6e8-7ec48536bc5c">
 
 
-### Employee category
+### 8.6 Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
 <img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9920400e-1a61-4295-8857-b9e1c240098a">
@@ -158,9 +160,9 @@ There are several other attributes you can select from few Tabs to configure the
 
 
 
-### Designation
+### 8.7 Designation
 
-## Section
+### 8.8 Section
 Sections are part of a department where one or more sections make a department. A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
 
 <img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
