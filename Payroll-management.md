@@ -17,7 +17,7 @@ Through this process, the salary is generated for the employees with the payscal
 
 Selection screen
 
-<img width="1631" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/2dceebdf-aa94-4348-b37b-b6b2f71be45d">
+<img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/efec82ad-0270-48ca-b61a-f13f7661f483">
 
 ### Create Salary payscale
 As a prerequisite for the first time, complete the configuration including the [Allowance rates](https://github.com/inteacc/erphelp/wiki/Payroll-management#allowance-rates). Once the allowance rates are defined, you don't need to define it every month as it is a common configuration, reused perpetually. 
@@ -52,6 +52,10 @@ A bonus order can be created for one or multiple companies and the "Selected" co
 <img width="1572" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/0f113d08-a42a-436d-a27f-37e82be21a4c">
 
 If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
+
+### Include arrear salary
+This option will appear active or inactive automatically depending on how you have configured your respective company's payroll rules here. If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
+
 
 ## PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
