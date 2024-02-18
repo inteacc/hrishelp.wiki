@@ -207,11 +207,11 @@ The below table shows how different value selections in different fields of the 
 
 ### Payroll rules
 
-Create and maintain one payroll rule for every company. 
+Create and maintain one payroll rule for every company. The menu option is located in Master data > Payroll.
 
 A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. Thus, Inteacc payroll system presents plenty of benefits in the management and execution of payrolls.
 
-<img width="1792" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9e3b200f-d60b-49bd-886c-7b48a92db678">
+<img width="1713" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/dc2c1a7c-993f-4983-9949-136d236d7159">
 
 <br/>
 <br/>
@@ -232,6 +232,8 @@ A payroll rule configuration is used to steer different calculations and busines
 |Earned leave pay calc method | Select the calculation method used for calculating the notice pay, at the time of separation of the employees or encashed during employment, if the company has such policy |
 | Income tax auto calc.     | Checked, when the tax module of the country is integrated. In such a case, the income tax is automatically calculated and deducted from salary. |
 | Control account         | Selected control account (accounting) is used to use the relevant GL Accounts of the company during processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
+| Incl arrear salary in pr auto         | If you select this option, arrear salary will be included in payroll automatically after it is calculated based on the respective Salary increment/promotion entries of the employees. When the user posts salary increment/promotion only after that the arrear will be calculated. If you do not check this option, your Inteacc system will take it as you like the manual option to select in which payroll cycle you want to include the arrear payment.  |
+| Pay arrear in following month         | If you check this option, when you have selected the above option 'Incl arrear salary in pr auto' then the arrear will be included in the payroll of the following month from the effective date of increment/promotion. Otherwise, it will be in the month of the effective date, if the salary is not paid yet. If the salary is already paid for the effective month, of course the salary will be calculated up to the new period start date as arrear |
 | Operating location and first salary month  | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from Inteacc Payroll system. |
 
 ### Payscale structure
