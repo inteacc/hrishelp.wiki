@@ -54,7 +54,7 @@ A bonus order can be created for one or multiple companies and the "Selected" co
 If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
 
 ### Include arrear salary
-This option will appear active or inactive automatically depending on how you have configured your respective company's payroll rules here. If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
+This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
 
 
 ## PROCESS SALARY
