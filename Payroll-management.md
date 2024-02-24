@@ -95,7 +95,7 @@ The on-hold salary can be released anytime before the salary payment is created 
 
 If the payment has been created from the salary payscale, you can not release the on-hold salary to include it in the salary and payment anymore in order to keep consistency and control. In such cases, you will always have the option to create a Salary payment from salary on hold. 
 
-### Final settlement and salary on-hold
+### Salary on-hold for final settlement
 In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
 
 
