@@ -110,10 +110,17 @@ There are two simple steps to complete the process:
 - Manager 
 
 ## 7 Offboarding
+When the separation is approved, the Inteacc HCM system automatically creates off-boarding activities and the final settlement document.
 
 ### 7.1 Offboarding activities
 
-### 7.2 Offboarding checklist
+### 7.2 Offboarding Checklist
+
+### 7.3 Final settlement
+The final settlement is calculated automatically after it is created automatically at the moment of approval of the employee separation. 
+
+<img width="1424" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8a5bec34-f3dc-4ee7-a7d7-54da9e05a963">
+
 
 
 ## 8 Master data
