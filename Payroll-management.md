@@ -56,6 +56,7 @@ If the "Selected" column is not checked (as above), no bonus for the company emp
 ### Include arrear salary
 This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
 
+The arrear details will be availble to see in menu Payroll > Salary incr arrear [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
 
 ## PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
