@@ -109,6 +109,11 @@ When the performance management module is used within Inteacc HCM systems, the p
 There are two simple steps to complete the process:
 - Manager 
 
+### Salary increase effective from past date
+If the salary increase effective date is in the past for which the salary is already processed, there will be a salary increment document created automatically that you can see from "Payroll > Salary incr arrears" menu. The absolute amount will be also calculated when salary is processed.
+
+This arrear calculation will include also the employee/employer's contribution to the funds (provident fund, gratuity fund etc.)
+
 ## 7 Offboarding
 When the separation is approved, the Inteacc HCM system automatically creates off-boarding activities and the final settlement document.
 
