@@ -61,14 +61,11 @@ The arrear details will be available to see in the menu Payroll > Salary incr ar
 
 ### Arrear salary calculation
 The arrear salary will be calculated automatically by your Inteacc payroll system. 
-|-------------------|----------------
 | When             | The arrear salary is calculated when the salary increment/promotion is posted to an employee's profile. |
-|------------------|------|
-| What and How    | 1) Arrear salary |
-|                 | monthly salary / 30 x days between the effective date and the start date of last salary set ready for payment |
-|                 | 2) Fund contribution |
-|                | The contribution to all fund membership of the employee is also calculated and included in the arrear calculation
-|---------------|------------------|
+|------------------|-------------------------------------------------------------------------------------------------------------|
+| What and How     | 1) Arrear salary monthly salary / 30 x days between the effective date and the start date of last salary set ready for payment |
+|                  | 2) Fund contribution: The contribution to all fund membership of the employee is also calculated and included in the arrear calculation |
+
 
 The arrear salary can be paid in any month's salary as per the arrear salary payment decision/rule of the company.
 
