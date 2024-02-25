@@ -56,7 +56,22 @@ If the "Selected" column is not checked (as above), no bonus for the company emp
 ### Include arrear salary
 This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
 
-The arrear details will be availble to see in menu Payroll > Salary incr arrear [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
+The arrear details will be available to see in the menu Payroll > Salary incr arrear [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
+
+
+### Arrear salary calculation
+The arrear salary will be calculated automatically by your Inteacc payroll system. 
+|-------------------|----------------
+| When             | The arrear salary is calculated when the salary increment/promotion is posted to an employee's profile. |
+|------------------|------|
+| What and How    | 1) Arrear salary |
+|                 | monthly salary / 30 x days between the effective date and the start date of last salary set ready for payment |
+|                 | 2) Fund contribution |
+|                | The contribution to all fund membership of the employee is also calculated and included in the arrear calculation
+|---------------|------------------|
+
+The arrear salary can be paid in any month's salary as per the arrear salary payment decision/rule of the company.
+
 
 ## PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
