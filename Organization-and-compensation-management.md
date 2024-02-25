@@ -114,6 +114,20 @@ If the salary increase effective date is in the past for which the salary is alr
 
 This arrear calculation will include also the employee/employer's contribution to the funds (provident fund, gratuity fund etc.)
 
+### 6.3 Salary review and promotion - ad-hoc
+Salary review and promotion can also be done beyond the annual salary review on ad-hoc basis. Just use the menu option for Salary Incr/promotion.
+
+### 6.4 Posing salary incr/promotion
+Salary reviews and promotions should always be posted after the effective date. Ideally, the effective date is on or before the next payroll start date. 
+
+Example 1: 
+The effective date is 1st July and the payroll dates are from 1st Jul to 31 Jul then this incr/promotion can be posted anytime after the salary June is processed and ready for payment.
+
+Example 2:
+The effective date is 16th July and the payroll dates are from 1st Jul to 31 Jul then this incr/promotion can be posted anytime after the salary July is processed and ready for payment.
+
+If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained  
+
 ## 7 Offboarding
 When the separation is approved, the Inteacc HCM system automatically creates off-boarding activities and the final settlement document.
 
