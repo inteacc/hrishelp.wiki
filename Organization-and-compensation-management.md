@@ -126,7 +126,7 @@ The effective date is 1st July and the payroll dates are from 1st Jul to 31 Jul 
 Example 2:
 The effective date is 16th July and the payroll dates are from 1st Jul to 31 Jul then this incr/promotion can be posted anytime after the salary July is processed and ready for payment.
 
-If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained  
+If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained [in payroll module](https://github.com/inteacc/hrishelp/wiki/Payroll-management#arrear-salary-calculation) 
 
 ## 7 Offboarding
 When the separation is approved, the Inteacc HCM system automatically creates off-boarding activities and the final settlement document.
