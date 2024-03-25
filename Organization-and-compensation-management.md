@@ -1,14 +1,30 @@
 # A- Organization
 
-## 01. Job Position
+## 01. Job profile
+A "job profile" typically refers to a detailed description of a specific job role within an organization. It outlines the responsibilities, duties, qualifications, skills, and other requirements associated with the position. Job profiles are used for various purposes including recruitment, performance evaluation, and career development.
+
+Here are some common elements found in a job profile:
+
+* Job Title: The official title of the position within the organization.
+* Job Summary/Objective: A brief overview of the purpose and objectives of the job role.
+* Key Responsibilities: A list of main tasks and duties that the employee is expected to perform as part of the job.
+* Required Qualifications: Educational background, certifications, and any other qualifications necessary for the role.
+* Skills and Competencies: Specific skills, abilities, and competencies required to perform the job effectively.
+* Experience: Desired level of prior experience in a similar role or industry.
+* Reporting Structure: Information about who the position reports to and who might report to the position.
+* Working Conditions: Details about the working environment, hours, travel requirements, etc.
+
+Job profiles serve as a guideline for both employers and employees. For employers, they help in attracting suitable candidates, setting performance expectations, and facilitating performance evaluations. For employees, they provide clarity on job expectations and help in career planning and development.
+
+## 02. Job Position
 A job position refers to a specific role within an organization that outlines the tasks, responsibilities, and qualifications associated with the position. It is a formal label assigned to a particular job within a company's organizational structure.
 
 A vacancy refers to an open position or job opening within an organization that is available for recruitment and hiring. It represents a position that is currently unoccupied and needs to be filled with a suitable candidate.
 
-### 01.1 Correction in Job Position
+### 02.1 Correction in Job Position
 If there are any changes made in the Job position, the corresponding update in the Employee profile is done automatically. i.e. Job family, department, section, manager position, manager, etc.
 
-## 02. Employee profile
+## 03. Employee profile
 There is a comprehensive set of information that can be maintained for employees. Some information is optional and some are mandatory since those mandatory information is critical to different modules in your HR systems.
 
 There are many master data that need to be created before an employee can be created.
@@ -52,14 +68,14 @@ To create a new job confirmation, you have the option to filter the employees fr
 A new pop-up screen will appear where you will find the respective employee information is already been populated automatically. You new need to enter the remaining information to initiate job confirmation.
 
 
-## 04. Employee transfer:
+## 05. Employee transfer:
 When a Job position is selected in the employee profile, the related Job family or department is updated automatically in the employee profile screen while the section field is editable from a pull-down option for the user to select the right section.
 
 When an employee is transferred from one position to another, the following actions are triggered automatically:
 * All the direct report job positions' manager position is updated 
 * All the employees of those direct report job positions are updated with the manager-employee accordingly 
 
-## 05. Employee Separation
+## 06. Employee Separation
 There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
 
 There are a number of configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
@@ -78,7 +94,7 @@ When a separation process is initiated, the [salary of the employee goes on hold
 
 # B - Compensation management
 
-## 6.1 Initial salary of the employee
+## 7.1 Initial salary of the employee
 The initial salary of any new employee is updated directly when the employee profile is created (tab: Salary).
 
 <img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ae17498e-955a-41e9-9fe7-0a82c400f964">
@@ -96,7 +112,7 @@ Description, option, and usage of the fields:
 ### Employee salary approval
 In order to put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
 
-## 6.2 Annual Salary review
+## 7.2 Annual Salary review
 Annual salary review is generally done once a year based on the performance rating of the employees which is the result of employee performance appraisal. 
 
 ### Salary review event
@@ -114,10 +130,10 @@ If the salary increase effective date is in the past for which the salary is alr
 
 This arrear calculation will include also the employee/employer's contribution to the funds (provident fund, gratuity fund etc.)
 
-### 6.3 Salary review and promotion - ad-hoc
+### 7.3 Salary review and promotion - ad-hoc
 Salary review and promotion can also be done beyond the annual salary review on ad-hoc basis. Just use the menu option for Salary Incr/promotion.
 
-### 6.4 Posing salary incr/promotion
+### 7.4 Posing salary incr/promotion
 Salary reviews and promotions should always be posted after the effective date. Ideally, the effective date is on or before the next payroll start date. 
 
 Example 1: 
@@ -128,18 +144,18 @@ The effective date is 16th July and the payroll dates are from 1st Jul to 31 Jul
 
 If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained [in payroll module](https://github.com/inteacc/hrishelp/wiki/Payroll-management#arrear-salary-calculation) 
 
-## 7.0 Offboarding
+## 8.0 Offboarding
 When the separation is approved, the Inteacc HCM system automatically creates off-boarding activities and the final settlement document.
 
-### 7.1 Offboarding activities
+### 8.1 Offboarding activities
 Offboard activities are used to define the checklist which is user definable.
 
-### 7.2 Offboarding Checklist
+### 8.2 Offboarding Checklist
 You may have one or many sets of checklists to suit and configure the different checks and controls necessary for the outgoing employees' clearance and settlement of dues.
 
 When setting up the checklist you will have the option to make any activity in the checklist mandatory for approval of the final settlement.
 
-### 7.3 Offboard activity status tracking
+### 8.3 Offboard activity status tracking
 This is automatically generated by the system and assigned to respective action owners according to how it is configured. This checklist activity is created when the separation of an employee is approved.
 
 The persons assigned with the checklist actions will have it in their action list. When the action is taken, the action owner updates the status and thus the final settlement makes progress automatically.
@@ -149,31 +165,31 @@ The persons assigned with the checklist actions will have it in their action lis
 The checklist activity owner has the option to claim any deduction during the clearance process in the same menu which will be added to the final settlement automatically.
 
 
-### 7.4 Final settlement
+### 8.4 Final settlement
 The final settlement is calculated automatically after it is created automatically at the moment of approval of the employee separation. 
 
 <img width="1424" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8a5bec34-f3dc-4ee7-a7d7-54da9e05a963">
 
 All the financial dues and obligations are automatically populated by the system and the net amount is calculated. However, to keep control of consistency and integrity, the workflow for the approval of the final settlement can be initiated only when the mandatory checklist activities are completed.
 
-## 8 Master data
+## 9 Master data
 
-### 8.1 Job family
+### 9.1 Job family
 
-### 8.2 Department
+### 9.2 Department
 
 <img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
 
-## 8.3 HR Coordinators
+## 9.3 HR Coordinators
 
-## 8.4 Employee Group
+## 9.4 Employee Group
 
-## 8.5 Employee grade
+## 9.5 Employee grade
 Define the grade and subgrade of the employees.
 <img width="899" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/86c9331b-fa1e-463f-b6e8-7ec48536bc5c">
 
 
-### 8.6 Employee category
+### 9.6 Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
 <img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9920400e-1a61-4295-8857-b9e1c240098a">
@@ -201,9 +217,9 @@ There are several other attributes you can select from few Tabs to configure the
 
 
 
-### 8.7 Designation
+### 9.7 Designation
 
-### 8.8 Section
+### 9.8 Section
 Sections are part of a department where one or more sections make a department. A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
 
 <img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
