@@ -96,6 +96,9 @@ To Create or modify the details configuration of a leave type, click on the crea
 Select the leave type and the characteristics of the leave type you want to configure with.
 Here, let's discuss what those fields mean.
 
+01. ** Update leave bal ch holiday cal
+When checked, if any employee transferred from 5 days a week to 6 days a week or the opposite, the system will recalculate the leave due days of the respective employees
+
 01. **Limit vary by service length**:
 If you select this option you will notice a table appeared in the bottom area of the screen and will go away if unselected.
 When checked, select different scales of service length and related leave days. If selected, the system will automatically calculate the leave days entitled based on this config and the service length of the employee.
