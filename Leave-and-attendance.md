@@ -163,6 +163,7 @@ If checked, any weekend falling within the range of leave applied for will be co
 18. Encash in final settlement - if checked, this will allow the system to automatically calculate encashment of the leave days balance 
 19. Leave entitlement adjustable: This will allow the authorized person to adjust the entitlement days as a special case. 
 <img width="287" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/48be82ec-ba53-41b7-842d-83b473413d8f">
+
 20. This option indicates when is the leave days available to use.
 <br/>
 
