@@ -91,13 +91,16 @@ As you may have noticed in the screenshot above, one leave profile generally hol
 
 To Create or modify the details configuration of a leave type, click on the create or edit button that will bring the following screen to maintain the leave type within the leave profile.
 
+<img width="1410" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/493484d9-0a16-4b2c-9f34-17950a87c595">
+
+** Update leave bal ch holiday cal
+When checked, if any employee transferred from 5 days a week to 6 days a week or the opposite, the system will recalculate the leave due days of the respective employees
+
 <img width="1197" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/463295c4-4553-448c-b356-9b513a28c204">
 
 Select the leave type and the characteristics of the leave type you want to configure with.
 Here, let's discuss what those fields mean.
 
-01. ** Update leave bal ch holiday cal
-When checked, if any employee transferred from 5 days a week to 6 days a week or the opposite, the system will recalculate the leave due days of the respective employees
 
 01. **Limit vary by service length**:
 If you select this option you will notice a table appeared in the bottom area of the screen and will go away if unselected.
