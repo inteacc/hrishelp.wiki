@@ -64,9 +64,10 @@ Whichever is lower from the following three
 3) "Max rebate amount"
 
 As per the income year 2023-24/assessment year 2024-25 the calculation is as follows:
-1) 20% of total income x 15%
+1) 20% of total income x 15% (actual investment in recognized category of investment which is max 20% of income).
 2) 3% of total income
 3) Max rebate amount of BDT10,00,000
 
 whichever above is lower to be deducted from the calculated tax but the tax amount will not go below the respective employee's minimum tax applicable. 
+
  
