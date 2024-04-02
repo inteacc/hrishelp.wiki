@@ -62,5 +62,11 @@ Whichever is lower from the following three
 1) "Total income" x "Invest max percent on inc" / 100 x "Tax credit percent"
 2) "Total income" x "Income percent as base" / 100
 3) "Max rebate amount"
- 
+
+As per the income year 2023-24/assessment year 2024-25 the calculation is as follows:
+1) 20% of total income
+2) 3% of total income
+3) Max rebate amount of BDT10,00,000
+
+whichever above is lower to be deducted from the calculated tax but the tax amount will not go below the respective employee's minimum tax applicable. 
  
