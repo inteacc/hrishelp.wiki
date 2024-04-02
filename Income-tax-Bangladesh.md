@@ -53,7 +53,7 @@ Table to define respective 0 (zero) tax slab and incremental taxable income with
 
 ## 1.6 Investment tax credit/rebate rule
 
-<img width="918" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a3efc01b-3a82-4f41-8168-58e3f91bf5c5">
+<img width="1294" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/03d7afc1-7a99-45b8-90ec-31e5a4320f47">
 
 Check if the Investment tax credit/rebate is applicable when this rule is used in any tax rules
 
@@ -70,4 +70,7 @@ As per the income year 2023-24/assessment year 2024-25 the calculation is as fol
 
 whichever above is lower to be deducted from the calculated tax but the tax amount will not go below the respective employee's minimum tax applicable. 
 
- 
+### Last month calc invest base
+Use this option to select the following two options:
+1) Investment is considered in full with the assumption that the respective employees are investing in full without capturing employee-wise details of investments
+2) Actual investment - in this case, every employee's actual investment has to be updated. During the last month's tax calculation, the tax engine will take only the extent of actual investment by respective employees (not exceeding the max amount). Accordingly, the investment tax credit amount will be adjusted if applicable. 
