@@ -34,7 +34,7 @@ Check this option if the minimum tax is applicable for the category. However, if
 User-definable tax region and company's operating location mapped with the minimum tax. Employees are mapped to minimum tax through respective operating locations.
 
 ## Disable dependent allowance
-Check this option if there is any deductible allowed from total income during the assessment year. When checked, a field will be appeared to enter the amount.
+Check this option if there is any deductible allowed from total income during the assessment year. When checked, a field will appear to enter the amount. Disable dependent allowance is deducted from the total income to calculate the taxable income.
 
 ## Income exemption rule
 
