@@ -8,7 +8,7 @@ Here is an example of the tax rule for a category.
 
 Different rules are explained below:
 
-## Taxpayer category
+## 1.1 Taxpayer category
 * Male
 * Female
 * 65 years old
@@ -21,7 +21,7 @@ Different rules are explained below:
 ### Tax residency
 The options are Bangladeshi resident, Bangladeshi non-resident, Foreigner resident and Foreigner non-resident
 
-## 1.1 Income year
+## 1.2 Income year
 The income year and assessment year are defined and linked
 
 ### Min tax applicable
@@ -33,10 +33,10 @@ Check this option if the minimum tax is applicable for the category. However, if
 
 User-definable tax region and company's operating location mapped with the minimum tax. Employees are mapped to minimum tax through respective operating locations.
 
-## 1.2 Disable dependent allowance
+## 1.3 Disable dependent allowance
 Check this option if there is any deductible allowed from total income during the assessment year. When checked, a field will appear to enter the amount. Disable dependent allowance is deducted from the total income to calculate the taxable income.
 
-## 1.3 Income exemption rule
+## 1.4 Income exemption rule
 
 <img width="1364" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7cdaac53-62e9-4e43-9252-1d5feffe73c8">
 
@@ -48,10 +48,10 @@ Check this option if the rule for income exemption from income tax is applicable
 Option: "Portion of total income and max amount smaller"
 The rule works as follows: The total income of the assessee is divided by the "Income portion devisor" value you enter but the max amount would be from "Max exempt amt"
 
-## 1.4 Tax rate table
+## 1.5 Tax rate table
 Table to define respective 0 (zero) tax slab and incremental taxable income with the respective rate of tax.
 
-## 1.5 Investment tax credit/rebate rule
+## 1.6 Investment tax credit/rebate rule
 
 <img width="918" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a3efc01b-3a82-4f41-8168-58e3f91bf5c5">
 
