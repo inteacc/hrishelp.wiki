@@ -64,7 +64,7 @@ Whichever is lower from the following three
 3) "Max rebate amount"
 
 As per the income year 2023-24/assessment year 2024-25 the calculation is as follows:
-1) 20% of total income
+1) 20% of total income x 15%
 2) 3% of total income
 3) Max rebate amount of BDT10,00,000
 
