@@ -38,7 +38,7 @@ Check this option if there is any deductible allowed from total income during th
 
 ## Income exemption rule
 
-<img width="1034" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9cb8f79e-c146-459d-b67f-75a7a3d344ab">
+<img width="1364" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7cdaac53-62e9-4e43-9252-1d5feffe73c8">
 
 ### Income exempt
 Check this option if the rule for income exemption from income tax is applicable.
