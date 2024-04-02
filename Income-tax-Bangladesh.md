@@ -29,6 +29,9 @@ Check this option if the minimum tax is applicable for the category. However, if
 
 ### Min tax by region
 
+<img width="1090" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7409577c-19e4-4786-9a63-e21ed118d124">
+
+User-definable tax region and company's operating location mapped with the minimum tax. Employees are mapped to minimum tax through respective operating locations.
 
 ## Disable dependent allowance
 Check this option if there is any deductible allowed from total income during the assessment year. When checked, a field will be appeared to enter the amount.
