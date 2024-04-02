@@ -83,7 +83,7 @@ Use this option to select the following two options:
 # 3.0 TAX CALCULATION
 
 
-# 4.0 TAX DEDUCTION (TDS)
+# 4.0 TAX DEDUCTION FROM PAYROLL (TDS)
 
 
 # 5.0 TREASURY CHALLAN
