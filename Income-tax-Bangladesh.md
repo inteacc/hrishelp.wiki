@@ -76,4 +76,18 @@ Use this option to select the following two options:
 2) Actual investment - in this case, every employee's actual investment has to be updated. During the last month's tax calculation, the tax engine will take only the extent of actual investment by respective employees (not exceeding the max amount). Accordingly, the investment tax credit amount will be adjusted if applicable. 
 
 
-# 2.0 INCOME CALCULATION
+# 2.0 INCOME AND TAXABLE INCOME CALCULATION
+
+
+
+# 3.0 TAX CALCULATION
+
+
+# 4.0 TAX DEDUCTION (TDS)
+
+
+# 5.0 TREASURY CHALLAN
+
+
+# 6.0 TAX CERTIFICATE AND REPORTS
+
