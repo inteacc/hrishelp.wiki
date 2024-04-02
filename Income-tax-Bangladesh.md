@@ -2,9 +2,9 @@
 
 Tax rule is maintained by the Taxpayer category.
 
-Here is an example of tax rule for a category.
+Here is an example of the tax rule for a category.
 
-<img width="1334" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c649c206-0aee-4dbd-8b26-8723987393df">
+<img width="1365" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a779f7b8-0d05-4e2d-8b23-ef2b9db01498">
 
 Different rules are explained below:
 
