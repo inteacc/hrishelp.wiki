@@ -4,7 +4,7 @@ Tax rule is maintained by the Taxpayer category.
 
 Here is an example of the tax rule for a category.
 
-<img width="1365" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a779f7b8-0d05-4e2d-8b23-ef2b9db01498">
+<img width="1366" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b7f524dd-faa6-4353-a08c-ce693ac61794">
 
 Different rules are explained below:
 
