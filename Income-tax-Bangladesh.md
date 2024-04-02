@@ -1,4 +1,4 @@
-# 1.0 Payroll Tax rule
+# 1.0 PAYROLL TAX RULE
 
 Tax rule is maintained by the Taxpayer category.
 
@@ -74,3 +74,6 @@ whichever above is lower to be deducted from the calculated tax but the tax amou
 Use this option to select the following two options:
 1) Investment is considered in full with the assumption that the respective employees are investing in full without capturing employee-wise details of investments
 2) Actual investment - in this case, every employee's actual investment has to be updated. During the last month's tax calculation, the tax engine will take only the extent of actual investment by respective employees (not exceeding the max amount). Accordingly, the investment tax credit amount will be adjusted if applicable. 
+
+
+# 2.0 INCOME CALCULATION
