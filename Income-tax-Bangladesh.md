@@ -46,5 +46,16 @@ Option: "Portion of total income and max amount smaller"
 The rule works as follows: The total income of the assessee is divided by the "Income portion devisor" value you enter but the max amount would be from "Max exempt amt"
 
 
-## Investment tax credit/rebate
+## Investment tax credit/rebate rule
+
+<img width="918" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a3efc01b-3a82-4f41-8168-58e3f91bf5c5">
+
+Check if the Investment tax credit/rebate is applicable when this rule is used in any tax rules
+
+Calculation:
+Whichever is lower from the following three
+1) "Total income" x "Invest max percent on inc" / 100 x "Tax credit percent"
+2) "Total income" x "Income percent as base" / 100
+3) "Max rebate amount"
+ 
  
