@@ -132,6 +132,21 @@ Select the company, respective Bank account, or Mobile bank account (from where 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
 # 4.0 CONFIGURATION AND MASTER DATA
+Payroll is calculated through four different routes:
+- Salary pay scale/pay structure
+- Allowance rates
+- Allowance Empl
+- Manual entry
+
+4.1 Salary pay scale/payscale structure
+Salary structure is defined to have a standard breakdown of total salary into components. 
+
+The salary payscale or payscale structure is selected in the employee profile to have the breakdown of gross salary into allowances -
+<img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8cd857dd-b2a0-4ba9-b6b5-d583b41a7852">
+
+Depending on the configuration of the payscale the total salary amount may be broken down into allowances automatically-
+<img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
+
 
 ## 4.1 ALLOWANCE RATES
 Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
