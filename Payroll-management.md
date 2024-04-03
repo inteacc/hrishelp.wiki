@@ -8,6 +8,7 @@ The payroll is based on the following key processes:
 | 2. | Attendance policy is configured in the system and attendance logs are interfaced from the attendance machine database. |
 | 3. | Leave and work schedule is planned, where applicable. Run Daily attendance summary for the payroll period. |
 | 4. | Additional allowances and deductions rules configuration and entitlements are defined ([Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates)). |
+| 5. | Employee-specific allowances are maintained through  |
 
 After the payroll system configuration is complete, it is then [processed for payment ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#salary-payment) by the accounting department.
 
@@ -47,7 +48,7 @@ Some info is automatically populated based on the salary period e.g. calendar ye
 ### Bonus order
 In order to process any bonus, a Bonus Order has to be created and approved. The bonus order defines the criteria by which employees will be entitled to a full or partial bonus as well and parameters are used to calculate the amount of bonus. The bonus rule included in the bonus order applies to all employees by default. However, in some exceptional cases, this rule may differ from one group of employees to another as well and even it can be exceptional at any individual employee level. Considering these exceptional needs, there is an option where you can define the bonus order rule exception for any payroll group of employees or any employees in the same bonus order. 
 
-A bonus order can be created for one or multiple companies and the "Selected" column of the table should be checked to indicate the bonus is applicable to the company.
+A bonus order can be created for one or multiple companies and the "Selected" column of the table should be checked to indicate the bonus applies to the company.
 
 <img width="1572" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/0f113d08-a42a-436d-a27f-37e82be21a4c">
 
@@ -106,9 +107,9 @@ When any employee's salary is on-hold, actually the salary is still calculated i
 
 The on-hold salary can be released anytime before the salary payment is created and if you reprocess salary payscale, the on-hold status of the salary will be removed automatically accordingly.
 
-If the payment has been created from the salary payscale, you can not release the on-hold salary to include it in the salary and payment anymore in order to keep consistency and control. In such cases, you will always have the option to create a Salary payment from salary on hold. 
+If the payment has been created from the salary payscale, you can not release the on-hold salary to include it in the salary and payment anymore to keep consistency and control. In such cases, you will always have the option to create a Salary payment from salary on hold. 
 
-### Salary on-hold for final settlement
+### Salary on hold for final settlement
 In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
 
 
@@ -144,7 +145,10 @@ For example, overtime pay is dependent on number of hours the employee worked ov
 
 <img width="1292" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/c5f93082-1829-43b3-92e0-9b7bef2d9e91">
 
+### Allowance calc on:
 By design, it is a configurable system that you can define any type of allowances or deductions based on the following information where applicable to employees:
+
+<img width="1273" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/36019f1e-8225-48f2-84a6-4081b7d11069">
 
 - Overtime hours
 - Leave without pay days
