@@ -196,7 +196,13 @@ There are different criteria can be used as follows:
 
 <img width="803" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/70963e22-fa2c-4754-b0b0-13dc7fe5e710">
 
-When the rate type "Ceiling rate" is selected, you will have the option to select rate table which is considered to be the ceiling amount to be deducted from the actual expense incurred. Thus, if the actual expense is more than the ceiling rate, the additional amount is to be deducted from the salary.  
+### Rate type
+#### Allowance:
+When the rate type "Allowance" is selected, you will have the option to select the rate table which is considered to be the allowance amount for the criteria selected. 
+
+
+#### Ceiling rate:
+When the rate type "Ceiling rate" is selected, you will have the option to select the rate table which is considered to be the ceiling amount to be deducted from the actual expense incurred. Thus, if the actual expense is more than the ceiling rate, the additional amount is to be deducted from the salary.  
 
 ## 4.4 Master data
 
