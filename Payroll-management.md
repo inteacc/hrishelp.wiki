@@ -188,6 +188,17 @@ You can define any exception for any specific employees from the above configura
 
 Use cases: When one or more employees are entitled to get specific allowances/deductions but they do not fall under the employee category entitled to. In such cases, include them. Another example of inclusion could be, that one or more employees are entitled to have the allowance/deductions calculated differently, then include them here with the specific calculation method. On the contrary, you can exclude one or more employees who fall under the employee category/payroll group who are entitled to have an allowance/deductions.
 
+## 4.2 AllowanceEmpl
+The employee-specific allowances and deductions are processed in this option. Enter info per employee. 
+<img width="1505" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/14838d09-3461-4130-af66-27ad90081f94">
+
+There are different criteria can be used as follows:
+
+<img width="803" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/70963e22-fa2c-4754-b0b0-13dc7fe5e710">
+
+When the rate type "Ceiling rate" is selected, you will have the option to select rate table which is considered to be the ceiling amount to be deducted from the actual expense incurred. Thus, if the actual expense is more than the ceiling rate, the additional amount is to be deducted from the salary.  
+
+## 4.4 Master data
 
 ### Allowance
 
@@ -230,7 +241,7 @@ The below table shows how different value selections in different fields of the 
 <br/>
 <br/>
 
-## 4.2 Payroll rules
+## 4.5 Payroll rules
 
 Create and maintain one payroll rule for every company. The menu option is located in Master data > Payroll.
 
