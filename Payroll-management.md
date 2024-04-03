@@ -1,8 +1,8 @@
-# Payroll management
+# 1.0 Payroll processing
 
 ## OVERVIEW of Inteacc payroll systems
 The payroll is based on the following key processes:
-| Sl | Key steps / processes                                |
+| Sl | Key steps/processes |
 |----|------------------------------------------------------------------------|
 | 1. | Salary is defined for individual employees (e.g. [payscale structure,](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#payscale-structure) salary pay scale). |
 | 2. | Attendance policy is configured in the system and attendance logs are interfaced from the attendance machine database. |
@@ -13,7 +13,7 @@ The payroll is based on the following key processes:
 After the payroll system configuration is complete, it is then [processed for payment ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#salary-payment) by the accounting department.
 
 
-## PROCESS SALARY - PAYSCALE employees
+## 1.1 PROCESS SALARY - PAYSCALE employees
 Through this process, the salary is generated for the employees with the payscale defined. 
 
 Selection screen
@@ -45,7 +45,7 @@ A salary can be only for a bonus or it can also be a salary + bonus. Before a bo
 
 Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
 
-### Bonus order
+## 1.2 Bonus order
 In order to process any bonus, a Bonus Order has to be created and approved. The bonus order defines the criteria by which employees will be entitled to a full or partial bonus as well and parameters are used to calculate the amount of bonus. The bonus rule included in the bonus order applies to all employees by default. However, in some exceptional cases, this rule may differ from one group of employees to another as well and even it can be exceptional at any individual employee level. Considering these exceptional needs, there is an option where you can define the bonus order rule exception for any payroll group of employees or any employees in the same bonus order. 
 
 A bonus order can be created for one or multiple companies and the "Selected" column of the table should be checked to indicate the bonus applies to the company.
@@ -54,7 +54,7 @@ A bonus order can be created for one or multiple companies and the "Selected" co
 
 If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
 
-### Include arrear salary
+## 1.3 Include arrear salary
 This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
 
 The arrear details will be available to see in the menu Payroll > Salary incr arrear [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
@@ -71,7 +71,7 @@ The arrear salary will be calculated automatically by your Inteacc payroll syste
 The arrear salary can be paid in any month's salary as per the arrear salary payment decision/rule of the company.
 
 
-## PROCESS SALARY
+## 2.0 PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
 
 <img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
@@ -82,7 +82,7 @@ Select the "Salary payscale" by clicking on the checkbox on the left column, you
 
 Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
 
-## VIEW SALARY
+## 2.1 VIEW SALARY
 Once the salary is processed (calc payroll as above), you can select the salary payscale and click on "Edit" button to open the "salary payscale" where you will find a 2nd tab on top named "Salary details" and one table in the bottom of the screen showing the Journal.
 
 When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
@@ -113,7 +113,7 @@ If the payment has been created from the salary payscale, you can not release th
 In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
 
 
-## SALARY PAYMENT
+## 3.0 SALARY PAYMENT
 After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
 
 
@@ -131,7 +131,9 @@ Select the company, respective Bank account, or Mobile bank account (from where 
 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
-## ALLOWANCE RATES
+# 4.0 CONFIGURATION AND MASTER DATA
+
+## 4.1 ALLOWANCE RATES
 Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
 
 For example, overtime pay is dependent on number of hours the employee worked over the standard working hours. This type of salary component can be defined by you as a user with appropriate access rights. Some examples are:
@@ -187,8 +189,6 @@ You can define any exception for any specific employees from the above configura
 Use cases: When one or more employees are entitled to get specific allowances/deductions but they do not fall under the employee category entitled to. In such cases, include them. Another example of inclusion could be, that one or more employees are entitled to have the allowance/deductions calculated differently, then include them here with the specific calculation method. On the contrary, you can exclude one or more employees who fall under the employee category/payroll group who are entitled to have an allowance/deductions.
 
 
-## CONFIGURATION AND MASTER DATA
-
 ### Allowance
 
 Allowances are defined as master data with some important attributes that drive how the respective allowances are used and amount is calculated.
@@ -230,7 +230,7 @@ The below table shows how different value selections in different fields of the 
 <br/>
 <br/>
 
-### Payroll rules
+## 4.2 Payroll rules
 
 Create and maintain one payroll rule for every company. The menu option is located in Master data > Payroll.
 
@@ -262,7 +262,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | Pay Arrear in Following Month   | If you check this option, when you have selected the above option 'Incl arrear salary in PR auto', then the arrear will be included in the payroll of the following month from the effective date of increment/promotion. Otherwise, it will be in the month of the effective date, if the salary is not paid yet. If the salary is already paid for the effective month, of course, the salary will be calculated up to the new period start date as arrear. |
 | Operating Location and First Salary Month | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from the Inteacc Payroll system. |
 
-### Payscale structure
+## 4.3 Payscale structure
 
 The pay scale structure defines how the total salary of an employee is structured and calculations are made. 
 <br/>
@@ -275,7 +275,7 @@ The pay scale structure defines how the total salary of an employee is structure
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
-### Pay scales
+## 4.4 Pay scales
 
 ### Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
