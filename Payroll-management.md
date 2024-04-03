@@ -71,7 +71,7 @@ The arrear salary will be calculated automatically by your Inteacc payroll syste
 The arrear salary can be paid in any month's salary as per the arrear salary payment decision/rule of the company.
 
 
-## 2.0 PROCESS SALARY
+# 2.0 PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
 
 <img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
@@ -113,7 +113,7 @@ If the payment has been created from the salary payscale, you can not release th
 In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
 
 
-## 3.0 SALARY PAYMENT
+# 3.0 SALARY PAYMENT
 After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
 
 
