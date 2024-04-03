@@ -138,7 +138,7 @@ Payroll is calculated through four different routes:
 - Allowance Empl
 - Manual entry
 
-4.1 Salary pay scale/payscale structure
+## 4.1 Salary pay scale/payscale structure
 Salary structure is defined to have a standard breakdown of total salary into components. 
 
 The salary payscale or payscale structure is selected in the employee profile to have the breakdown of gross salary into allowances -
@@ -148,7 +148,7 @@ Depending on the configuration of the payscale the total salary amount may be br
 <img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
 
 
-## 4.1 ALLOWANCE RATES
+## 4.2 ALLOWANCE RATES
 Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
 
 For example, overtime pay is dependent on number of hours the employee worked over the standard working hours. This type of salary component can be defined by you as a user with appropriate access rights. Some examples are:
@@ -203,7 +203,7 @@ You can define any exception for any specific employees from the above configura
 
 Use cases: When one or more employees are entitled to get specific allowances/deductions but they do not fall under the employee category entitled to. In such cases, include them. Another example of inclusion could be, that one or more employees are entitled to have the allowance/deductions calculated differently, then include them here with the specific calculation method. On the contrary, you can exclude one or more employees who fall under the employee category/payroll group who are entitled to have an allowance/deductions.
 
-## 4.2 AllowanceEmpl
+## 4.3 AllowanceEmpl
 The employee-specific allowances and deductions are processed in this option. Enter info per employee. 
 <img width="1505" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/14838d09-3461-4130-af66-27ad90081f94">
 
@@ -219,7 +219,14 @@ When the rate type "Allowance" is selected, you will have the option to select t
 #### Ceiling rate:
 When the rate type "Ceiling rate" is selected, you will have the option to select the rate table which is considered to be the ceiling amount to be deducted from the actual expense incurred. Thus, if the actual expense is more than the ceiling rate, the additional amount is to be deducted from the salary.  
 
-## 4.4 Master data
+
+## 4.4 Salary manual entry
+The allowance defined to be paid manually is available for selection in this screen and update the amount manually.
+
+<img width="1513" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f5511a17-9d58-4ff8-b326-c1fb320af7f5">
+ 
+
+## 4.5 Master data
 
 ### Allowance
 
@@ -262,7 +269,7 @@ The below table shows how different value selections in different fields of the 
 <br/>
 <br/>
 
-## 4.5 Payroll rules
+## 4.6 Payroll rules
 
 Create and maintain one payroll rule for every company. The menu option is located in Master data > Payroll.
 
@@ -294,7 +301,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | Pay Arrear in Following Month   | If you check this option, when you have selected the above option 'Incl arrear salary in PR auto', then the arrear will be included in the payroll of the following month from the effective date of increment/promotion. Otherwise, it will be in the month of the effective date, if the salary is not paid yet. If the salary is already paid for the effective month, of course, the salary will be calculated up to the new period start date as arrear. |
 | Operating Location and First Salary Month | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from the Inteacc Payroll system. |
 
-## 4.3 Payscale structure
+## 4.6 Payscale structure
 
 The pay scale structure defines how the total salary of an employee is structured and calculations are made. 
 <br/>
@@ -307,7 +314,7 @@ The pay scale structure defines how the total salary of an employee is structure
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
-## 4.4 Pay scales
+## 4.7 Pay scales
 
 ### Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
