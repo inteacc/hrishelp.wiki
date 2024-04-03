@@ -164,6 +164,9 @@ The above parameters are again definable through configuration by any advanced u
 #### How it works - attendance data into salary computation
 Employees attendance log interfaced data from the machine database, leave data, etc. is used in line with the rule settings of the company to calculate the above parameter values e.g. overtime hours, leave without pay days, etc. The calculation of allowances is based on such parameter values which are derived automatically followed by the calculation rules defined e.g. how the overtime allowance is calculated. Thus, most of the calculations from primary data collection to bank advice to pay salary in the Inteacc payroll system is fully automatic.
 
+### Rate table
+<img width="1216" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/fa913a6d-ecb6-4cff-a1f8-ae54796a9408">
+
 ### Header entry
 Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
 
