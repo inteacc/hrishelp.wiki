@@ -150,18 +150,19 @@ By design, it is a configurable system that you can define any type of allowance
 
 <img width="1273" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/36019f1e-8225-48f2-84a6-4081b7d11069">
 
-- Overtime hours
-- Leave without pay days
-- Late attendance days
-- Absent days
-- Present days
-- Present nights
-- Punctual attendance etc.
+- Overtime hours: Hours of overtime worked, from leave and attendance module
+- Leave without pay days: Number of days leave without pay
+- Late attendance days: Number of days late
+- Absent days: Number of days absent
+- Present days: number of days present
+- Present nights: number of days worked at night
+- Punctual attendance etc.: If the employees had punctual attendance during the month i.e. no absent, no late. etc. to be defined.
+- Rate table: Table of rates maintained by grade and other attributes
 
 The above parameters are again definable through configuration by any advanced user.
 
 #### How it works - attendance data into salary computation
-Employees attendance log interfaced data from the machine database, leave data, etc. is used in line with the rule settings of the company to calculate the above parameter values e.g. overtime hours, leave without pay days, etc. The calculation of allowances is based on such parameter values which are derived automatically followed by the calculation rules defined e.g. how the overtime allowance is calculated. Thus, most of the calculation from primary data collection to bank advice to pay salary in the Inteacc payroll system is fully automatic.
+Employees attendance log interfaced data from the machine database, leave data, etc. is used in line with the rule settings of the company to calculate the above parameter values e.g. overtime hours, leave without pay days, etc. The calculation of allowances is based on such parameter values which are derived automatically followed by the calculation rules defined e.g. how the overtime allowance is calculated. Thus, most of the calculations from primary data collection to bank advice to pay salary in the Inteacc payroll system is fully automatic.
 
 ### Header entry
 Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
