@@ -78,13 +78,25 @@ Use this option to select the following two options:
 
 # 2.0 INCOME AND TAXABLE INCOME CALCULATION
 
+## 2.1 Total income calculation
+Total income comprises Salary, Bonus, and other allowances as may be selected for tax purposes as below:
+
+<img width="1407" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d56d64de-ceaa-4fa3-9306-7f4be9516e76">
+
+Go to "Tax estimate config" menu. You can select what are the allowances and deductions to be part of the total income calculation. If you select all from the radio button then you do not need to select from the table. Otherwise, you can select item by item.
+
+The same is to bonuses, you can select which bonuses are to be part of income calculation.
 
 
 # 3.0 TAX CALCULATION
 
 
 # 4.0 TAX DEDUCTION FROM PAYROLL (TDS)
+Income tax will be calculated every month, especially when the team is not busy with payroll calculations. Any TDS paid by the employee during the income year, information will be updated in the following user screen ("Empl Tds external").
 
+<img width="1673" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/0c14e7ce-ee2b-4c1d-aaf6-397d1c70d0bc">
+
+There is an option to upload the payment certificate in pdf file format.
 
 # 5.0 TREASURY CHALLAN
 
