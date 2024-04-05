@@ -48,7 +48,20 @@ Check this option if the rule for income exemption from income tax is applicable
 Option: "Portion of total income and max amount smaller"
 The rule works as follows: The total income of the assessee is divided by the "Income portion devisor" value you enter but the max amount would be from "Max exempt amt"
 
-## 1.5 Tax rate table
+## 1.5 Employee self-service update
+Each employee may have a self-service menu access to update the following information directly. This information will be then used to update employees related information.
+
+### Tax identification and other personal information related to income tax
+<img width="959" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/07cf4cc3-b579-42b6-879c-a7dbec3548b1">
+
+
+### Investment to recognized fund
+Employees will have the option to update Tax recognized investment and upload the image of the document in pdf file format.
+
+<img width="1732" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/75cb223f-1dd9-46a9-80c8-479ca1145ef1">
+
+
+## 1.6 Tax rate table
 Table to define respective 0 (zero) tax slab and incremental taxable income with the respective rate of tax.
 
 ## 1.6 Investment tax credit/rebate rule
@@ -92,7 +105,10 @@ The same is to bonuses, you can select which bonuses are to be part of income ca
 
 
 # 4.0 TAX DEDUCTION FROM PAYROLL (TDS)
-Income tax will be calculated every month, especially when the team is not busy with payroll calculations. Any TDS paid by the employee during the income year, information will be updated in the following user screen ("Empl Tds external").
+Income tax will be calculated every month, especially when the team is not busy with payroll calculations. 
+
+## 4.1 TDS by external authorities
+Any TDS paid by the employee during the income year, information will be updated in the following user screen ("Empl Tds external").
 
 <img width="1673" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/0c14e7ce-ee2b-4c1d-aaf6-397d1c70d0bc">
 
