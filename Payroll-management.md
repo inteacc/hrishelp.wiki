@@ -314,7 +314,41 @@ The pay scale structure defines how the total salary of an employee is structure
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
-## 4.7 Pay scales
+## 4.7 Pay scales and Pay structure
+
+### 4.7.1 Payscale structure
+Payscale structure can defined with different options like 
+1) Secondary payment i.e. a portion of salary is paid through cash
+2) With or without a salary band. Salary bands can be of two different types i.e. min-max or fixed salary per slab.
+
+<img width="1677" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8a202107-dd22-48b4-8a77-2e7b95e0b769">
+
+The allowances, as components of the salary can be defined to be % of Basic, % of gross salary etc. It can also be defined as fixed. Both allowance and deductions can be defined at the salary structure level.
+
+### 4.7.2 Payscale
+Salay payscale can be defined using the payscale structure if needed.
+
+## 4.8 Bonus rules and entitlements
+
+### 4.8.1 Bonus list
+
+You may create as many bonus events as you may have in the company. 
+
+<img width="471" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ca95ae9a-37b1-4b17-bcd6-bcd873383c7a">
+
+
+### 4.8.2 Empl Bonus religion map
+When a company disburses bonuses during religious vacation time, it needs to link the bonus pay plan with the respective employees religion. This table is used to map. When an employee has only one religious event or holiday and bonus while the employee is entitled to get more than one bonus, the 1st bonus is paid during the employee's respective religious vacation and the 2nd one is paid in another event.
+
+<img width="1233" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ac8672bd-e410-4eb6-8946-99815ab6c8f6">
+
+
+### 4.8.3 Bonus entitlements
+Like salary, bonus is also defined per employee. In order to make it easy, you can use the refresh button on the list screen of Empl Bonus entitlement of employees as below. This will automatically load active employees who are new and not defined yet. The calculation base is automatically filled in which you can change if needed. The number of bonuses (per year) is set to 0 for newly loaded employees. Based on the terms of employment HR user will update the number of bonuses.
+
+<img width="1668" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9a442e58-0380-4ff1-80f3-d2bae3f705e9">
+
+When the bonus order is created to process the bonus, this bonus entitlement file will be used in combination with the Bonus religion map.
 
 ### Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
