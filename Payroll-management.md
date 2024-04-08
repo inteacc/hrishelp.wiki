@@ -175,11 +175,14 @@ By design, it is a configurable system that you can define any type of allowance
 - Present nights: number of days worked at night
 - Punctual attendance etc.: If the employees had punctual attendance during the month i.e. no absent, no late. etc. to be defined.
 - Rate table: Table of rates maintained by grade and other attributes
+- Special allowance rate table: Rate table that is used to define rates per level e.g. Motorcycle allowance
 
 The above parameters are again definable through configuration by any advanced user.
 
 #### How it works - attendance data into salary computation
 Employees attendance log interfaced data from the machine database, leave data, etc. is used in line with the rule settings of the company to calculate the above parameter values e.g. overtime hours, leave without pay days, etc. The calculation of allowances is based on such parameter values which are derived automatically followed by the calculation rules defined e.g. how the overtime allowance is calculated. Thus, most of the calculations from primary data collection to bank advice to pay salary in the Inteacc payroll system is fully automatic.
+
+
 
 ### Rate table
 <img width="1262" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/3be6c6bb-6d52-4050-8b92-e7b2c327e7f7">
@@ -188,6 +191,13 @@ Employees attendance log interfaced data from the machine database, leave data, 
 Allowance: The selected allowance is used by the payroll system reflecting the salary component in the salary sheet. 
 
 Calc on: Select the pre-defined [calculation methods](https://github.com/inteacc/hrishelp/wiki/Payroll-management#calc-method) of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
+
+### 4.2.2 Special allowance
+
+e.g. Motorcycle allowance
+
+<img width="1482" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c3ba5885-524a-4af8-9207-1fcd0cad0817">
+
 
 ### Detail definition of the rules
 Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
