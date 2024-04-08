@@ -194,9 +194,22 @@ Calc on: Select the pre-defined [calculation methods](https://github.com/inteacc
 
 ### 4.2.2 Special allowance
 
+#### 4.2.2.1 Allowance
 Special allowance based on loan or specific approval e.g. Motorcycle allowance where the rate per month is dependent on the levels or some other criteria as definable.
 
 <img width="1482" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c3ba5885-524a-4af8-9207-1fcd0cad0817">
+
+#### 4.2.2.2 Levels
+Levels, which are user definable can be used to set different rates per level. e.g. Usage level of motorcycles for official purposes may give the option to set different amounts of allowance.
+
+<img width="779" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d233b3e6-7a7c-43aa-9251-9dda0cef4d59">
+
+#### 4.2.2.3 Special allowance rule
+
+Define allowance amount based on the levels
+<img width="1359" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c8c98f7d-e729-439b-9b55-5a8d13b0c4c5">
+
+#### 4.2.2.4 AllowanceRate - special
 
 
 ### Detail definition of the rules
