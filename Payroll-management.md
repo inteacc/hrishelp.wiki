@@ -212,6 +212,16 @@ Define allowance amount based on the levels
 #### 4.2.2.4 AllowanceRate - special
 
 
+#### 4.2.2.5 Loan type and special allowance
+If there is any special loan type that lets employees claim specific allowance then the loan type to be defined will indicate this.
+
+<img width="1553" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/081494e6-5412-462c-97f2-bca64e9753d7">
+
+
+#### 4.2.2.6 Application for Special Allowance Entitlement
+If the applicant qualifies for a special allowance, may apply using this option. 
+ 
+
 ### Detail definition of the rules
 Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
 
