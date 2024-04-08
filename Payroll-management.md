@@ -194,7 +194,7 @@ Calc on: Select the pre-defined [calculation methods](https://github.com/inteacc
 
 ### 4.2.2 Special allowance
 
-e.g. Motorcycle allowance
+Special allowance based on loan or specific approval e.g. Motorcycle allowance where the rate per month is dependent on the levels or some other criteria as definable.
 
 <img width="1482" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c3ba5885-524a-4af8-9207-1fcd0cad0817">
 
