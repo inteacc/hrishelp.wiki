@@ -350,6 +350,26 @@ Like salary, bonus is also defined per employee. In order to make it easy, you c
 
 When the bonus order is created to process the bonus, this bonus entitlement file will be used in combination with the Bonus religion map.
 
+## 5.0 Insurance Provisions
+Monthly calculation of the provision for insurance per employee
+
+### 5.1 Provision rate and criteria
+
+Update employee category-wise monthly provision amount
+<img width="1069" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/5a1c1bb2-c576-44de-b123-2f5ca9c5210a">
+
+
+### 5.2 Healthcare insurance provision
+In Employee Provision Insurance, click "Refresh", and you will prompted to select the type of provision and date (that indicates the month).
+
+<img width="1677" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2bf3f292-d025-4430-a968-7dca3419a371">
+
+
+### 5.3 Life insurance provision
+
+For the life-insurance provision like the Healthcare insurance provision, select the respective EmplProvision from the pop-up after clicking the "Refresh" button, it will automatically calculate the provision per employee @ provision per employee per month.
+
+
 ### Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
 
