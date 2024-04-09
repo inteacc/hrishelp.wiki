@@ -217,10 +217,16 @@ If there is any special loan type that lets employees claim specific allowance t
 
 <img width="1553" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/081494e6-5412-462c-97f2-bca64e9753d7">
 
+#### 4.2.2.6 Loan and related special allowance
+When any specific loan has a direct link to a specific allowance, the application for that particular loan type will require the level of usage to assign appropriate allowance for the respective employee e.g. Motorcycle loan by which an employee may be entitled to an allowance and the amount may vary based on usage level. This level is selected at the time of application for the loan type.
 
-#### 4.2.2.6 Application for Special Allowance Entitlement
-If the applicant qualifies for a special allowance, may apply using this option. 
+<img width="1205" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a0c782ca-ea9b-4acc-addb-38cf337a1c13">
+
+#### 4.2.2.7 Application for Special Allowance Entitlement
+If the employee doesn't have any loan associated with the special allowance, the applicant may qualify for a special allowance with a different rate, for which the employee may apply using this option. 
  
+<img width="1468" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/fc0b06b9-6a31-442b-a1f1-59ea3184379a">
+
 
 ### Detail definition of the rules
 Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
