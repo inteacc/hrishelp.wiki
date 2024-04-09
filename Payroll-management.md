@@ -227,6 +227,7 @@ If the employee doesn't have any loan associated with the special allowance, the
  
 <img width="1468" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/fc0b06b9-6a31-442b-a1f1-59ea3184379a">
 
+If there is any loan active related to this special allowance (e.g. Motorcycle loan) this application process will automatically check and prevent from applying.
 
 ### Detail definition of the rules
 Payroll group: Select the respective payroll group of the employees. The payroll group a master data and is linked to the employee profile. The structure of payroll groups is based on your need to classify employees into different groups defining such allowance entitlements.
