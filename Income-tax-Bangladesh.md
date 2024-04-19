@@ -103,6 +103,18 @@ The same is to bonuses, you can select which bonuses are to be part of income ca
 
 # 3.0 TAX CALCULATION
 
+## 3.1 Empl tax identification
+First "refresh" the list of employees for which you want to calculate the income tax for the year from menu path: INCOME TAX Bangladesh > Empl tax identification. 
+
+<img width="1445" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b09443af-ea6b-47ff-affb-6d71aa89a38b">
+
+When you click on the refresh button, you will be prompted with a withdrawal to enter minimum income. AFter you enter the amount and click OK, the system will add all the employees whose monthly salary is more than the amount entered.
+
+## 3.2 Tax computation
+
+After you have finished step 3.1 as well as your tax rules are upto date, you can click "ReCalculate" to calculate income and all other related information. Then the system will complete the calculation of income tax, rebates, tax payable, and monthly deduction amount.
+
+The monthly tax computation amount will be automatically captured by the systems in payroll processing and deducted accordingly.
 
 # 4.0 TAX DEDUCTION FROM PAYROLL (TDS)
 Income tax will be calculated every month, especially when the team is not busy with payroll calculations. 
