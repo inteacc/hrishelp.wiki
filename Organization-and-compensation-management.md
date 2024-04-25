@@ -174,22 +174,55 @@ All the financial dues and obligations are automatically populated by the system
 
 ## 9 Master data
 
-### 9.1 Job family
+In an organizational context, "functional area," "department," "section," and "job family" are terms that often refer to different aspects of the organizational structure and roles within an organization. Here's an overview of each term and their differences:
 
-### 9.2 Department
+### 9.1 Functional Area:
+        A functional area refers to a specific area or domain of expertise within an organization where similar types of work are performed.
+        Examples of functional areas include finance, human resources, marketing, operations, sales, IT, and customer service.
+        Functional areas are typically organized based on the core activities or functions that contribute to the overall goals of the organization.
+
+### 9.2 Department:
+        A department is a distinct division or unit within an organization responsible for carrying out specific functions or activities.
+        Departments are often organized based on functional areas and are responsible for managing related tasks, projects, and resources.
+        For example, within the finance functional area, there may be departments such as accounts payable, accounts receivable, budgeting, and financial reporting.
 
 <img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
 
-## 9.3 HR Coordinators
+### 9.3 Section:
+        A section is a subdivision or smaller unit within a department or functional area.
+        Sections are often used to further organize and manage specific tasks, projects, or teams within a department.
+        For instance, within the marketing department, there may be sections dedicated to advertising, public relations, market research, and digital marketing.
 
-## 9.4 Employee Group
+A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
 
-## 9.5 Employee grade
+<img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
+
+There is another type of Control account exists that defines general ledger-level journals for the payroll system. This is maintained at within the payroll module ([Payroll rules](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#payroll-rules) master data)
+
+| Field name          | Description and usage                                                                                 |
+|---------------------|-------------------------------------------------------------------------------------------------------|
+| Department          | Name of the department under which the section is structured                                           |
+| Cost center         | The Cost center assigned to the Section. This cost center is used to process the Automatic journal of the payroll |
+| Control account pr. | The [Control account pr ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#control-account-pr) is used to classify payroll cost in different GL accounts for the [employees](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#02-employee-profile) under the section.   
+
+
+### 9.4 Job Family:
+        A job family is a grouping of related job roles or positions within an organization that share similar characteristics, skills, and responsibilities.
+        Job families help organizations classify and organize various roles based on common traits and career paths.
+        Examples of job families include administrative support, engineering, information technology, sales, and management.
+        Within each job family, there may be different job titles and levels representing various stages of career progression and expertise.
+
+In summary, functional areas represent broad domains of expertise, departments are units responsible for specific functions, sections are subdivisions within departments, and job families group related roles based on common characteristics. These elements collectively contribute to the organizational structure and hierarchy of an organization.
+
+
+## 9.5 Employee Group
+
+## 9.6 Employee grade
 Define the grade and subgrade of the employees.
 <img width="899" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/86c9331b-fa1e-463f-b6e8-7ec48536bc5c">
 
 
-### 9.6 Employee category
+### 9.7 Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
 <img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9920400e-1a61-4295-8857-b9e1c240098a">
@@ -217,17 +250,8 @@ There are several other attributes you can select from few Tabs to configure the
 
 
 
-### 9.7 Designation
+### 9.8 Designation
 
-### 9.8 Section
-Sections are part of a department where one or more sections make a department. A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
 
-<img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
+## 9.9 HR Coordinators
 
-There is another type of Control account exists that defines general ledger-level journals for the payroll system. This is maintained at within the payroll module ([Payroll rules](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#payroll-rules) master data)
-
-| Field name          | Description and usage                                                                                 |
-|---------------------|-------------------------------------------------------------------------------------------------------|
-| Department          | Name of the department under which the section is structured                                           |
-| Cost center         | The Cost center assigned to the Section. This cost center is used to process the Automatic journal of the payroll |
-| Control account pr. | The [Control account pr ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#control-account-pr) is used to classify payroll cost in different GL accounts for the [employees](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#02-employee-profile) under the section.   
