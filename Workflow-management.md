@@ -1,0 +1,63 @@
+In Inteacc, you can design/define the workflow for different documents/transactions.
+
+Here is a few simple steps for the workflow from creation to approval!
+
+# 1 WORKFLOW DESIGN
+Menu path: Master data > Workflow > Workflow > Create
+
+<img width="1740" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/e740f2b5-8317-40e4-9f3d-05fd6ef74441">
+
+## 1.1 Select workflow fields
+- WF category: The workflow category is the related transaction for which we are creating the workflow. You will find it in the combo box.
+- Entity name: Related table name
+- Description - optional
+- Limit amount field - optional as applicable
+- List of approval steps and approvers with rules as defined below:
+
+## 1.2 Workflow steps
+
+<img width="1610" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/46157049-4e11-4ef9-817f-4e7a56f7664f">
+
+Step name: Typically, checked by, approved by, etc.
+### Workflow escalation type: 
+Auto approve: after the leave time, the workflow will be automatically approved
+Escalate to manager: After the lead time the workflow will be redirected to the approver's manager for approval
+None: No action taken by the workflow systems automatically
+
+### Lead-time days: 
+Set lead-time in days for the step and this parameter is used with the Escalation option used as described above.
+
+### Notification active:
+Check this, if you want the workflow system automatically sends email notifications to the respective user with the link as described in the Notification schedule below.
+
+### Notification schedule
+Notification option can be selected one from the two options -
+1) Instant: Immediately the respective document is submitted for approval.
+2) Scheduled: The notification will be sent as a batch which is generally sent nightly
+
+### Workflow link type
+The workflow notification sent may have either of the following options:
+1) Link to specific document to be approved
+2) Link to list of documents to be approved 
+
+Clicking the link will take the user directly to the respective document or list of documents to be approved.
+
+### Workflow approvers:
+
+The approvers can be one from many different groups e.g.
+* Role Specific user role
+* Specific user
+* Manager and higher levels according to the hierarchy
+
+# 2. SUBMIT FOR APPROVAL
+Documents/Transactions are developed to be workflow relevant and a workflow is designed like above, as an employee end-user when you go to the screen, you will see the option to "Initiate Workflow" as indicated in the screenshot below:
+
+<img width="1184" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/823ab14c-5bc1-472b-8b1f-ac0958aa425b">
+
+# 3. APPROVER's SCREEN AND APPROVAL/REJECTION
+
+
+# 4. APPROVAL STATUS
+
+
+
