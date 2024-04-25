@@ -177,23 +177,17 @@ All the financial dues and obligations are automatically populated by the system
 In an organizational context, "functional area," "department," "section," and "job family" are terms that often refer to different aspects of the organizational structure and roles within an organization. Here's an overview of each term and their differences:
 
 ### 9.1 Functional Area:
-        A functional area refers to a specific area or domain of expertise within an organization where similar types of work are performed.
-        Examples of functional areas include finance, human resources, marketing, operations, sales, IT, and customer service.
-        Functional areas are typically organized based on the core activities or functions that contribute to the overall goals of the organization.
+A functional area refers to a specific area or domain of expertise within an organization where similar types of work are performed. Examples of functional areas include finance, human resources, marketing, operations, sales, IT, and customer service. Functional areas are typically organized based on the core activities or functions that contribute to the overall goals of the organization.
 
 ### 9.2 Department:
-        A department is a distinct division or unit within an organization responsible for carrying out specific functions or activities.
-        Departments are often organized based on functional areas and are responsible for managing related tasks, projects, and resources.
-        For example, within the finance functional area, there may be departments such as accounts payable, accounts receivable, budgeting, and financial reporting.
+A department is a distinct division or unit within an organization responsible for carrying out specific functions or activities. Departments are often organized based on functional areas and are responsible for managing related tasks, projects, and resources. For example, within the finance functional area, there may be departments such as accounts payable, accounts receivable, budgeting, and financial reporting.
 
 <img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
 
 ### 9.3 Section:
-        A section is a subdivision or smaller unit within a department or functional area.
-        Sections are often used to further organize and manage specific tasks, projects, or teams within a department.
-        For instance, within the marketing department, there may be sections dedicated to advertising, public relations, market research, and digital marketing.
+A section is a subdivision or smaller unit within a department or functional area. Sections are often used to further organize and manage specific tasks, projects, or teams within a department. For instance, within the marketing department, there may be sections dedicated to advertising, public relations, market research, and digital marketing.
 
-A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account etc.
+A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account, etc.
 
 <img width="947" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/1afcb2df-f23f-46c6-8e5c-fe3546d54785">
 
@@ -207,10 +201,7 @@ There is another type of Control account exists that defines general ledger-leve
 
 
 ### 9.4 Job Family:
-        A job family is a grouping of related job roles or positions within an organization that share similar characteristics, skills, and responsibilities.
-        Job families help organizations classify and organize various roles based on common traits and career paths.
-        Examples of job families include administrative support, engineering, information technology, sales, and management.
-        Within each job family, there may be different job titles and levels representing various stages of career progression and expertise.
+A job family is a grouping of related job roles or positions within an organization that share similar characteristics, skills, and responsibilities. Job families help organizations classify and organize various roles based on common traits and career paths. Examples of job families include administrative support, engineering, information technology, sales, and management. Within each job family, there may be different job titles and levels representing various stages of career progression and expertise.
 
 In summary, functional areas represent broad domains of expertise, departments are units responsible for specific functions, sections are subdivisions within departments, and job families group related roles based on common characteristics. These elements collectively contribute to the organizational structure and hierarchy of an organization.
 
