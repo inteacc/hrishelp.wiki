@@ -92,6 +92,7 @@ When you approve the employee separation, there will be 3 documents generated au
 2) Employee’s provident fund
 3) Employee’s gratuity
 
+This has been explained in the [fund module](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management#40-final-settlement).
 
 ### Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
