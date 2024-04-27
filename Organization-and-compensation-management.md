@@ -87,6 +87,8 @@ Notice period and the off-boarding process are defined at the [Employee category
 
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
+### 6.1 Automatic initiations of the final settlement
+
 When you approve the employee separation, there will be 3 documents generated automatically
 1) Final settlement of the employee
 2) Employee’s provident fund
