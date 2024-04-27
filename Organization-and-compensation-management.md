@@ -78,7 +78,7 @@ When an employee is transferred from one position to another, the following acti
 ## 06. Employee Separation
 There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
 
-There are a number of configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
+There are several configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
 
 As some separations are triggered by employees or employers and some are predefined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
 
@@ -86,6 +86,11 @@ Notice period and the off-boarding process are defined at the [Employee category
 
 
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
+
+When you approve the employee separation, there will be 3 documents generated automatically
+1) Final settlement of the employee
+2) Employee’s provident fund
+3) Employee’s gratuity
 
 
 ### Salary on hold for an outgoing employee
