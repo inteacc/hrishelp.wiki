@@ -1,17 +1,15 @@
-# EMPLOYEE FUNDS MANAGEMENT
-
-## Fund category
+# 1.0 Fund category
 Employee funds could be either of the following categories -
 * Provident fund
 * Gratuity fund
 * DPS fund
 
-## Membership
+# 2.0 Membership
 From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create the membership of those employees.
  
 <img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
 
-### Fund profile and contribution rules
+## 2.1 Fund profile and contribution rules
 Different rules are defined for each fund created which is applicable to all the members equally.
 There are different rules and parameters configured like..
 
@@ -20,15 +18,14 @@ There are different rules and parameters configured like..
 - Control account: This registers a set of GL Accounts in order to prepare journals automatically.
 - Company: The company field registers the company, related to the fund
 
-## Membership transfer
+## 2.2 Membership transfer
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
 
-## Withdrawal of membership
+## 2.3 Withdrawal of membership
 A fund membership can be voluntarily withdrawn or terminated by the management or will be closed at the time of separation of the employee from the company.
 
 
-
-## Contribution of the funds
+# 3.0 Contribution of the funds
 The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. 
 
 ### Payroll interface journals
@@ -53,10 +50,12 @@ The same Interface journal can be generated from the member account detail scree
 
 The rule of contribution is defined in the respective fund's profile.
 
-## Final settlement
+# 4.0 Final settlement
 A Member's account is finally settled due to the following events:
 - The member is separated from the company 
 - The member has voluntarily withdrawn his/her membership from the fund
+
+As explained in the organization module, the final settlement of the provident fund, and gratuity fund is triggered when a separation of employees is approved.
 
 ## Bank and cash accounts
 
