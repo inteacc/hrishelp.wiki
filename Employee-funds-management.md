@@ -55,7 +55,10 @@ A Member's account is finally settled due to the following events:
 - The member is separated from the company 
 - The member has voluntarily withdrawn his/her membership from the fund
 
-As explained in the organization module, the final settlement of the provident fund, and gratuity fund is triggered when a separation of employees is approved.
+As explained in the [organization module](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#61-automatic-initiations-of-the-final-settlement) when and how is it generation; the final settlement of the provident fund, and gratuity fund is triggered when a separation of employees is approved.
+
+The fund rule of the respective fund drives the entitlement and amount of benefits the employee will get.
+
 
 ## Bank and cash accounts
 
