@@ -14,10 +14,13 @@ Here are some common elements found in a job profile:
 * Reporting Structure: Information about who the position reports to and who might report to the position.
 * Working Conditions: Details about the working environment, hours, travel requirements, etc.
 
-Job profiles serve as a guideline for both employers and employees. For employers, they help in attracting suitable candidates, setting performance expectations, and facilitating performance evaluations. For employees, they provide clarity on job expectations and help in career planning and development.
+Job profiles serve as a guideline for both employers and employees. For employers, they help in attracting suitable candidates, setting performance expectations, and facilitate performance evaluations. For employees, they provide clarity on job expectations and help in career planning and development.
 
 ## 02. Job Position
 A job position refers to a specific role within an organization that outlines the tasks, responsibilities, and qualifications associated with the position. It is a formal label assigned to a particular job within a company's organizational structure.
+
+Here is a relationship between a job profile and job position:
+<img width="769" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7aa8efa8-1dd3-4b3c-bf2d-88d4f4d96f8d">
 
 A vacancy refers to an open position or job opening within an organization that is available for recruitment and hiring. It represents a position that is currently unoccupied and needs to be filled with a suitable candidate.
 
