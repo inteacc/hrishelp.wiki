@@ -13,11 +13,12 @@ Leave days can be adjusted through this transaction for very exceptional cases.
 <br/>
 <br/>
 Note that, the leave types will be available for selection only those leave types that are marked to be "adjustable" as explained in [leave types and rules configuration](https://github.com/inteacc/hrishelp/wiki/Leave-and-attendance/_edit#leave-profile-and-rules-configuration) as you see in the image below:
+
 <img width="1487" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/bd6d7d80-1be5-49a0-aa88-fc2075ca68e1">
 
 
 ## Outstation duty application
-Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on-duty for the employee(s).
+Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on duty for the employee(s).
 
 
 ## Employee work calendar schedule
@@ -176,10 +177,4 @@ The company may have no late penalty or the late penalty can be defined as deduc
 
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
 
-### Leave adjustment
-You can add or deduct leave entitlement days with special discretion.
-
-<img width="1312" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a20f050b-d3b7-4f97-9f0b-4b57f4b16ae5">
-
-When posted, this will automatically update the leave balance of the employee. This adjustment will be shown in a separate column for clarity.
 
