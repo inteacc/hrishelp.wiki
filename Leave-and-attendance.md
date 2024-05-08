@@ -162,13 +162,24 @@ If checked, any weekend falling within the range of leave applied for will be co
 17. Encash in employees - If checked, this will allow encashment of the leave balance
 18. Encash in final settlement - if checked, this will allow the system to automatically calculate encashment of the leave days balance 
 19. Leave entitlement adjustable: This will allow the authorized person to adjust the entitlement days as a special case. 
-<img width="287" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/48be82ec-ba53-41b7-842d-83b473413d8f">
+<img width="1218" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/98a15a7a-b5c9-42ac-81ad-76942aab4d17">
+
+The leave types defined as adjustable are available for selection in the leave adjustment screen.
 
 20. This option indicates when is the leave days available to use.
 <br/>
+
 
 ### Late penalty
 You can define one or many different late penalty rules that can be applicable to different employees.
 The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here are used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
 
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
+
+### Leave adjustment
+You can add or deduct leave entitlement days with special discretion.
+
+<img width="1312" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a20f050b-d3b7-4f97-9f0b-4b57f4b16ae5">
+
+When posted, this will automatically update the leave balance of the employee. This adjustment will be shown in a separate column for clarity.
+
