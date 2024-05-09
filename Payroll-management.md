@@ -411,9 +411,11 @@ In Employee Provision Insurance, click "Refresh", and you will prompted to selec
 
 For the life-insurance provision like the Healthcare insurance provision, select the respective EmplProvision from the pop-up after clicking the "Refresh" button, it will automatically calculate the provision per employee @ provision per employee per month.
 
+## 6.0 Master data
 
-### Control account Pr
+### 6.01 Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
 
-### OT rounding rules
+
+### 6.02 OT rounding rules
 Defines how the overtime hours are rounded to the nearest decimal places.
