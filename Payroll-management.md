@@ -268,48 +268,6 @@ The allowance defined to be paid manually is available for selection in this scr
 <img width="1513" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f5511a17-9d58-4ff8-b326-c1fb320af7f5">
  
 
-## 4.5 Master data
-
-### Allowance
-
-Allowances are defined as master data with some important attributes that drive how the respective allowances are used and amount is calculated.
-
-<img width="1696" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9c37e3e4-ab52-4500-a4bc-f77bff3c97fa">
-
-<br/>
-<br/>
-An allowance may have either of the following attributes:
-
-
-| Attribute                        | Usage and behavior                                                                                                           |
-|----------------------------------|------------------------------------------------------------------------------------------------------------------------------|
-| 1 - Managed in payscale         | These allowances are simply part of the pay scale or payscale structure. No calculation is necessary.                     |
-| 2 - Calc with dynamic attributes | These allowances are calculated automatically based on the selected option (listed below). You do not need to define it in the salary payscale structure or payscale. Inteacc Payroll system will dynamically pick as applicable and process the salary with this allowance automatically. This attribute may have one of the following three options: <br/> - Loan installment <br/> - Fund contribution <br/> - Bonus |
-| 3 - Calc with allowance rate     | This type of allowance is calculated only when you have maintained [Allowance rate](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates). The pay amount is calculated automatically. |
-| 4 - Manual entry                 | You can manually enter the lumpsum amount as an exception to any entitlements with this manual option which is not generally used extensively, and should be avoided          |
-
-
-### Calc method
-The calculation method is user-definable and can configure the system. A calculation method can be used in one or multiple calculation process in payroll systems e.g. overtime allowance, earned leave allowances etc.
-
-Here is a snapshot of typical calculation methods.
-
-<img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/673adb26-79fc-48f7-a514-cb8701d303fa">
-<br/>
-<br/>
-The below table shows how different value selections in different fields of the calculation method can change the calculation to your desired level.
-
-| Field          | Meaning and usage                                                                                                 |
-|----------------|----------------------------------------------------------------------------------------------------------------|
-| Name           | Name of the calculation rule that you can select in different calculation configurations                  |
-| Days of month  | Select the "Days of month" rule to let the system determine calculations for allowances or entitlements. You have various options to choose from when defining date assumptions, i.e., <br/> - Calendar days <br/> - Working days based on the company's holiday Calendar <br/> - Fixed number of days |
-| Calc on        | The calculation base can be one of the following: <br/> - Basic salary <br/> - Gross salary <br/> -Total salary <br/> - Fixed amount |
-| Fixed monthly days | This is applicable only when the fixed number of days option is selected in the "days of month" field. Dynamic value is automatically calculated/assigned |
-| Working hours per day | Enter the value based on the working hours per day of the company |
-| Factor         | This additional parameter can be used to supplement the calculation e.g. in overtime calculation, especially if that is based on the basic salary, factor 2 is used. In all other cases, the default value would be 1 |
-| Change base day to gross salary  | This is only applicable to "Basic salary" selected as Calc-on. When selecting this option, there will be another field appears named "change base day greater than" to select the max days. When the defined max days exceed, the system will automatically switch the calculation from Basic to gross salary as a base. This may be useful only in some exceptional cases. |
-<br/>
-<br/>
 
 ## 4.6 Payroll rules
 
@@ -413,9 +371,54 @@ For the life-insurance provision like the Healthcare insurance provision, select
 
 ## 6.0 Master data
 
-### 6.01 Control account Pr
+### 6.1 Allowance
+
+Allowances are defined as master data with some important attributes that drive how the respective allowances are used and amount is calculated.
+
+<img width="1696" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9c37e3e4-ab52-4500-a4bc-f77bff3c97fa">
+
+<br/>
+<br/>
+An allowance may have either of the following attributes:
+
+
+| Attribute                        | Usage and behavior                                                                                                           |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------------------|
+| 1 - Managed in payscale         | These allowances are simply part of the pay scale or payscale structure. No calculation is necessary.                     |
+| 2 - Calc with dynamic attributes | These allowances are calculated automatically based on the selected option (listed below). You do not need to define it in the salary payscale structure or payscale. Inteacc Payroll system will dynamically pick as applicable and process the salary with this allowance automatically. This attribute may have one of the following three options: <br/> - Loan installment <br/> - Fund contribution <br/> - Bonus |
+| 3 - Calc with allowance rate     | This type of allowance is calculated only when you have maintained [Allowance rate](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates). The pay amount is calculated automatically. |
+| 4 - Manual entry                 | You can manually enter the lumpsum amount as an exception to any entitlements with this manual option which is not generally used extensively, and should be avoided          |
+
+When you create any new Allowance, do not forget to map it with the GL Account in [Control account PR](https://github.com/inteacc/hrishelp/wiki/Payroll-management#601-control-account-pr).
+
+
+
+### 6.2 Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
 
 
-### 6.02 OT rounding rules
+### 6.3 OT rounding rules
 Defines how the overtime hours are rounded to the nearest decimal places.
+
+### 6.4 Calc method
+The calculation method is user-definable and can configure the system. A calculation method can be used in one or multiple calculation process in payroll systems e.g. overtime allowance, earned leave allowances etc.
+
+Here is a snapshot of typical calculation methods.
+
+<img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/673adb26-79fc-48f7-a514-cb8701d303fa">
+<br/>
+<br/>
+The below table shows how different value selections in different fields of the calculation method can change the calculation to your desired level.
+
+| Field          | Meaning and usage                                                                                                 |
+|----------------|----------------------------------------------------------------------------------------------------------------|
+| Name           | Name of the calculation rule that you can select in different calculation configurations                  |
+| Days of month  | Select the "Days of month" rule to let the system determine calculations for allowances or entitlements. You have various options to choose from when defining date assumptions, i.e., <br/> - Calendar days <br/> - Working days based on the company's holiday Calendar <br/> - Fixed number of days |
+| Calc on        | The calculation base can be one of the following: <br/> - Basic salary <br/> - Gross salary <br/> -Total salary <br/> - Fixed amount |
+| Fixed monthly days | This is applicable only when the fixed number of days option is selected in the "days of month" field. Dynamic value is automatically calculated/assigned |
+| Working hours per day | Enter the value based on the working hours per day of the company |
+| Factor         | This additional parameter can be used to supplement the calculation e.g. in overtime calculation, especially if that is based on the basic salary, factor 2 is used. In all other cases, the default value would be 1 |
+| Change base day to gross salary  | This is only applicable to "Basic salary" selected as Calc-on. When selecting this option, there will be another field appears named "change base day greater than" to select the max days. When the defined max days exceed, the system will automatically switch the calculation from Basic to gross salary as a base. This may be useful only in some exceptional cases. |
+<br/>
+<br/>
+
