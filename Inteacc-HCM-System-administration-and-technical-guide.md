@@ -137,6 +137,10 @@ The resource roles may contain one or more child resource roles. This is done ma
 * Resource role: This is created for individual transactions with full or sub-section of access privilege.
 * Resource role with children resource roles: One or more user roles can be used to create such roles.
 
+Roles and users
+<img width="988" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/6e28595a-a94d-413a-8cd3-8ca21686c23f">
+
+
 The resource roles name is a text field, therefore the system will accept any type of name you may consider. However, in order to organize it properly, we would recommend the following coding principle:
 
 
