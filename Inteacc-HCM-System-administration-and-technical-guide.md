@@ -185,6 +185,10 @@ Start with 001 and increment by 1
 | Transactions    | Start with 41
 | Business roles or parent role | 91        |                                                                           |
 
+Role creation recorded training session.
+
+https://us06web.zoom.us/rec/share/D1TQx_XlPYAdG5cqC6sPY88Xvd0p3_MENZsUWAbcIdn395SbEaohDcQJxyitiG01.7DnvxXzfXIipUrkm
+
 
 ### 3. Segment 3 - CRUD privilage
 
