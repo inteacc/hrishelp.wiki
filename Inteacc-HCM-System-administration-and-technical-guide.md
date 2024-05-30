@@ -198,6 +198,11 @@ Start with 001 and increment by 1
 | 5     | Create, Read, Update (no delete)                                                                |
 | 6     | Read entity and attributes only (no menu access)                                                |
 
+## 2.2 Row level role
+
+Row-level roles allow you to restrict access to particular rows of data, in other words to entity instances.
+
+
 
 # 3 - Configuration and master data
 
