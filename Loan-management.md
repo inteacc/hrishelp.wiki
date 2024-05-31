@@ -28,6 +28,14 @@ For example, the admin user can select criteria applicable to the loan type and 
 <img width="1107" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22ca88ef-fdff-4cc8-bd5a-d68fdb2f4dc5">
 
 
+### First Installment due date
+You can set the first installment will be due in days from the date when it was paid
+
+### Automatic cancellation of approved loan application
+A background job can be set and upon execution, the approved loan applications will be cancelled if the predefined nax days has been over. 
+
+<img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/10d7e5d2-24ea-463f-9900-7f0c7d972f43">
+
 
 ## Loan profile
 Company policy to define loan profiles that include attributes of loan like interest bearing or not, rate of interest, if there is any criteria to be fulfilled to get the loan, etc.
