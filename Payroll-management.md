@@ -9,6 +9,7 @@ The payroll is based on the following key processes:
 | 3. | Leave and work schedule is planned, where applicable. Run Daily attendance summary for the payroll period. |
 | 4. | Additional allowances and deductions rules configuration and entitlements are defined ([Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates)). |
 | 5. | Employee-specific allowances are maintained through "AllowanceEmpl" |
+| 6. | Manual entry "Salary manual entries" |
 
 After the payroll system configuration is complete, it is then [processed for payment ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#salary-payment) by the accounting department.
 
