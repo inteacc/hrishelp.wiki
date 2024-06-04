@@ -7,9 +7,10 @@ The payroll is based on the following key processes:
 | 1. | Salary is defined for individual employees (e.g. [payscale structure,](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#payscale-structure) salary pay scale). |
 | 2. | Additional allowances and deductions rules configuration and entitlements are defined ([Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management/_edit#allowance-rates)). |
 | 3. | Employee-specific allowances are maintained through "AllowanceEmpl" |
-| 4. | Manual entry "Salary manual entries" |
-| 5. | Attendance policy is configured in the system and attendance logs are interfaced from the attendance machine database. |
-| 6. | Leave and work schedule is planned, where applicable. Run Daily attendance summary for the payroll period. |
+| 4. | Bonus entitlements and bonus order "Bonus order" |
+| 5. | Manual entry "Salary manual entries" |
+| 6. | Attendance policy is configured in the system and attendance logs are interfaced from the attendance machine database. |
+| 7. | Leave and work schedule is planned, where applicable. Run Daily attendance summary for the payroll period. |
 
 After the payroll system configuration is complete, it is then [processed for payment ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#salary-payment) by the accounting department.
 
