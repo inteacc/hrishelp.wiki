@@ -229,7 +229,12 @@ If the employee doesn't have any loan associated with the special allowance, the
 
 If there is any loan active related to this special allowance (e.g. Motorcycle loan) this application process will automatically check and prevent from applying.
 
-#### 4.2.2.7 AllowanceRate - special
+#### 4.2.2.7 Special allowance and loan with subsidy defined by rule
+When the Allowance is not related to usage level but directly linked to the amount defined e.g. per Employee grade or employee group etc. then the configuration will be very similar to the above except the "Spl Allowance Cat" in "Spl Allow rule". e.g. mobile device loan, car loan etc. where loan installment subsidy is paid by the company at the rate defined by employee grade or so.
+
+
+
+#### 4.2.2.8 AllowanceRate - special
 
 <img width="1356" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4df069d9-e62c-4364-b060-0fb02148de4c">
 
