@@ -232,6 +232,8 @@ If there is any loan active related to this special allowance (e.g. Motorcycle l
 #### 4.2.2.7 Special allowance and loan with subsidy defined by rule
 When the Allowance is not related to usage level but directly linked to the amount defined e.g. per Employee grade or employee group etc. then the configuration will be very similar to the above except the "Spl Allowance Cat" in "Spl Allow rule". e.g. mobile device loan, car loan etc. where loan installment subsidy is paid by the company at the rate defined by employee grade or so.
 
+Please see below how is it configured in a few simple steps:
+
 ### Configuration
 #### Step 1: Create allowance rate table
 <img width="942" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/39d4da65-285e-489f-bcdb-8906eedc6823">
