@@ -232,6 +232,34 @@ If there is any loan active related to this special allowance (e.g. Motorcycle l
 #### 4.2.2.7 Special allowance and loan with subsidy defined by rule
 When the Allowance is not related to usage level but directly linked to the amount defined e.g. per Employee grade or employee group etc. then the configuration will be very similar to the above except the "Spl Allowance Cat" in "Spl Allow rule". e.g. mobile device loan, car loan etc. where loan installment subsidy is paid by the company at the rate defined by employee grade or so.
 
+### Configuration
+#### Step 1: Create allowance rate table
+<img width="942" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/39d4da65-285e-489f-bcdb-8906eedc6823">
+
+<img width="609" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d7e5c7ac-100c-41df-bde9-bbcbc967d088">
+
+Select the Device loan category
+
+### Step 2: 
+Create the corresponding loan type in the Loan module. Notice that the Special Allowance rule is selected. 
+
+<img width="1745" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/21918e8d-579b-4049-8536-df797e934460">
+
+### Step 3:
+Create the corresponding "Allowance" in the Payroll master data module. Select the options as indicated below.
+
+<img width="1617" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c9443d43-4708-4a03-8b02-6e752cf85c12">
+
+### Step 4:
+Create the corresponding "Allowance rate" in the Payroll module.
+
+<img width="1629" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/70298dee-74a8-49ba-9019-cecb781d15c6">
+
+Now you are all set. The system will start adding the device subsidy according to the employee's respective grade or group as defined automatically. If the employee's grade is changed, the system will automatically start calculating the allowance as per the new grade of the employee, no manual action is needed.
+
+
+
+
 
 
 #### 4.2.2.8 AllowanceRate - special
