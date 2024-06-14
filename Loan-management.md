@@ -125,4 +125,94 @@ When an employee is transferred from one company to another within the group, co
 - Create fund membership for the new company funds
 - Close membership of current funds (move to closing in progress)
 - Close loanAcct of current fund/company
-- Create loanAcct of new fund/company with the remaining principal amount and number of instalments outstanding 
+- Create loanAcct of new fund/company with the remaining principal amount and number of installments outstanding 
+
+
+## LOAN INTEREST AND CALCULATION OF EMI
+
+To calculate the Equated Monthly Installment (EMI) for a loan with a lag between the loan disbursement date and the first installment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
+Step-by-Step Calculation
+
+    Identify the Key Parameters:
+        Loan Amount (P): 100,000
+        Annual Interest Rate (R) (example: 10% per annum)
+        Number of Installments (N): 24
+        Disbursement Date: 21 April
+        First Installment Date: 1 June
+
+    Calculate the Monthly Interest Rate:
+        Monthly Interest Rate (r) = Annual Interest Rate (R) / 12
+
+    Calculate the Interest for the Lag Period:
+        Lag Period (in days): Number of days from 21 April to 1 June.
+        Accrued Interest = Principal * Daily Interest Rate * Number of Lag Days
+        Daily Interest Rate = Annual Interest Rate / 365
+
+    Adjust the Principal:
+        Effective Principal for EMI Calculation = Principal + Accrued Interest
+
+    Calculate the EMI:
+        Use the standard EMI formula with the adjusted principal:
+        EMI=P⋅r⋅(1+r)N(1+r)N−1
+        EMI=(1+r)N−1P⋅r⋅(1+r)N​
+        Where PP is the adjusted principal, rr is the monthly interest rate, and NN is the number of installments.
+
+<img width="543" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/081df448-e062-4c3c-be00-815c9970bff0">
+
+
+Calculation Example
+
+Let's assume an annual interest rate of 10% for this example:
+
+    Monthly Interest Rate:
+    r=10%12=0.1012=0.00833
+    r=1210%​=120.10​=0.00833
+
+    Lag Period:
+        Disbursement Date: 21 April
+        First Installment Date: 1 June
+        Lag Days: From 21 April to 1 May (10 days) + From 1 May to 1 June (31 days) = 41 days
+
+    Accrued Interest for Lag Period:
+        Daily Interest Rate = 10%365=0.10365=0.0002739736510%​=3650.10​=0.00027397
+        Accrued Interest = 100,000×0.00027397×41=100,000×0.0112327=1,123.27100,000×0.00027397×41=100,000×0.0112327=1,123.27
+
+<img width="417" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/005da7b3-a2f0-41c2-8608-83846bbba2e2">
+
+    Effective Principal for EMI Calculation:
+    Peffective=100,000+1,123.27=101,123.27
+    Peffective​=100,000+1,123.27=101,123.27
+
+    EMI Calculation:
+    EMI=101,123.27×0.00833×(1+0.00833)24(1+0.00833)24−1
+    EMI=(1+0.00833)24−1101,123.27×0.00833×(1+0.00833)24​
+
+    Using the formula:
+    EMI=101,123.27×0.00833×(1.00833)24(1.00833)24−1
+    EMI=(1.00833)24−1101,123.27×0.00833×(1.00833)24​
+
+<img width="548" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7ce05229-77b7-40de-b1cb-ea890923544f">
+
+
+    This calculation can be done using a financial calculator or spreadsheet software like Excel. For the sake of simplicity, let's break it down into steps:
+
+        Calculate (1+r)N(1+r)N:
+        (1.00833)24≈1.219
+        (1.00833)24≈1.219
+
+        Calculate the numerator:
+        101,123.27×0.00833×1.219≈1,027.13
+        101,123.27×0.00833×1.219≈1,027.13
+
+        Calculate the denominator:
+        1.219−1≈0.219
+        1.219−1≈0.219
+
+        Finally, the EMI:
+        EMI=1,027.130.219≈4,692.30
+        EMI=0.2191,027.13​≈4,692.30
+
+So, the EMI for the loan amount of 100,000 with the given lag period and terms would be approximately 4,692.30.
+Final Note
+
+For precise and accurate calculation, especially considering compounding interest and exact days, it is recommended to use financial software or a detailed spreadsheet model. This example simplifies some of the computations for clarity.
