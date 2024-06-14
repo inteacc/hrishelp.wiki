@@ -260,10 +260,6 @@ Create the corresponding "Allowance rate" in the Payroll module.
 Now you are all set. The system will start adding the device subsidy according to the employee's respective grade or group as defined automatically. If the employee's grade is changed, the system will automatically start calculating the allowance as per the new grade of the employee, no manual action is needed.
 
 
-
-
-
-
 #### 4.2.2.8 AllowanceRate - special
 
 <img width="1356" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4df069d9-e62c-4364-b060-0fb02148de4c">
@@ -374,18 +370,23 @@ You may create as many bonus events as you may have in the company.
 <img width="471" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ca95ae9a-37b1-4b17-bcd6-bcd873383c7a">
 
 
-### 4.8.2 Empl Bonus religion map
+### 4.8.2 Empl Bonus Entitlement - default rules
 When a company disburses bonuses during religious vacation time, it needs to link the bonus pay plan with the respective employees religion. This table is used to map. When an employee has only one religious event or holiday and bonus while the employee is entitled to get more than one bonus, the 1st bonus is paid during the employee's respective religious vacation and the 2nd one is paid in another event.
-
-<img width="1233" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ac8672bd-e410-4eb6-8946-99815ab6c8f6">
 
 
 ### 4.8.3 Bonus entitlements
 Like salary, bonus is also defined per employee. In order to make it easy, you can use the refresh button on the list screen of Empl Bonus entitlement of employees as below. This will automatically load active employees who are new and not defined yet. The calculation base is automatically filled in which you can change if needed. The number of bonuses (per year) is set to 0 for newly loaded employees. Based on the terms of employment HR user will update the number of bonuses.
 
-<img width="1668" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9a442e58-0380-4ff1-80f3-d2bae3f705e9">
+<img width="1756" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d1dd205d-38c4-4a84-8180-8b88af6de115">
 
 When the bonus order is created to process the bonus, this bonus entitlement file will be used in combination with the Bonus religion map.
+
+### 4.8.4 Bonus entitlement exception
+For any exception to the above rules, the bonus option and list of bonuses have to be selected in the Employee profile
+
+<img width="1972" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/96099a30-fa13-41fd-bd00-0295985b52bc">
+
+
 
 ## 5.0 Insurance Provisions
 Monthly calculation of the provision for insurance per employee
