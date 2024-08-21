@@ -65,6 +65,12 @@ When the loan application is created by the employee, the application will have 
 ### Loan application by HR
 The loan application can also be created for an employee by an HR person. In this case, no approval workflow will be necessary. HR person will approve automatically.
 
+### Loan application by Loan Admin
+The loan application can also be created for an employee by the Admin user. In this case, no approval workflow will be necessary and there will be no criteria/restrictions applied. The HR person will approve automatically.
+
+<img width="275" alt="image" src="https://github.com/user-attachments/assets/284a9d71-ee6e-4c2c-bb47-2bd489c784b0">
+
+
 ## Loan Payment
 Employee funds: Once the loan application is approved, Accounts payable are created automatically and they will be available in the Bank-Cash module's transaction for payment (i.e. Provident fund, gratuity fund, etc.).
 
