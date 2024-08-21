@@ -16,14 +16,24 @@ Each loan may optionally have criteria for entitlements which is also user-defin
 
 There are the following built-in criteria that user can consider while configuring the loan type criteria:
 
-- Minimum length of service. The value to be entered in months
-- Month's gross salary. The value represents the multiplier to the actual monthly gross salary in order to calculate the maximum loan amount. The actual gross salary is automatically retrieved by the system from the database.
-- Month's basic salary. The value represents the multiplier to the actual monthly basic salary in order to calculate the maximum loan amount. The actual basic salary is automatically retrieved by the system from the database.
-- Permanent employee
-- Max percent of fund balance. This should be used in fund loans only. Enter the value without the % mark i.e. 80 represents 80%
+1. Minimum length of service. The value to be entered in months
+1. Month's gross salary. The value represents the multiplier to the actual monthly gross salary in order to calculate the maximum loan amount. The actual gross salary is automatically retrieved by the system from the database.
+1. Month's basic salary. The value represents the multiplier to the actual monthly basic salary in order to calculate the maximum loan amount. The actual basic salary is automatically retrieved by the system from the database.
+1. Permanent employee
+1. Max percent of fund balance. This should be used in fund loans only. Enter the value without the % mark i.e. 80 represents 80%
+1. Monthly installment as a maximum percentage of house rent.
+
+#### Monthly installment as a maximum percentage of house rent
+When using this criteria, make sure to update of house rent allowance in the Payroll rule.
+
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/f5d21197-21da-46f0-af40-4e6ce387a05b">
+
+After you have updated the payroll rule, you may use this criteria in the loan types that use the house rent amount as a criterion for the maximum monthly installment of any loan.
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/94bf7260-f922-43cb-b0f6-94a7d4b6cdeb">
 
 
-For example, the admin user can select criteria applicable to the loan type and its value for assessment when the loan application is submitted.
+The admin user can select criteria applicable to the loan type and its value for assessment when the loan application is submitted.
 
 <img width="1107" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22ca88ef-fdff-4cc8-bd5a-d68fdb2f4dc5">
 
