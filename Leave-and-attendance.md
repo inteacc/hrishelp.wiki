@@ -183,19 +183,22 @@ In Late penalty profiles, you can define the rule related to "max penalty-free" 
 
 | Field name      | Description                      |
 |--------------|----------------------------------|
-| Check-in early start minute    | This is the description for feature 1. |
-| Check-out end max minute    | This is the description for feature 2. |
-| Finish time    | This is the description for feature 3. |
-| Gross hours    | This is the description for feature 3. |
-| Break time start    | This is the description for feature 3. |
-| Break time minutes    | This is the description for feature 3. |
-| Net hours    | This is the description for feature 3. |
-| Grace minute late    | This is the description for feature 3. |
-| Tol minute half day present   | This is the description for feature 3. |
-| Max half day deduct    | This is the description for feature 3. |
-| Start time    | This is the description for feature 3. |
-| Start time    | This is the description for feature 3. |
-| Start time    | This is the description for feature 3. |
-| Start time    | This is the description for feature 3. |
+| Check-in early start minute    | The number of minutes before the work shift start time an employee can check in to be present. If the machine log time is earlier than the minutes earliest defined then the system will ignore that log. |
+| Check-out end max minute    | Similar to the above, by adding the defined minutes the time will be the max time by when an employee should log out. Otherwise, the employee will be considered single-punch. |
+| Finish time    | The standard finish time of the work-shift |
+| Gross hours    | Gross number of hours, simply the hours between the start time to end time |
+| Break time start    | To define when the shift break-time will start e.g. lunch hour start time |
+| Break time minutes    | Define the duration of break in minutes |
+| Net hours    | Gross hours less break time |
+| Grace minute late    | Maximum number of minutes late beyond which the employee is no longer considered to be on-time, will be considered late or even more based on the late duration |
+| Tol minute half day present   | Tolerance munites to be absent half-day. If an employee's attendance is late more than this tolerance, the employee will be considered half-day present |
+| Max half day deduct    | Maximum number of half-days allowed for deduction beyond which it will be considered full-day deduction |
+| Grace minute absent    | Maximum number of minutes late beyond which the employee will be considered absent for the day |
+| Night shift    | Check if the shift is considered as a night shift |
+| Early out as absent    | Check this option if any employee of this shift to be considered absent if the employee leaves the workplace earlier than the official end time of the shift. |
+| Single punch as absent    | Check when an employee is considered absent in case of single punch |
+| Punctual attendance criteria    | Setup criteria to measure the employee has punctual attendance |
+| OT rounding rule    | Define the rule as to how the overtime will be rounded off |
+| Flexi-hour | Check if this work shift is considered flexi-hour |
 
 
