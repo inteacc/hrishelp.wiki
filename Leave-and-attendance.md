@@ -1,11 +1,11 @@
 # Leave and attendance
 
-## Leave application
+## 1.0 Leave application
 The employees can submit their own leave application through the self-service menu. If there are some employees who don't have access to a computer or smartphone, the HR team can process leave entry too.
 
 <img width="1634" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/51e0fa19-2791-461a-aff8-21272d0c527b">
 
-### Leave adjustments
+### 1.1 Leave adjustments
 
 Leave days can be adjusted through this transaction for very exceptional cases. 
 
@@ -17,27 +17,27 @@ Note that, the leave types will be available for selection only those leave type
 <img width="1487" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/bd6d7d80-1be5-49a0-aa88-fc2075ca68e1">
 
 
-## Outstation duty application
+## 2.0 Outstation duty application
 Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on duty for the employee(s).
 
 
-## Employee work calendar schedule
+## 3.0 Employee work calendar schedule
 For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
 
 Here is a simple two steps process
-### Create a work schedule 
+### 3.1 Create a work schedule 
 
 
-### Generate a work calendar
+### 3.2 Generate a work calendar
 
 
-## Attendance log -Manual entry
+## 4.0 Attendance log -Manual entry
 There are events when attendance log may need manual entry or some group of employees may not have access to automated logs. Therefore, in order to update the system this manual option is available. There are two different options that can be used -
 
 1. Create one by one employee/day
 2. Generate mass-entries - multiple employees with a range of dates
 
-### 1. Create manual entry - one by one
+### 4.1 Create manual entry - one by one
 
 This is simply creating entries commonly used like clicking the create button to pop up the editor screen and fill in and save.
 
@@ -56,7 +56,7 @@ You can choose either or both to be effective
 
 You can also adjust the check-in and check-out time by using buffer time if needed.
 
-### 2. Generate mass entries from a range of dates
+### 4.2 Generate mass entries from a range of dates
 
 Simple and easy steps:
 - Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
@@ -68,20 +68,20 @@ Simple and easy steps:
 You will see all the records have been generated 
 
 
-## Attendance adjustment
+## 5.0 Attendance adjustment
   
 
-## Daily attendance summary
+## 6.0 Daily attendance summary
 
 
-## Master data
+## 10.0 Master data
 
-### Leave type
+### 10.1 Leave type
 The leave profile allows you to define various types of leaves applicable in your organization, such as vacation leave, sick leave, maternity/paternity leave, and more. 
 <img width="691" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/f34e6991-86bb-4a42-a303-fb3a4de4b3fc">
 
 
-### Leave profile and rules configuration
+### 10.2 Leave profile and rules configuration
 Within the leave profile, each leave type can have specific rules and settings associated with it.
 Each employee is assigned a leave profile in the employee profile.
 
@@ -176,5 +176,26 @@ You can define one or many different late penalty rules that can be applicable t
 The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here are used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
 
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
+
+## Workshift
+
+<img width="1478" alt="image" src="https://github.com/user-attachments/assets/f87543e0-d98d-41dc-b984-e3aa7249186a">
+
+| Field name      | Description                      |
+|--------------|----------------------------------|
+| Check-in early start minute    | This is the description for feature 1. |
+| Check-out end max minute    | This is the description for feature 2. |
+| Finish time    | This is the description for feature 3. |
+| Gross hours    | This is the description for feature 3. |
+| Break time start    | This is the description for feature 3. |
+| Break time minutes    | This is the description for feature 3. |
+| Net hours    | This is the description for feature 3. |
+| Grace minute late    | This is the description for feature 3. |
+| Tol minute half day present   | This is the description for feature 3. |
+| Max half day deduct    | This is the description for feature 3. |
+| Start time    | This is the description for feature 3. |
+| Start time    | This is the description for feature 3. |
+| Start time    | This is the description for feature 3. |
+| Start time    | This is the description for feature 3. |
 
 
