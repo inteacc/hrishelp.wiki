@@ -96,10 +96,16 @@ Total income comprises Salary, Bonus, and other allowances as may be selected fo
 
 <img width="1407" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d56d64de-ceaa-4fa3-9306-7f4be9516e76">
 
-Go to "Tax estimate config" menu. You can select what are the allowances and deductions to be part of the total income calculation. If you select all from the radio button then you do not need to select from the table. Otherwise, you can select item by item.
+Go to the "Tax estimate config" menu. You can select what are the allowances and deductions to be part of the total income calculation. If you select all from the radio button then you do not need to select from the table. Otherwise, you can select item by item.
 
 The same is to bonuses, you can select which bonuses are to be part of income calculation.
 
+## 2.2 One-time income 
+When you have some components of income which are not paid every month and you do not want to distribute the related income tax amount across 12 months but calculate and deduct the income tax during the month when paid then you select the following option:
+
+<img width="1473" alt="image" src="https://github.com/user-attachments/assets/544fe41b-7385-491c-8f7c-54da05264e40">
+
+For example, performance bonus, special incentives etc.
 
 # 3.0 TAX CALCULATION
 
