@@ -7,7 +7,7 @@ Loan management overview
 
 
  
-## Loan type
+## 1.0 Loan type
 Loan type is user-definable including different attributes of the loan e.g. charging interest.
 
 Each loan may optionally have criteria for entitlements which is also user-definable.
@@ -47,11 +47,11 @@ A background job can be set and upon execution, the approved loan applications w
 <img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/10d7e5d2-24ea-463f-9900-7f0c7d972f43">
 
 
-## Loan profile
+## 2.0 Loan profile
 Company policy to define loan profiles that include attributes of loan like interest bearing or not, rate of interest, if there is any criteria to be fulfilled to get the loan, etc.
 
 
-## Loan application
+## 3.0 Loan application
 * Fund loan: The loan applications can be created and submitted by the employee online or by the HR team for the employees.
 * Payroll loan: Loan application is processed by HR.
 
@@ -71,7 +71,7 @@ The loan application can also be created for an employee by the Admin user. In t
 <img width="275" alt="image" src="https://github.com/user-attachments/assets/284a9d71-ee6e-4c2c-bb47-2bd489c784b0">
 
 
-## Loan Payment
+## 4.0 Loan Payment
 Employee funds: Once the loan application is approved, Accounts payable are created automatically and they will be available in the Bank-Cash module's transaction for payment (i.e. Provident fund, gratuity fund, etc.).
 
 <img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/52e0c296-f10e-4476-968f-02532440b246">
@@ -79,7 +79,7 @@ Employee funds: Once the loan application is approved, Accounts payable are crea
 Note that, for payroll loans, there is no direct payment transaction is required (unless it is integrated with the accounting module) unless the Inteacc Accounting module is used. Instead, loan payment information is updated directly in creating the respective loan account by the HR user. 
 
 
-## Loan Account
+## 5.0 Loan Account
 * For any payroll loan, the payment info is updated in the loan account manually. Before the payment info is updated, a loan account needs to be created too. For payroll loans (e.g. salary advance), electronic submission of loan applications is not mandatory.
 
 However, the process is very simple and you only need two fields to be updated to complete it while the rest of the fields are updated automatically based on the loan app selected.
@@ -92,7 +92,7 @@ When any loan account is created (automatic for fund long and manual for a compa
 
 On the other hand, when a salary is processed, the installment deducted from the salary is posted automatically to the loan acct.
 
-## Loan installment deductions
+## 6.0 Loan installment deductions
 Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account. When the salary is processed, any installments falling under the deduction date within the payroll period are deducted automatically. The deduction info is also updated in the installment schedule of LoanAcct.
 
 example:
@@ -101,7 +101,7 @@ example:
 
 You may notice above that the amount paid column has the payment status "not paid". Due to the fact that the deduction is updated from payroll which is updating this amount deducted but the status will remain "not paid" until the salary is in "ready for payment" status.
 
-## Reschedule installments
+## 7.0 Reschedule installments
 Change the deduct date from the rescheduled menu.
 There are two different scenarios that can be managed in rescheduling i.e. 
 * Change the date of any specific installment as a one-off rescheduling, e.g. move one month's installment to another month for deduction.
@@ -113,7 +113,7 @@ The loan deduction in Payroll has accounting integration. With the click of a bu
 <img width="1055" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/80c8cba2-c3e3-47a3-8334-58e02208d7e6">
 
 
-## Early settlement
+## 8.0 Early settlement
 Here is the step-by-step process for early settlement:
 
 ### For Payroll advances or company loans
@@ -134,7 +134,7 @@ The Bank-cash transaction is processed by the accounting department and automati
  
 If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
 
-## Employee transfer and Transfer of loan
+## 9.0 Employee transfer and Transfer of loan
 When an employee is transferred from one company to another within the group, corresponding fund membership and loans are also transferred. This transfer of funds and loans happens automatically when the transfer is approved and posted to the employee profile. The following actions are executed:
 
 - Create FundMemTransfer
@@ -144,7 +144,7 @@ When an employee is transferred from one company to another within the group, co
 - Create loanAcct of new fund/company with the remaining principal amount and number of installments outstanding 
 
 
-## LOAN INTEREST AND CALCULATION OF EMI
+## 10.0 LOAN INTEREST AND CALCULATION OF EMI
 
 To calculate the Equated Monthly Installment (EMI) for a loan with a lag between the loan disbursement date and the first installment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
 Step-by-Step Calculation
@@ -232,3 +232,28 @@ So, the EMI for the loan amount of 100,000 with the given lag period and terms w
 Final Note
 
 For precise and accurate calculation, especially considering compounding interest and exact days, it is recommended to use financial software or a detailed spreadsheet model. This example simplifies some of the computations for clarity.
+
+## 11.0 Workflow
+Workflow is optional implementation. When implemented, you may choose one of 3 different options:
+
+1) Simple workflow option
+2) Workflow by workflow group
+3) Workflow by leave type
+
+### 11.1 Simple workflow option
+Simply create a workflow with WFCategory "Leave application". This will automatically activate the workflow in leave application process.
+
+<img width="2048" alt="image" src="https://github.com/user-attachments/assets/a7b2d04f-ad05-4431-bde9-f8fe5c90dd3a">
+
+### 11.2 Workflow by workflow group
+If you have a complex organization with a need for different workflow by employee group, then you can use this option. The workflow group contains a group of different workflow e.g. workflow for leave, loan etc., and the workflow group is assigned at the employee level.
+
+<img width="1286" alt="image" src="https://github.com/user-attachments/assets/46fb6594-8394-449b-a205-592d7c176848">
+
+
+### 11.3 Workflow by Loan Type
+When your organization needs a more granular level of assigning approvers by loan type, use this option. In this option, you can define workflow by "loan type".
+
+<img width="2029" alt="image" src="https://github.com/user-attachments/assets/ac361c4e-6120-44fc-8d55-9901601f2c5f">
+
+This field is optional. When you select, the respective leave type will use the selected workflow. If kept empty, the system will automatically use the leave workflow available.
