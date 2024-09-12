@@ -73,6 +73,18 @@ You will see all the records have been generated
 
 ## 6.0 Daily attendance summary
 
+## 7.0 Leave plan
+Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
+
+### 7.1 Leave plan
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/061c3a49-c5b1-4a18-851d-aaa71b5bba6a">
+
+
+### 7.2 Leave calendar view
+
+<img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
+
 
 ## 10.0 Master data
 
