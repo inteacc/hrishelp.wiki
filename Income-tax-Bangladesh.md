@@ -107,6 +107,15 @@ When you have some components of income which are not paid every month and you d
 
 For example, performance bonus, special incentives etc.
 
+### How it works?
+1. Taxable income calculation is calculated based on the actual salary from the Salary processed and payment created + Estimated income for the rest of the months of the year.
+1. When you process the salary, actual income of the allowances marked for actual income only is added up to the total earnings and income tax is calculated. 
+1. The difference between 2 and 1 above is added to the tax deduction of the current month
+
+
+
+
+
 # 3.0 TAX CALCULATION
 
 ## 3.1 Empl tax identification
