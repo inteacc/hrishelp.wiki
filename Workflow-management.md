@@ -22,7 +22,8 @@ This option is used when there is more than one user who can approve. The requir
 
 ## 1.3 Workflow steps
 
-<img width="1610" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/46157049-4e11-4ef9-817f-4e7a56f7664f">
+<img width="2046" alt="image" src="https://github.com/user-attachments/assets/f2f6c31e-9119-422f-9caa-5f85ebec6856">
+
 
 Step name: Typically, checked by, approved by, etc.
 ### Workflow escalation type: 
