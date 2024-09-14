@@ -14,7 +14,11 @@ Menu path: Master data > Workflow > Workflow > Create
 - Limit amount field - optional as applicable
 - List of approval steps and approvers with rules as defined below:
 
-## 1.2 Workflow steps
+## 1.2 Approver group
+This option is used when there is more than one user who can approve. The required number of approvers can also be defined. Typically, this can be assigned to a committee where for example any 2 out of 5 approvers may complete the approval.
+
+
+## 1.3 Workflow steps
 
 <img width="1610" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/46157049-4e11-4ef9-817f-4e7a56f7664f">
 
