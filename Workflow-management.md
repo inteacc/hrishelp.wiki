@@ -17,6 +17,8 @@ Menu path: Master data > Workflow > Workflow > Create
 ## 1.2 Approver group
 This option is used when there is more than one user who can approve. The required number of approvers can also be defined. Typically, this can be assigned to a committee where for example any 2 out of 5 approvers may complete the approval.
 
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/1d0fb4c4-cd10-4f07-97ce-4c3ab3b2bd16">
+
 
 ## 1.3 Workflow steps
 
