@@ -56,10 +56,10 @@ The approvers can be one from many different groups e.g.
 * Specific user
 * Manager and higher levels according to the hierarchy
 
-**** Approver group
+#### Approver group
 When an Approver group is selected in a workflow, the users within the "Approval group" will automatically get the workflow task for approval. You may have noticed that there are several approvals required at the workflow screen, which indicates several approvers are required to complete the approval step. When the number of users approved is met, the workflow task will disappear from the workflow task-list of other users under the Approver group automatically.
 
-**** Manager higher levels 
+#### Manager higher levels 
 Approvers will be derived from the organizational hierarchy of the employee.
 
 
