@@ -52,9 +52,16 @@ Clicking the link will take the user directly to the respective document or list
 ### Workflow approvers:
 
 The approvers can be one from many different groups e.g.
-* Role Specific user role
+* Approver group
 * Specific user
 * Manager and higher levels according to the hierarchy
+
+**** Approver group
+When an Approver group is selected in a workflow, the users within the "Approval group" will automatically get the workflow task for approval. You may have noticed that there are several approvals required at the workflow screen, which indicates several approvers are required to complete the approval step. When the number of users approved is met, the workflow task will disappear from the workflow task-list of other users under the Approver group automatically.
+
+**** Manager higher levels 
+Approvers will be derived from the organizational hierarchy of the employee.
+
 
 # 2. SUBMIT FOR APPROVAL
 Documents/Transactions are developed to be workflow relevant and a workflow is designed like above, as an employee end-user when you go to the screen, you will see the option to "Initiate Workflow" as indicated in the screenshot below:
