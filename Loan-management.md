@@ -95,6 +95,9 @@ On the other hand, when a salary is processed, the installment deducted from the
 ## 6.0 Loan account offset
 When a new loan is applied for or a new loan account is created, there is an option to merge an existing loan with the new one.
 
+<img width="1317" alt="image" src="https://github.com/user-attachments/assets/eb5b9469-4395-4e98-b4f6-fc3bf2565938">
+
+
 ### 6.1 Loan application and selection of existing loan account to merge.
 
 <img width="1201" alt="image" src="https://github.com/user-attachments/assets/8eed52d6-4f55-43b2-9ab4-0e49ab3e468a">
