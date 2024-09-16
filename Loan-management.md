@@ -92,7 +92,14 @@ When any loan account is created (automatic for fund long and manual for a compa
 
 On the other hand, when a salary is processed, the installment deducted from the salary is posted automatically to the loan acct.
 
-## 6.0 Loan installment deductions
+## 6.0 Loan account offset
+When a new loan is applied for or a new loan account is created, there is an option to merge an existing loan with the new one.
+
+<img width="1756" alt="image" src="https://github.com/user-attachments/assets/c13e88c9-b739-4e2a-9ba4-73e608a370dd">
+
+This can be selected at the time of submitting the loan application or when the loan admin/accounts team creates the loan account by making the disbursement.
+
+## 7.0 Loan installment deductions
 Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account. When the salary is processed, any installments falling under the deduction date within the payroll period are deducted automatically. The deduction info is also updated in the installment schedule of LoanAcct.
 
 example:
@@ -101,7 +108,7 @@ example:
 
 You may notice above that the amount paid column has the payment status "not paid". Due to the fact that the deduction is updated from payroll which is updating this amount deducted but the status will remain "not paid" until the salary is in "ready for payment" status.
 
-## 7.0 Reschedule installments
+## 8.0 Reschedule installments
 Change the deduct date from the rescheduled menu.
 There are two different scenarios that can be managed in rescheduling i.e. 
 * Change the date of any specific installment as a one-off rescheduling, e.g. move one month's installment to another month for deduction.
@@ -113,7 +120,7 @@ The loan deduction in Payroll has accounting integration. With the click of a bu
 <img width="1055" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/80c8cba2-c3e3-47a3-8334-58e02208d7e6">
 
 
-## 8.0 Early settlement
+## 9.0 Early settlement
 Here is the step-by-step process for early settlement:
 
 ### For Payroll advances or company loans
@@ -134,7 +141,7 @@ The Bank-cash transaction is processed by the accounting department and automati
  
 If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
 
-## 9.0 Employee transfer and Transfer of loan
+## 10.0 Employee transfer and Transfer of loan
 When an employee is transferred from one company to another within the group, corresponding fund membership and loans are also transferred. This transfer of funds and loans happens automatically when the transfer is approved and posted to the employee profile. The following actions are executed:
 
 - Create FundMemTransfer
@@ -144,7 +151,7 @@ When an employee is transferred from one company to another within the group, co
 - Create loanAcct of new fund/company with the remaining principal amount and number of installments outstanding 
 
 
-## 10.0 LOAN INTEREST AND CALCULATION OF EMI
+## 11.0 LOAN INTEREST AND CALCULATION OF EMI
 
 To calculate the Equated Monthly Installment (EMI) for a loan with a lag between the loan disbursement date and the first installment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
 Step-by-Step Calculation
@@ -233,7 +240,7 @@ Final Note
 
 For precise and accurate calculation, especially considering compounding interest and exact days, it is recommended to use financial software or a detailed spreadsheet model. This example simplifies some of the computations for clarity.
 
-## 11.0 Workflow
+## 12.0 Workflow
 Workflow is optional implementation. When implemented, you may choose one of 3 different options:
 
 1) Simple workflow option
@@ -245,13 +252,13 @@ Simply create a workflow with WFCategory "Leave application". This will automati
 
 <img width="2048" alt="image" src="https://github.com/user-attachments/assets/a7b2d04f-ad05-4431-bde9-f8fe5c90dd3a">
 
-### 11.2 Workflow by workflow group
+### 12.2 Workflow by workflow group
 If you have a complex organization with a need for different workflow by employee group, then you can use this option. The workflow group contains a group of different workflow e.g. workflow for leave, loan etc., and the workflow group is assigned at the employee level.
 
 <img width="1286" alt="image" src="https://github.com/user-attachments/assets/46fb6594-8394-449b-a205-592d7c176848">
 
 
-### 11.3 Workflow by Loan Type
+### 12.3 Workflow by Loan Type
 When your organization needs a more granular level of assigning approvers by loan type, use this option. In this option, you can define workflow by "loan type".
 
 <img width="2029" alt="image" src="https://github.com/user-attachments/assets/ac361c4e-6120-44fc-8d55-9901601f2c5f">
