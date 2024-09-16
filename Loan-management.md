@@ -109,6 +109,9 @@ When you select an approved loan application for loan disbursement and creation 
 
 This can be selected at the time of submitting the loan application or when the loan admin/accounts team creates the loan account by making the disbursement.
 
+When a loan account is merged and the principal balance is offset with the new loan account, if there is any loan installment calculated in payroll but the payroll is not set to "Ready for payment" then the payroll is set to "Calc pending". This calc pending status forces the payroll to be recalculated so that the installment amount provisionally deducted from salary is removed.
+
+
 ## 7.0 Loan installment deductions
 Loan installments are automatically deducted from the payroll module. The deduction is based on the deduction date of the installment schedule of the respective loan account. When the salary is processed, any installments falling under the deduction date within the payroll period are deducted automatically. The deduction info is also updated in the installment schedule of LoanAcct.
 
