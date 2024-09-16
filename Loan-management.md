@@ -95,6 +95,14 @@ On the other hand, when a salary is processed, the installment deducted from the
 ## 6.0 Loan account offset
 When a new loan is applied for or a new loan account is created, there is an option to merge an existing loan with the new one.
 
+6.1 Loan application and selection of existing loan account to merge.
+
+<img width="1201" alt="image" src="https://github.com/user-attachments/assets/8eed52d6-4f55-43b2-9ab4-0e49ab3e468a">
+
+
+6.2 Loan account and selection of account to merge
+When you select an approved loan application for loan disbursement and creation of a loan account, the proposed loan account for merging/offsetting will be loaded automatically and the total loan amount will be the sum of the applied loan amount and the principal balance of the loan account being merged.
+
 <img width="1756" alt="image" src="https://github.com/user-attachments/assets/c13e88c9-b739-4e2a-9ba4-73e608a370dd">
 
 This can be selected at the time of submitting the loan application or when the loan admin/accounts team creates the loan account by making the disbursement.
