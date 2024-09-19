@@ -77,5 +77,36 @@ Here, let's discuss what those fields mean.
 | 21  | **Leave availability**                     | This option indicates when the leave days are available to use.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 
+## EVENT BASED LEAVE
+
+
+<img width="1337" alt="image" src="https://github.com/user-attachments/assets/2f46aaba-260b-4004-9cd1-0c6b85f82cc8">
+
+When the Leave Profile is defined as "Depends on event" for the option "Leave entitle type", the key fields for the leave type are as follows:
+
+### Event limit applicable
+Each event has a limit on max number of leave days entitled
+
+### Days valid from the event date
+The number of days after the event date the leave entitlement has expired. 
+
+### Intermittent
+If the employee can apply several applications for the same event. However, the event limit will still be applicable. The system will calculate the past leave days taken if any and compare with the leave days entitled.
+
+### Min days per schedule
+When You choose intermittent leave type, use this option if there is any minimum number of days of leave taken
+
+### Max number of events
+The maximum number of events per leave year entitled for leave days.
+
+
+## EVENT BASED LEAVE APPLICATION
+When the employees apply for the event-based leave application, the event date will be a mandatory field on the screen.
+
+<img width="1783" alt="image" src="https://github.com/user-attachments/assets/5b426085-b773-4e4a-acdd-767520ecc861">
+
+ 
+
+
 
 
