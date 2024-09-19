@@ -73,3 +73,52 @@ In Late penalty profiles, you can define the rule related to "max penalty-free" 
 | Punctual attendance criteria    | Setup criteria to measure the employee has punctual attendance |
 | OT rounding rule    | Define the rule as to how the overtime will be rounded off |
 | Flexi-hour | Check if this work shift is considered flexi-hour |
+
+
+
+## 3.0 Employee work calendar schedule
+For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
+
+Here is a simple two steps process
+### 3.1 Create a work schedule 
+
+
+### 3.2 Generate a work calendar
+
+
+## 4.0 Attendance log -Manual entry
+There are events when attendance log may need manual entry or some group of employees may not have access to automated logs. Therefore, in order to update the system this manual option is available. There are two different options that can be used -
+
+1. Create one by one employee/day
+2. Generate mass-entries - multiple employees with a range of dates
+
+### 4.1 Create manual entry - one by one
+
+This is simply creating entries commonly used like clicking the create button to pop up the editor screen and fill in and save.
+
+<img width="1387" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ad924dfd-588a-4a07-bd28-92f93703acd3">
+
+You can select employees from 
+1) the machine code of the employee that used in the attendance system 
+2) Employee code
+3) Select the employee from the list of employee profiles (...)
+
+When you select the employee, the work shift will be selected automatically which will come from the work schedule or employee profile.
+
+You can choose either or both to be effective
+* Update check-in time
+* Update check-out time
+
+You can also adjust the check-in and check-out time by using buffer time if needed.
+
+### 4.2 Generate mass entries from a range of dates
+
+Simple and easy steps:
+- Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
+- Click the "select employee" button and select employees
+
+<img width="1335" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/021f4d31-07cb-489a-b45b-ba3d624c40c5">
+
+
+You will see all the records have been generated 
+
