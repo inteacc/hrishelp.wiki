@@ -21,52 +21,6 @@ Note that, the leave types will be available for selection only those leave type
 Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on duty for the employee(s).
 
 
-## 3.0 Employee work calendar schedule
-For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
-
-Here is a simple two steps process
-### 3.1 Create a work schedule 
-
-
-### 3.2 Generate a work calendar
-
-
-## 4.0 Attendance log -Manual entry
-There are events when attendance log may need manual entry or some group of employees may not have access to automated logs. Therefore, in order to update the system this manual option is available. There are two different options that can be used -
-
-1. Create one by one employee/day
-2. Generate mass-entries - multiple employees with a range of dates
-
-### 4.1 Create manual entry - one by one
-
-This is simply creating entries commonly used like clicking the create button to pop up the editor screen and fill in and save.
-
-<img width="1387" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ad924dfd-588a-4a07-bd28-92f93703acd3">
-
-You can select employees from 
-1) the machine code of the employee that used in the attendance system 
-2) Employee code
-3) Select the employee from the list of employee profiles (...)
-
-When you select the employee, the work shift will be selected automatically which will come from the work schedule or employee profile.
-
-You can choose either or both to be effective
-* Update check-in time
-* Update check-out time
-
-You can also adjust the check-in and check-out time by using buffer time if needed.
-
-### 4.2 Generate mass entries from a range of dates
-
-Simple and easy steps:
-- Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
-- Click the "select employee" button and select employees
-
-<img width="1335" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/021f4d31-07cb-489a-b45b-ba3d624c40c5">
-
-
-You will see all the records have been generated 
-
 
 ## 10.0 Master data
 
@@ -100,8 +54,8 @@ Here, let's discuss what those fields mean.
 
 | #   | Feature                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |-----|-------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 01  | **Limit vary by service length**           | If you select this option you will notice a table appeared in the bottom area of the screen and will go away if unselected. When checked, select different scales of service length and related leave days. If selected, the system will automatically calculate the leave days entitled based on this config and the service length of the employee.                                                                                                                                                                                                                                                                                        |
-| 02  | **Leave entitle period**                   | * Yearly: the day's calculation is based on a fixed number or days of a scaled number of days as the case may be. <br/> * Job tenure: fixed for the lifetime of employment in the company. Any days used earlier are deducted from the entitlement of the employee. <br/> * Depends on events: The leave is entitled only when any predefined events occur. If this option is checked, the #3, 4 & 5 will be relevant in defining the leave entitlement days limit and dependency.                                                                                                                                                          |
+| 01  | **Limit varies by service length**           | If you select this option you will notice a table appeared in the bottom area of the screen and will go away if unselected. When checked, select different scales of service length and related leave days. If selected, the system will automatically calculate the leave days entitled based on this config and the service length of the employee.                                                                                                                                                                                                                                                                                        |
+| 02  | **Leave entitlement period**                   | * Yearly: the day's calculation is based on a fixed number or days of a scaled number of days as the case may be. <br/> * Job tenure: fixed for the lifetime of employment in the company. Any days used earlier are deducted from the entitlement of the employee. <br/> * Depends on events: The leave is entitled only when any predefined events occur. If this option is checked, the #3, 4 & 5 will be relevant in defining the leave entitlement days limit and dependency.                                                                                                                                                          |
 | 03  | **Event limit applicable**                 | If checked, this will mean that the leave type is used only when specific events occur. To further define the entitlement rules of the leave type, you will find two additional fields (#04 & 05) as described below.                                                                                                                                                                                                                                                                                                                                                                                         |
 | 04  | **Event limit**                            | This defines the maximum number of days of leave entitled per such event.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | 05  | **Max number of events**                   | This defines the maximum number of events allowed for calculating the entitled number of leave days.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -113,7 +67,7 @@ Here, let's discuss what those fields mean.
 | 11  | **Consec days limit applicable**           | This defines that, if selected, when the leave days in one occurrence exceed the pre-defined number of days leave then it defines if there are any deductions. If this option is selected, a field "consec days limit" will appear where you set the limit.                                                                                                                                                                                                                                                                                                                                                  |
 | 12  | **Enforcement rules**                      | * Restrict: If the leave application is for more than the set limit here, the system will not allow the applicant to submit the leave application. <br/> * Enforce document attached: The leave application system will not allow save/submit until the document is attached to the leave application as required. <br/> * Confirm document sent: The leave application systems will need the user to confirm that they have sent the relevant documents to the appropriate person (e.g. HR).                                                                                                                                                                 |
 | 13  | **Count holidays in WE range**             | If checked, any weekend falling within the range of leave applied for will be counted as leave days. If not checked, it will be considered as the weekend.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 14  | **Prorate first year entitlement**         | Allows pro-rating the first year's entitlement based on the hire date.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| 14  | **Prorate first-year entitlement**         | Allows pro-rating the first year's entitlement based on the hire date.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | 15  | **Min job length month**                   | Minimum job length in months required to qualify for leave.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | 16  | **Min job length app day**                 | Minimum number of days of job length required for leave application.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | 17  | **Number of days per period**              | Number of days entitled for leave, if not defined in the table.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
