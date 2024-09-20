@@ -103,10 +103,5 @@ The maximum number of events per leave year entitled for leave days.
 ## EVENT BASED LEAVE APPLICATION
 When the employees apply for the event-based leave application, the event date will be a mandatory field on the screen.
 
-<img width="1783" alt="image" src="https://github.com/user-attachments/assets/5b426085-b773-4e4a-acdd-767520ecc861">
-
- 
-
-
-
+<img width="1780" alt="image" src="https://github.com/user-attachments/assets/0f9a58b2-442e-4490-aa4e-7e606fef3770">
 
