@@ -3,6 +3,9 @@
 Count of total number of employees at the end of the month.
 Trend is calculated monthly with the same above formula
 
+<img width="484" alt="image" src="https://github.com/user-attachments/assets/d34fb36d-76f5-48dd-8fb8-f310c7de2e70">
+
+
 # 2.0 Attrition rate
 
 The formula for calculating the attrition rate (also known as employee turnover rate) in HR is:
