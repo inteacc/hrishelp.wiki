@@ -106,6 +106,45 @@ If your organization has 100 employees and over a month, there were 200 total ab
         Red: Absenteeism is greater than 6%
 
 
+# 5.0 Payroll Cost Over Time
 
+This KPI measures the total payroll expenses of the organization over a specific time period (monthly, quarterly, or annually). It helps track the growth or reduction in payroll costs and ensures that salary expenses align with budget goals.
+Formula:
+Payroll Cost Over Time=∑Total Payroll Expenses for each Period
+Payroll Cost Over Time=∑Total Payroll Expenses for each Period
+
+    Total Payroll Expenses include salaries, bonuses, benefits, overtime, and any other compensation paid to employees.
+
+Example:
+
+    January: $500,000
+    February: $525,000
+    March: $510,000
+
+Key Insights:
+
+    Allows tracking whether payroll costs are increasing or decreasing.
+    Highlights the impact of new hires, pay raises, or reductions (e.g., layoffs, attrition).
+
+
+# 6.0 Average Payroll Cost per Department
+
+This KPI measures the average payroll cost allocated to each department over a given time period. It helps assess whether certain departments are incurring higher salary costs and allows for better budget allocation.
+Formula:
+Average Payroll Cost per Department=Total Payroll Cost for DepartmentNumber of Employees in Department
+Average Payroll Cost per Department=Number of Employees in DepartmentTotal Payroll Cost for Department​
+
+    Total Payroll Cost for Department includes the sum of all compensation (salaries, bonuses, benefits) paid to employees in that department.
+    Number of Employees in Department is the total headcount within the department during the same time period.
+
+Example:
+
+    Sales Department: $250,000 total payroll with 25 employees = $10,000 average per employee.
+    HR Department: $100,000 total payroll with 10 employees = $10,000 average per employee.
+
+Key Insights:
+
+    Helps identify departments with higher payroll costs and compare them against other departments.
+    Useful for assessing if the payroll cost in a department is proportional to its headcount or contribution to the company.
 
 
