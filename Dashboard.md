@@ -36,3 +36,43 @@ If an organization had 100 employees at the start of the year, 80 at the end of 
 
 So, the attrition rate is 22.22%.
 
+# 3.0 Average tenure
+
+Average Tenure is a measure of how long employees typically stay with a company before leaving. It's calculated by taking the total years of service for all employees and dividing it by the total number of employees.
+Formula:
+
+mathematica
+
+Average Tenure = (Total Years of Service for All Employees) / (Number of Employees)
+
+Number of Employees = The current number of employees at the end of the period (not an average).
+
+Steps:
+
+    Add up the total years of service for all current employees.
+    Divide this sum by the total number of employees.
+
+Example:
+
+If an organization has the following years of service for its 5 employees:
+
+    Employee 1: 4 years
+    Employee 2: 2 years
+    Employee 3: 5 years
+    Employee 4: 1 year
+    Employee 5: 6 years
+
+The total years of service would be:
+
+4 + 2 + 5 + 1 + 6 = 18 years
+
+If there are 5 employees, the Average Tenure would be:
+
+18 / 5 = 3.6 years
+
+So, the average tenure is 3.6 years.
+
+
+
+
+
