@@ -147,4 +147,45 @@ Key Insights:
     Helps identify departments with higher payroll costs and compare them against other departments.
     Useful for assessing if the payroll cost in a department is proportional to its headcount or contribution to the company.
 
+# 7.0 Overtime Cost Trend
+
+This KPI tracks the total overtime expenses over time (e.g., monthly or quarterly). It helps identify patterns in overtime usage, revealing if the organization relies heavily on overtime, which could lead to employee burnout or unnecessary costs.
+Formula:
+Overtime Cost=∑(Overtime Hours Worked×Overtime Pay Rate)
+Overtime Cost=∑(Overtime Hours Worked×Overtime Pay Rate)
+
+    Overtime Hours Worked is the total number of hours employees worked beyond their standard hours.
+    Overtime Pay Rate is the employee's overtime compensation rate, typically 1.5x or 2x the regular pay rate, depending on labor laws.
+
+Example:
+
+    January: $10,000
+    February: $8,500
+    March: $12,000
+
+Key Insights:
+
+    Identifies if there’s a consistent increase or spike in overtime costs, which may indicate staffing shortages, project deadlines, or inefficient scheduling.
+
+
+# 8.0 Average Overtime Hours per Employee
+
+This KPI measures the average number of overtime hours worked per employee who is entitled to overtime. It shows how much extra time employees are spending at work and can be a useful metric for ensuring that overtime is distributed fairly or managed effectively.
+Formula:
+Average Overtime Hours per Employee=Total Overtime Hours WorkedNumber of Employees Entitled for Overtime
+Average Overtime Hours per Employee=Number of Employees Entitled for OvertimeTotal Overtime Hours Worked​
+
+    Total Overtime Hours Worked is the sum of all overtime hours logged by employees.
+    Number of Employees Entitled for Overtime includes only those employees who are eligible for overtime pay under company policy or legal requirements.
+
+Example:
+
+If 50 employees are entitled to overtime and a total of 300 overtime hours were worked in March:
+Average Overtime Hours per Employee=30050=6 hours
+Average Overtime Hours per Employee=50300​=6 hours
+Key Insights:
+
+    Helps identify if the workload is unevenly distributed among employees or if certain employees are working excessive overtime, which could lead to fatigue or reduced productivity.
+    Can indicate the need for additional hires or better scheduling to reduce overtime.
+
 
