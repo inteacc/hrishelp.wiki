@@ -73,6 +73,39 @@ If there are 5 employees, the Average Tenure would be:
 So, the average tenure is 3.6 years.
 
 
+# 4.0 Absenteeism rate
+
+Absenteeism refers to the habitual non-presence of employees at work. It's important for HR teams to monitor absenteeism as it can impact productivity, employee engagement, and overall company performance.
+Key Performance Indicator (KPI):
+
+The Absenteeism Rate measures the percentage of workdays lost due to employee absences.
+
+1. Absenteeism Rate Formula:
+<img width="565" alt="image" src="https://github.com/user-attachments/assets/f6075d4a-65bf-4b10-907e-856f815ddf30">
+
+
+Where:
+
+    Total Number of Absent Days is the sum of all days employees were absent during the period (excluding approved leave like vacation).
+    Total Number of Workdays is the total workdays for all employees during the same period.
+
+Example:
+
+If your organization has 100 employees and over a month, there were 200 total absent days, the Absenteeism Rate for the month would be:
+
+    Total Workdays = Number of employees ×× Workdays in the period = 100×22=2200100×22=2200
+    Absenteeism Rate = (2002200)×100=9.09%(2200200​)×100=9.09%
+
+2. Absenteeism KPI Breakdown:
+
+    Timeframe: Monthly or Quarterly
+    Target: Set a target percentage to track improvements or maintain healthy attendance levels.
+    Thresholds:
+        Green: Absenteeism is less than 3%
+        Yellow: Absenteeism is between 3% and 6%
+        Red: Absenteeism is greater than 6%
+
+
 
 
 
