@@ -128,7 +128,9 @@ When you click on the refresh button, you will be prompted with a withdrawal to 
 ## 3.2 Fixed tax
 
 You can define any employee whose tax is fixed or calculated outside the payroll system.
-<img width="895" alt="image" src="https://github.com/user-attachments/assets/41644e38-b2d2-4816-98d3-11ae24dc8050">
+
+<img width="893" alt="image" src="https://github.com/user-attachments/assets/bb715b02-e5f6-4bc6-80af-90574ec59f90">
+
 
 When you indicate fixed tax and process computation, they will skip detailed calculation of income tax for the employee and update only what is pre-determined.
 
