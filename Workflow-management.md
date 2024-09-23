@@ -19,8 +19,16 @@ This option is used when there is more than one user who can approve. The requir
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/1d0fb4c4-cd10-4f07-97ce-4c3ab3b2bd16">
 
+## 1.3 Job grade as approver
+When job grades are selected as an approver, the approver user is selected dynamically based on the nearest higher manager or manager's manager or the above until the manager is holding the grade designated for approval.
 
-## 1.3 Workflow steps
+When the employee for which the approval is required holds the same grade or even higher, the system automatically selects the manager of the employee to be the next level approver.
+
+<img width="1759" alt="image" src="https://github.com/user-attachments/assets/8aedf774-6691-4a0d-8917-b120e305b454">
+
+When the employee himself holds the same level of an approver or higher, the user is selected based on the grade-level field (as marked above) which is senior to the employee.
+
+# 2.0 Workflow steps
 
 <img width="2046" alt="image" src="https://github.com/user-attachments/assets/f2f6c31e-9119-422f-9caa-5f85ebec6856">
 
@@ -63,15 +71,15 @@ When an Approver group is selected in a workflow, the users within the "Approval
 Approvers will be derived from the organizational hierarchy of the employee.
 
 
-# 2. SUBMIT FOR APPROVAL
+# 3. SUBMIT FOR APPROVAL
 Documents/Transactions are developed to be workflow relevant and a workflow is designed like above, as an employee end-user when you go to the screen, you will see the option to "Initiate Workflow" as indicated in the screenshot below:
 
 <img width="1184" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/823ab14c-5bc1-472b-8b1f-ac0958aa425b">
 
-# 3. APPROVER's SCREEN AND APPROVAL/REJECTION
+# 4. APPROVER's SCREEN AND APPROVAL/REJECTION
 
 
-# 4. APPROVAL STATUS
+# 5. APPROVAL STATUS
 
 
 
