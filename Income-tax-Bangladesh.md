@@ -125,7 +125,14 @@ First "refresh" the list of employees for which you want to calculate the income
 
 When you click on the refresh button, you will be prompted with a withdrawal to enter minimum income. AFter you enter the amount and click OK, the system will add all the employees whose monthly salary is more than the amount entered.
 
-## 3.2 Tax computation
+## 3.2 Fixed tax
+
+You can define any employee whose tax is fixed or calculated outside the payroll system.
+<img width="895" alt="image" src="https://github.com/user-attachments/assets/41644e38-b2d2-4816-98d3-11ae24dc8050">
+
+When you indicate fixed tax and process computation, they will skip detailed calculation of income tax for the employee and update only what is pre-determined.
+
+## 3.3 Tax computation
 
 After you have finished step 3.1 as well as your tax rules are upto date, you can click "ReCalculate" to calculate income and all other related information. Then the system will complete the calculation of income tax, rebates, tax payable, and monthly deduction amount.
 
