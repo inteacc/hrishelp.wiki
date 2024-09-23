@@ -134,10 +134,28 @@ Select the company, respective Bank account, or Mobile bank account (from where 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
 ## 3.1 Payment method config
-You select primarily in Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
+You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
 <img width="685" alt="image" src="https://github.com/user-attachments/assets/b195697d-6f35-47fc-9272-682cc0e55685">
 
-## 3.1 Allowance - Payment method map
+### 3.1.1 Payroll Payment method
+From Master data > Payroll 
+<img width="1713" alt="image" src="https://github.com/user-attachments/assets/4b23b0cd-64d5-4e8a-94ba-5848cb8d40c8">
+
+### 3.1.2 Allowance payment method map
+From Payroll >
+
+<img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
+
+
+### 3.1.3 Employee - allowance - payment method map
+
+From payroll
+
+<img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
+
+
+## 3.2 
+
 
 
 
