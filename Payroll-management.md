@@ -150,6 +150,7 @@ From Payroll >
 ### 3.1.3 Employee - allowance - payment method map
 
 From payroll
+This option is used only for exceptions to the Allowance-Payment method map.
 
 <img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
 
