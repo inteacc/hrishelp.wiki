@@ -77,10 +77,10 @@ Here, let's discuss what those fields mean.
 | 21  | **Leave availability**                     | This option indicates when the leave days are available to use.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 
-## EVENT BASED LEAVE
+## 10.3 EVENT BASED LEAVE
 
 
-<img width="1337" alt="image" src="https://github.com/user-attachments/assets/2f46aaba-260b-4004-9cd1-0c6b85f82cc8">
+<img width="1204" alt="image" src="https://github.com/user-attachments/assets/9b4ffcd5-9a51-40e1-96e8-202f6e96cae9">
 
 When the Leave Profile is defined as "Depends on event" for the option "Leave entitle type", the key fields for the leave type are as follows:
 
