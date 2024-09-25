@@ -143,7 +143,7 @@ From Master data > Payroll
 
 ### 3.1.2 Allowance payment method map
 From Payroll >
-
+When the default payment method is selected at the Allowance level, maintain this table to assign the payment method per Allowance.
 <img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
 
 
