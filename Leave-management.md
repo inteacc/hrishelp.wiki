@@ -105,3 +105,14 @@ When the employees apply for the event-based leave application, the event date w
 
 <img width="1780" alt="image" src="https://github.com/user-attachments/assets/0f9a58b2-442e-4490-aa4e-7e606fef3770">
 
+
+## Eligibility
+
+Option to make any leave type eligible by all employees or selected employee category.
+<img width="1330" alt="image" src="https://github.com/user-attachments/assets/2023d553-e4db-4869-bc0e-ee794c484b95">
+
+If you select the eligibility to selected employee category, a table to maintain eligibility will appear like as follows where you can maintain the eligible employee category and min job-lengh in month rules. if there is no required min job length, put 0.
+
+<img width="1333" alt="image" src="https://github.com/user-attachments/assets/4d3bd7eb-3a5b-4e6e-869e-5b82205ccc14">
+
+
