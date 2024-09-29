@@ -5,13 +5,15 @@ Here is a few simple steps for the workflow from creation to approval!
 # 1 WORKFLOW DESIGN
 Menu path: Master data > Workflow > Workflow > Create
 
-<img width="1740" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/e740f2b5-8317-40e4-9f3d-05fd6ef74441">
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/66303a05-76e7-4062-95d8-8def3586be0c">
+
 
 ## 1.1 Select workflow fields
 - WF category: The workflow category is the related transaction for which we are creating the workflow. You will find it in the combo box.
 - Entity name: Related table name
 - Description - optional
-- Limit amount field - optional as applicable
+- Use delegation of authority (DOA): When checked, this will activate the management of days/amount each approver can approve.
+- Limit amount field - This field is mandatory when you check the "use delegation of authority". You will find one or more fields (numeric field) in the combo box to select from. The field you select, this option will be used by the application dynamically to apply the delegation of authority defined in the workflow approval steps.
 - List of approval steps and approvers with rules as defined below:
 
 ## 1.2 Approver group
