@@ -84,6 +84,34 @@ Simple and easy steps:
 
 You will see all the records have been generated 
 
+## 4.3 Attendance tracking and configuration
+
+### 4.3.1 Attend tracking options
+Attendance can have three different option to be chosen from for an employee i.e.
+
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/9045a54f-e115-4edd-91eb-ad45d1913cb7">
+
+### Not monitored
+When an employee is assigned with this type of tracking, irrespective of type of attendance in place, the attendance of the respective employees is not going to impact salary or leave entitlements. Senior management can be employees under this employee category.
+
+### Standard monitored
+When this attendance monitoring type is assigned, the employee's salary or leave days can be penalized through setting up additional rules.
+
+### Manual entry exception only
+This type is also within the scope of monitoring attendance but used only when there is no automated attendance implemented. In such case, only late in/out would be fine. However, when the employee is entitled to overtime, attendance entry with in/out time will be required as the overtime hours is calculated automatically from the attendance log.
+
+### 4.3.2 Attend tracking type at Operating location
+The attend tracking type linked to operating location. But of course it is only used at employee level. When you created an employee, the attenTrackingType is automatically copied into employee profile level.
+
+Go to Attend Config to maintain at Operating location level (Master data > Leave & attendance > Attend config):
+
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/91510227-7d7f-4acc-8129-9f539819f92f">
+
+### 4.3.3 Maintenance at employee level
+
+<img width="1764" alt="image" src="https://github.com/user-attachments/assets/963b9986-0926-4c7a-b791-d021787f5fa5">
+
+
 # 3.0 Overtime
 
 
@@ -113,5 +141,6 @@ When you have done the above config and plan, the system will automatically gath
 
 ## 3.5 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
+
 
 
