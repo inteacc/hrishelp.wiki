@@ -84,3 +84,34 @@ Simple and easy steps:
 
 You will see all the records have been generated 
 
+# 3.0 Overtime
+
+
+## 3.1 Overtime plan use config
+If you want to use overtime plan option, first step to configure overtime plan is to check the option in the Payroll rule.
+
+<img width="1801" alt="image" src="https://github.com/user-attachments/assets/c1ecfb2a-f3f5-41f3-8c38-d4e1eae927ca">
+
+## 3.2 Overtime entitlements
+You can maintain the list of employees who are entitlement for the overtime. (Master data > Payroll > Overtime entitlements)
+
+<img width="2044" alt="image" src="https://github.com/user-attachments/assets/1a0d874c-2bd4-491f-ab01-73427cb4dcb0">
+
+When you select one or more rows, A couple of buttons will appear to choose action from to add or remove from overtime entitlements.
+
+## 3.3 Overtime Schedule (plan)
+From Attendance module Select Overtime schedule and create the overtime schedule for the day and operating location. When you click on the "Select employee" button, the popup window will display only those employees who are entitled for the overtime.
+
+<img width="1790" alt="image" src="https://github.com/user-attachments/assets/8c04b458-a4f9-49aa-8525-2e10289d2e26">
+
+
+## 3.4 Overtime plan hours in attendance summary
+
+When you have done the above config and plan, the system will automatically gather the overtime hours plan as per the Overtime schedule.
+
+<img width="1794" alt="image" src="https://github.com/user-attachments/assets/c52102fb-c7be-468e-9fb1-375afe112e88">
+
+## 3.5 Overtime in Payroll
+If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
+
+
