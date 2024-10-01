@@ -163,3 +163,19 @@ If you select the eligibility to selected employee category, a table to maintain
 <img width="1333" alt="image" src="https://github.com/user-attachments/assets/4d3bd7eb-3a5b-4e6e-869e-5b82205ccc14">
 
 
+# 10.4 Seniority loss due to taking leave without pay
+The number of days leave without pay is taken into consideration to reduce the length of service of the employee.
+
+The calculation is done through background job or it can be manually trigger the calculation.
+
+<img width="2036" alt="image" src="https://github.com/user-attachments/assets/f53872e9-9eb2-47d3-8945-6868064018f1">
+
+
+## 10.4.1 Schedule Quartz job
+Schedule job to execute the job:
+
+<img width="1423" alt="image" src="https://github.com/user-attachments/assets/e6c9e291-b828-4287-b2dd-ef72bb83eaeb">
+
+## 10.4.2 The calculation can also be done from Leave balance screen when needed.
+
+<img width="1734" alt="image" src="https://github.com/user-attachments/assets/75372c0d-cac9-4d4d-bc7f-c5ebb15b1538">
