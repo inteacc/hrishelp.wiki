@@ -4,44 +4,6 @@
 
 ## 6.0 Daily attendance summary
 
-## 7.0 Leave plan
-Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
-
-### 7.1 Leave plan
-
-<img width="1766" alt="image" src="https://github.com/user-attachments/assets/061c3a49-c5b1-4a18-851d-aaa71b5bba6a">
-
-
-### 7.2 Leave calendar view
-
-<img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
-
-## 8.0 Workflow
-Workflow is optional implementation. When implemented, you may choose one of 3 different options:
-
-1) Simple workflow option
-2) Workflow by workflow group
-3) Workflow by leave type
-
-### 8.1 Simple workflow option
-Simply create a workflow with WFCategory "Leave application". This will automatically activate the workflow in leave application process.
-
-<img width="2048" alt="image" src="https://github.com/user-attachments/assets/a7b2d04f-ad05-4431-bde9-f8fe5c90dd3a">
-
-### 8.2 Workflow by workflow group
-If you have a complex organization with a need for different workflow by employee group, then you can use this option. The workflow group contains a group of different workflow e.g. workflow for leave, loan etc., and the workflow group is assigned at the employee level.
-
-<img width="1286" alt="image" src="https://github.com/user-attachments/assets/46fb6594-8394-449b-a205-592d7c176848">
-
-
-### 8.3 Workflow by Leave Type
-When your organization needs a more granular level of assigning approvers by leave type, use this option. In this option, you can define workflow by "leave profile line" type.
-
-<img width="1765" alt="image" src="https://github.com/user-attachments/assets/1a66d395-9190-4d66-928e-e542d72b48db">
-
-This field is optional. When you select, the respective leave type will use the selected workflow. If kept empty, the system will automatically use the leave workflow available.
-
-
 
 ### Late penalty
 You can define one or many different late penalty rules that can be applicable to different employees.
