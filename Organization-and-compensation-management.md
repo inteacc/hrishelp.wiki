@@ -85,22 +85,61 @@ There are several configurations done at different master data levels that can d
 
 As some separations are triggered by employees or employers and some are predefined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
 
-Notice period and the off-boarding process are defined at the [Employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) level.
-
+Notice period is defined in the employee category
 
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
-### 6.1 Automatic initiations of the final settlement
+### 6.1 There are different kind of separation - 
+* Retirement
+* Redundancy
+* Resignation
+* Termination
+* Death
+* Dismissal
+* Discharge
+* Retrenchment
 
-When you approve the employee separation, there will be 3 documents generated automatically
-1) Final settlement of the employee
-2) Employee’s provident fund
-3) Employee’s gratuity
+### 6.2 Off boarding process
+When an employee's separation is initiated, off boarding tasks are generated which is assigned to different task owners when approved.
+
+The off-boarding process are defined at the [Employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) level.
+
+<img width="1390" alt="image" src="https://github.com/user-attachments/assets/6f2fb4cc-2b17-45b2-8860-29c0fb60eb02">
+
+Each employee category has an off-boarding process that can be common or identical across employee categories.
+
+### 6.3 Off boarding routes
+A separation may have two broad route. In special situations, a separation can be very straight-forward i.e. just closing the employee's account. This is specially done when the employee is separated in a short period of employment and company do not expect the employee will have any end of service benefits.
+
+<img width="1601" alt="image" src="https://github.com/user-attachments/assets/25a11063-8a0c-4a66-be7d-e37c2c55275d">
+
+### 6.4 Automatic actions / calculation before approval
+When a separation process is initiated, the following actions are initiated automatically:
+
+1. Employee profile status is changed to "Separation-in-progress"
+1. Workflow for approval is initiated with respective workflow defined
+1. The Job Position status is changed. In this case, the job position becomes available to hire
+
+
+### 6.5 Automatic initiations of the final settlement when approved
+
+When the separation is approved, the following activities will be initiated automatically
+
+1. Salary is on hold 
+1. Final settlement process of the employee
+1. Final settlement of Employee’s provident fund, if any
+1. Final settlement of Employee’s gratuity, if any
+1. Final settlement of deposit pension scheme (DPS)
+
+The detail entitlement and calculation is explained in the respective module's documentation.
 
 This has been explained in the [fund module](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management#40-final-settlement).
 
-### Salary on hold for an outgoing employee
+### 6.5.1 Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
+
+## 6.6 Amount payable 
+Net amount payment is calculated across funds and salary payable.
 
 
 # B - Compensation management
