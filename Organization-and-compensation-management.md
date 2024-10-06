@@ -141,6 +141,24 @@ When a separation process is initiated, the [salary of the employee goes on hold
 ## 6.6 Amount payable 
 Net amount payment is calculated across funds and salary payable.
 
+## 6.7 Employment and Job position during separation
+
+| Sl. | Activity | Status |
+|-----|------------------------------------------------------------|------------------------------------------------------------|
+| 1   | When an employee's separation is initiated | a) **Employee profile**: Employment status = "Separation in progress" <br> b) **Job Position status**: "Separation in progress" |
+| 2   | When the separation document is deleted before approval. | Both Employee profile and Job Position status become active and filled in respectively. |
+| 3   | When final settlement is Approved. | a) **Employee profile**: Status becomes "Separated" <br> b) **Job Position status**: "Separated" |
+| 4   | If the separation process is initiated with FS clearance. | Both the employee profile status and job status become "Separated". |
+
+
+| Sl. | Activity                                                   | Status                                                     | Organization Impact                                    | Hiring Impact                                    |
+|-----|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------|-------------------------------------------------|
+| 1   | When an employee's separation is initiated                 | a) **Employee profile**: Employment status = "Separation in progress" <br> b) **Job Position status**: "Separation in progress" | None | Hiring process may begin for the soon-to-be-vacant role |
+| 2   | When the separation document is deleted before approval.   | Both Employee profile and Job Position status become active and filled in respectively. | No impact, as the employee remains active | Hiring process option is closed |
+| 3   | When final settlement is Approved.                         | a) **Employee profile**: Status becomes "Separated" <br> b) **Job Position status**: "Separated" | The Job position becomes vacant. Manager's manager becomes the manager of direct report employees | Job position is now officially open for hiring |
+| 4   | If the separation process is initiated with FS clearance.  | Both the employee profile status and job status become "Separated". | The Job position becomes vacant. Manager's manager becomes the manager of direct report employees | Job position is open for hiring |
+
+
 
 # B - Compensation management
 
