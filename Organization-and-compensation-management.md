@@ -143,12 +143,6 @@ Net amount payment is calculated across funds and salary payable.
 
 ## 6.7 Employment and Job position during separation
 
-| Sl. | Activity | Status |
-|-----|------------------------------------------------------------|------------------------------------------------------------|
-| 1   | When an employee's separation is initiated | a) **Employee profile**: Employment status = "Separation in progress" <br> b) **Job Position status**: "Separation in progress" |
-| 2   | When the separation document is deleted before approval. | Both Employee profile and Job Position status become active and filled in respectively. |
-| 3   | When final settlement is Approved. | a) **Employee profile**: Status becomes "Separated" <br> b) **Job Position status**: "Separated" |
-| 4   | If the separation process is initiated with FS clearance. | Both the employee profile status and job status become "Separated". |
 
 
 | Sl. | Activity                                                   | Status                                                     | Organization Impact                                    | Hiring Impact                                    |
