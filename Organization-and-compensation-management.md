@@ -89,7 +89,7 @@ Notice period is defined in the employee category
 
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
-### 6.1 There are different kind of separation - 
+### 6.1 There are several kinds of separation - 
 * Retirement
 * Redundancy
 * Resignation
