@@ -162,13 +162,30 @@ This option is used only for exceptions to the Allowance-Payment method map.
 
 # 4.0 PAYROLL COST ALLOCATION
 The payroll cost can be allocated to different cost centers/projects based on the associated section/project of the individual employees.
-There there steps:
-1 - Assign cost center to Section which is associated with employee profiles
-2 - Assign reallocation of Section/project into on or more sections/projects
-3 - Calculate and display employee-wise cost allocation
+
+The steps are:
+1. Assign cost center to Section / project which is associated with employee profiles
+1. Assign reallocation of employee cost to one or more sections/projects
+1. Calculate and display employee-wise cost allocation
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/1db90088-c602-4c5a-9770-a7cf6169c850">
 
+## 4.1 Assign cost centre to section
+
+<img width="1268" alt="image" src="https://github.com/user-attachments/assets/5898eeab-58b8-406d-8bd5-663d38302880">
+
+
+## 4.2 Reallocation of employee cost to other cost centres
+
+Since every employee profile has section / project assigned, the system automatically assigned the respective employee's payroll cost 100% to the default cost centre.
+
+However, in some cases, one employee's payroll cost requires to be allocated to one or more cost centres / projects. In those cases, use the following screen to define the allocation %. 
+
+<img width="1791" alt="image" src="https://github.com/user-attachments/assets/c44d4470-db38-4258-9ed0-9cf2280a5c70">
+
+After you set the reallocation %, the system will automatically update the remaining % to the default cost centre. Thus the payroll cost is directly allocated to different cost centres for each and every employees.
+
+## 4.3 Allocation of payroll cost
 
 
 # 5.0 CONFIGURATION AND MASTER DATA
