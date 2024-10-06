@@ -151,6 +151,7 @@ Net amount payment is calculated across funds and salary payable.
 | 2   | When the separation document is deleted before approval.   | Both Employee profile and Job Position status become active and filled in respectively. | No impact, as the employee remains active | Hiring process option is closed |
 | 3   | When final settlement is Approved.                         | a) **Employee profile**: Status becomes "Separated" <br> b) **Job Position status**: "Separated" | The Job position becomes vacant. Manager's manager becomes the manager of direct report employees | Job position is now officially open for hiring |
 | 4   | If the separation process is initiated with FS clearance.  | Both the employee profile status and job status become "Separated". | The Job position becomes vacant. Manager's manager becomes the manager of direct report employees | Job position is open for hiring |
+| 5   | When the separated position is filled in  | Both the employee profile status and job status become "Active".  | The employees manager is restored from manager's manager for those positions reported directly to manager's manager during vacancy  | - |
 
 
 
