@@ -89,9 +89,25 @@ Use the employee work calendar screen to visualize in a monthly table.
 
 If you need to change to one or more employees weekend of shift, simply select them (check box) and click on the respective button to popup the selection option. Once you confirm, the will update the respective employee's work calendar.
 
+<img width="738" alt="image" src="https://github.com/user-attachments/assets/8de67688-143d-4bf5-843f-bcef2665a7c1">
+
+
 
 ## 7.0 Daily attendance summary
 
+This process summarizes the employees daily attendance for the date range selected.
+
+<img width="1426" alt="image" src="https://github.com/user-attachments/assets/088e6dd0-5eb9-466a-b5fb-9eefe0c201ae">
+
+Here are the main steps:
+* Expand the Selection options and select the company, Operating location and date range. Other fields are optional.
+* Select the "Machine & shift data" option which will refresh also the log data to the summary calculation.
+* Click on "Calculate summary"
+
+The above actions will calculate the attendance summary following the company's attendance policy and respectiove emplopyees attendance log data, outstation duty, Work away office, leave, holidays, weekend etc.
+
+
+# CONFIGURATION AND MASTER DATA
 
 ### Late penalty
 You can define one or many different late penalty rules that can be applicable to different employees.
