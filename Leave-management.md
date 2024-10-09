@@ -1,3 +1,4 @@
+# USER JOURNEY
 
 # 1.0 Leave application
 The employees can submit their own leave application through the self-service menu. If there are some employees who don't have access to a computer or smartphone, the HR team can process leave entry too.
@@ -20,6 +21,9 @@ Note that, the leave types will be available for selection only those leave type
 Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on duty for the employee(s).
 
 
+
+
+
 ## 7.0 Leave plan
 Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
 
@@ -31,6 +35,9 @@ Employees can plan their leave and share it with the supervisor. The respective 
 ### 7.2 Leave calendar view
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
+
+
+# CONFIGURATION AND MASTER DATA
 
 ## 8.0 Workflow
 Workflow is optional implementation. When implemented, you may choose one of 3 different options:
