@@ -1,8 +1,96 @@
+# USER JOURNEY
 
-## 5.0 Attendance adjustment
+# 1.0 Outstation duty
+Whan any employee goes to another operating location on business purpose or in business travel, employees should use this option to notify manager as well as keep the attendance unimpacted. The individual employee can apply from self-service. The employees who do not have access to the application for any reason, may apply through the HR or designated staff as may be denied by the company. 
+
+<img width="1201" alt="image" src="https://github.com/user-attachments/assets/af39ab88-5f67-4341-88b0-6f20e9ef784c">
+
+* When employee access to this screen the user's own name is automatically loaded and uneditable. However, if HR/admin user logs in to apply for others then the employee field becomes editable.
+
+* The application can be for full day(s), AM, PM etc.
+
+* When workflow is activated, individual employee has to submit for approval i.e. click on the submit button so that the application is routed to the approvers as defined for this type of applications.
+
+* When attendance summary is processed, the Outstation duty days are reflected in the attendance summary daily for the employee as there will be no attendance log in most cases.
+
+
+# 2.0 Work away office
+Individual employees can submit application for working away office (work from anywhere) if entitled for as per the company policy.
+
+<img width="1511" alt="image" src="https://github.com/user-attachments/assets/50b0857e-1e31-4122-b009-26807481cdf1">
+
+The individual employee can apply from self-service. The employees who do not have access to the application for any reason, may apply through the HR or designated staff as may be denied by the company.
+
+* When attendance summary is processed, the workaway office is reflected in the attendance summary daily for the employee as there will be no attendance log in most cases.
+
+* When employee access to this screen the user's own name is automatically loaded and uneditable. However, if HR/admin user logs in to apply for others then the employee field becomes editable.
+
+* When workflow is activated, individual employee has to submit for approval i.e. click on the submit button so that the application is routed to the approvers as defined for this type of applications.
+
+
+
+# 3.0 Temporary attendance card
+When any employee lost his/her ID card or forgot to bring the card to office, a temporary card can be issued by only specific user(s) authorized.
+
+<img width="1414" alt="image" src="https://github.com/user-attachments/assets/78f21005-1f34-4c40-afde-edb3d12feba7">
+
+When attendance summary is processed, this temporary card's log is taken into consideration for the day's issued for.
+
+# 4. 0 Attendance missed application
+If any employee misses logging into the machine for attendance this option can be used to regularize it, though this is highly discouraged as a good HR practice. 
+
+<img width="1429" alt="image" src="https://github.com/user-attachments/assets/22a19219-bbb5-4102-b428-b65f4a896cc0">
+
+
+* When attendance summary is processed, this reconciliation is taken into consideration by the system automatically.
+
+* When employee access to this screen the user's own name is automatically loaded and uneditable. However, if HR/admin user logs in to apply for others then the employee field becomes editable.
+
+* When workflow is activated, individual employee has to submit for approval i.e. click on the submit button so that the application is routed to the approvers as defined for this type of applications.
   
+# 5.0 Attendance log - exceptions only
+As an individual employee can be configured to be Exception-only log especially where this is no attendance machine installed, in order to reduce the manual update of atteance workload, this option helps only updating the exceptions i.e. late, absent etc.
 
-## 6.0 Daily attendance summary
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/d39493a2-60fa-40bd-b4ba-0c2aeba8e9e7">
+
+However, note that, employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
+
+
+# 6.0 Work calendar
+HR user should create work calendar for the month or for the full year with a very simple steps.
+
+Step 1: Create the default work calendar - Employee work calendar schedule
+Step 2: Process the work calendar
+
+## 6.1 Employee work calendar schedule
+
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/d939b1d0-d965-4c18-9250-accb416c6307">
+
+* Select work-calendar update category  to default
+* Select worksheet or rotated employee
+* Select the date range. This can be even for the full year.
+* Select Company/ies operating location(s) You may select all
+
+And then save to execute to step 2 below:
+
+
+## 6.2 Process employee work calendar schedule
+
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/1ce4a6a1-9e01-45d2-ac7e-f86aaff2a02a">
+
+Select the work calendar schedule to be processed and then click on the button "Process". This will generate individual employee's daily work schedule as per the default work-shift defined for the employees by integrating the holiday calendar.
+
+
+## 6.3 Changes to work-shift and weekend
+Use the employee work calendar screen to visualize in a monthly table.
+
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/e743cbc5-efa5-4dcb-8994-2412d16ba0d5">
+
+
+If you need to change to one or more employees weekend of shift, simply select them (check box) and click on the respective button to popup the selection option. Once you confirm, the will update the respective employee's work calendar.
+
+
+## 7.0 Daily attendance summary
 
 
 ### Late penalty
