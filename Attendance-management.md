@@ -109,7 +109,7 @@ Select employee(s) and then click to update the current work-day or weekend to t
 
 ## 7.0 Daily attendance summary
 
-This process summarizes the employees daily attendance for the date range selected.
+This process summarizes the employees daily attendance for the date range selected. This transaction is generally used by the HR users.
 
 <img width="1426" alt="image" src="https://github.com/user-attachments/assets/088e6dd0-5eb9-466a-b5fb-9eefe0c201ae">
 
