@@ -280,14 +280,31 @@ From Attendance module Select Overtime schedule and create the overtime schedule
 <img width="1790" alt="image" src="https://github.com/user-attachments/assets/8c04b458-a4f9-49aa-8525-2e10289d2e26">
 
 
-## 20.5 Overtime plan hours in attendance summary
+## 21.5 Overtime plan hours in attendance summary
 
 When you have done the above config and plan, the system will automatically gather the overtime hours plan as per the Overtime schedule.
 
 <img width="1794" alt="image" src="https://github.com/user-attachments/assets/c52102fb-c7be-468e-9fb1-375afe112e88">
 
-## 20.6 Overtime in Payroll
+## 21.6 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
 
+
+## 22 Holiday and Holiday calendar
+
+### 22.1 Holiday
+Create the list of holidays typically available whether this can be applicable to all or some calendars.
+
+<img width="1423" alt="image" src="https://github.com/user-attachments/assets/94953ac5-6c20-4719-8c48-f8026f3bcf0c">
+
+There are two different kinds of holidays - 
+
+* Fixed date
+* Floating date
+
+### 22.2 Holiday calendar
+With choice of holidays a holiday calendar can be created.
+
+<img width="1424" alt="image" src="https://github.com/user-attachments/assets/102abc7e-3df1-4e8d-bd52-809d6c2625f3">
 
 
