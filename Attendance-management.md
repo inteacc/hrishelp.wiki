@@ -132,6 +132,19 @@ Here are the main steps:
 The above actions will calculate the attendance summary following the company's attendance policy and respectiove emplopyees attendance log data, outstation duty, Work away office, leave, holidays, weekend etc.
 
 
+# 10.0 Overtime schedule
+
+Overtime schedule has Many different usage e.g. Inform employees concerned, Control who's needed for the specific duration so that employees can manage personal time schedule too. Also the overtime hours is also controlling. 
+
+<img width="1355" alt="image" src="https://github.com/user-attachments/assets/44aa1f75-dc3e-4caf-b2f4-85a32b6322d9">
+
+
+Steps:
+* Select company and Operating location
+* Work start date specifies when the workshift starts e.g. 
+     * employees work starts at 9:00 AM 
+     * Shift starts at 10:00 pm and ends at 6:00 AM next day.
+
 # CONFIGURATION AND MASTER DATA
 
 ### Late penalty
