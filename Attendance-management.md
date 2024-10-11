@@ -56,10 +56,46 @@ As an individual employee can be configured to be Exception-only log especially 
 However, note that, employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
 
 
-# 6.0 Attend log manual
+# 6.0 Attend log -Manual entry
 This option is to update attendance on daily basis especially when're there is no attendance machine active but you need to daily attendance. The transaction is to be used by HR or administration team. It is designed to be used on daily basis for multiple employees.
 
 <img width="1423" alt="image" src="https://github.com/user-attachments/assets/8c9c098a-ada9-488f-80db-9c4cec7e9fd3">
+
+
+There are events when attendance log may need manual entry or some group of employees may not have access to automated logs. Therefore, in order to update the system this manual option is available. There are two different options that can be used -
+
+1. Create one by one employee/day
+2. Generate mass-entries - multiple employees with a range of dates
+
+### 6.1 Create manual entry - one by one
+
+This is simply creating entries commonly used like clicking the create button to pop up the editor screen and fill in and save.
+
+<img width="1387" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ad924dfd-588a-4a07-bd28-92f93703acd3">
+
+You can select employees from 
+1) the machine code of the employee that used in the attendance system 
+2) Employee code
+3) Select the employee from the list of employee profiles (...)
+
+When you select the employee, the work shift will be selected automatically which will come from the work schedule or employee profile.
+
+You can choose either or both to be effective
+* Update check-in time
+* Update check-out time
+
+You can also adjust the check-in and check-out time by using buffer time if needed.
+
+### 6.2 Generate mass entries from a range of dates
+
+Simple and easy steps:
+- Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
+- Click the "select employee" button and select employees
+
+<img width="1335" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/021f4d31-07cb-489a-b45b-ba3d624c40c5">
+
+
+You will see all the records have been generated 
 
 
 # 7.0 Overtime schedule
@@ -72,6 +108,15 @@ HR user should create work calendar for the month or for the full year with a ve
 
 Step 1: Create the default work calendar - Employee work calendar schedule
 Step 2: Process the work calendar
+
+
+For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
+
+Here is a simple two steps process
+### 8.1 Create a work schedule 
+### 8.2 Generate a work calendar
+
+Select the "Workshift" view or "Day type" view. Then select the year and month to display 1 full-month's data:
 
 ## 8.1 Employee work calendar schedule
 
@@ -104,7 +149,7 @@ If you need to change to one or more employees weekend of shift, simply select t
 
 ## 8.4 Work calendar view
 
-Select the "Workshift" view or "Day type" view. Then select the year and month to display 1 full-month's data:
+
 
 ### 8.4.1 Worksheet view
 Select employee(s) and then click to update the current worksheet to the worksheet you select.
@@ -179,52 +224,6 @@ In Late penalty profiles, you can define the rule related to "max penalty-free" 
 | Flexi-hour | Check if this work shift is considered flexi-hour |
 
 
-
-## 3.0 Employee work calendar schedule
-For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
-
-Here is a simple two steps process
-### 3.1 Create a work schedule 
-
-
-### 3.2 Generate a work calendar
-
-
-## 4.0 Attendance log -Manual entry
-There are events when attendance log may need manual entry or some group of employees may not have access to automated logs. Therefore, in order to update the system this manual option is available. There are two different options that can be used -
-
-1. Create one by one employee/day
-2. Generate mass-entries - multiple employees with a range of dates
-
-### 4.1 Create manual entry - one by one
-
-This is simply creating entries commonly used like clicking the create button to pop up the editor screen and fill in and save.
-
-<img width="1387" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ad924dfd-588a-4a07-bd28-92f93703acd3">
-
-You can select employees from 
-1) the machine code of the employee that used in the attendance system 
-2) Employee code
-3) Select the employee from the list of employee profiles (...)
-
-When you select the employee, the work shift will be selected automatically which will come from the work schedule or employee profile.
-
-You can choose either or both to be effective
-* Update check-in time
-* Update check-out time
-
-You can also adjust the check-in and check-out time by using buffer time if needed.
-
-### 4.2 Generate mass entries from a range of dates
-
-Simple and easy steps:
-- Select the date range and type of updates e.g. check-in or check-out or both and respective buffer times
-- Click the "select employee" button and select employees
-
-<img width="1335" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/021f4d31-07cb-489a-b45b-ba3d624c40c5">
-
-
-You will see all the records have been generated 
 
 ## 4.3 Attendance tracking and configuration
 
