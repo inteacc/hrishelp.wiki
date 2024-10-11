@@ -91,6 +91,20 @@ If you need to change to one or more employees weekend of shift, simply select t
 
 <img width="738" alt="image" src="https://github.com/user-attachments/assets/8de67688-143d-4bf5-843f-bcef2665a7c1">
 
+## 6.4 Work calendar view
+
+Select the "Workshift" view or "Day type" view. Then select the year and month to display 1 full-month's data:
+
+### 6.4.1 Worksheet view
+Select employee(s) and then click to update the current worksheet to the worksheet you select.
+
+<img width="1426" alt="image" src="https://github.com/user-attachments/assets/69da2c68-427d-4fb7-ab4b-38ed5109b1b6">
+
+### 6.4.2 Weekend view
+Select employee(s) and then click to update the current work-day or weekend to the day type you select.
+
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/107991fa-064d-446c-a535-a0fb63d52001">
+
 
 
 ## 7.0 Daily attendance summary
