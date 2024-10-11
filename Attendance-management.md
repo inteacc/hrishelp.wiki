@@ -198,8 +198,9 @@ The company may have no late penalty or the late penalty can be defined as deduc
 
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
 
-## Workshift
+## 20.0 Workshift and rotation
 
+### 20.1 Workshift
 <img width="1478" alt="image" src="https://github.com/user-attachments/assets/f87543e0-d98d-41dc-b984-e3aa7249186a">
 
 
@@ -223,11 +224,16 @@ In Late penalty profiles, you can define the rule related to "max penalty-free" 
 | OT rounding rule    | Define the rule as to how the overtime will be rounded off |
 | Flexi-hour | Check if this work shift is considered flexi-hour |
 
+### 20.2 Workshift rotate rule
 
+When employees has roster of worksheet following a route rules. 
+<img width="1424" alt="image" src="https://github.com/user-attachments/assets/7511ef86-8154-4238-a6f9-d30ef6b54296">
 
-## 4.3 Attendance tracking and configuration
+The work shift is changed after completing the days mentioned.
 
-### 4.3.1 Attend tracking options
+## 20.3 Attendance tracking and configuration
+
+### 20.3.1 Attend tracking options
 Attendance can have three different option to be chosen from for an employee i.e.
 
 <img width="624" alt="image" src="https://github.com/user-attachments/assets/9045a54f-e115-4edd-91eb-ad45d1913cb7">
@@ -241,46 +247,46 @@ When this attendance monitoring type is assigned, the employee's salary or leave
 ### Manual entry exception only
 This type is also within the scope of monitoring attendance but used only when there is no automated attendance implemented. In such case, only late in/out would be fine. However, when the employee is entitled to overtime, attendance entry with in/out time will be required as the overtime hours is calculated automatically from the attendance log.
 
-### 4.3.2 Attend tracking type at Operating location
+### 20.3.2 Attend tracking type at Operating location
 The attend tracking type linked to operating location. But of course it is only used at employee level. When you created an employee, the attenTrackingType is automatically copied into employee profile level.
 
 Go to Attend Config to maintain at Operating location level (Master data > Leave & attendance > Attend config):
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/91510227-7d7f-4acc-8129-9f539819f92f">
 
-### 4.3.3 Maintenance at employee level
+### 20.4 Maintenance at employee level
 
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/963b9986-0926-4c7a-b791-d021787f5fa5">
 
 
-# 3.0 Overtime
+# 21.0 Overtime
 
 
-## 3.1 Overtime plan use config
+## 21.1 Overtime plan use config
 If you want to use overtime plan option, first step to configure overtime plan is to check the option in the Payroll rule.
 
 <img width="1801" alt="image" src="https://github.com/user-attachments/assets/c1ecfb2a-f3f5-41f3-8c38-d4e1eae927ca">
 
-## 3.2 Overtime entitlements
+## 21.2 Overtime entitlements
 You can maintain the list of employees who are entitlement for the overtime. (Master data > Payroll > Overtime entitlements)
 
 <img width="2044" alt="image" src="https://github.com/user-attachments/assets/1a0d874c-2bd4-491f-ab01-73427cb4dcb0">
 
 When you select one or more rows, A couple of buttons will appear to choose action from to add or remove from overtime entitlements.
 
-## 3.3 Overtime Schedule (plan)
+## 21.4 Overtime Schedule (plan)
 From Attendance module Select Overtime schedule and create the overtime schedule for the day and operating location. When you click on the "Select employee" button, the popup window will display only those employees who are entitled for the overtime.
 
 <img width="1790" alt="image" src="https://github.com/user-attachments/assets/8c04b458-a4f9-49aa-8525-2e10289d2e26">
 
 
-## 3.4 Overtime plan hours in attendance summary
+## 20.5 Overtime plan hours in attendance summary
 
 When you have done the above config and plan, the system will automatically gather the overtime hours plan as per the Overtime schedule.
 
 <img width="1794" alt="image" src="https://github.com/user-attachments/assets/c52102fb-c7be-468e-9fb1-375afe112e88">
 
-## 3.5 Overtime in Payroll
+## 20.6 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
 
 
