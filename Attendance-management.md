@@ -56,13 +56,24 @@ As an individual employee can be configured to be Exception-only log especially 
 However, note that, employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
 
 
-# 6.0 Work calendar
+# 6.0 Attend log manual
+This option is to update attendance on daily basis especially when're there is no attendance machine active but you need to daily attendance. The transaction is to be used by HR or administration team. It is designed to be used on daily basis for multiple employees.
+
+<img width="1423" alt="image" src="https://github.com/user-attachments/assets/8c9c098a-ada9-488f-80db-9c4cec7e9fd3">
+
+
+# 7.0 Overtime schedule
+
+<img width="1424" alt="image" src="https://github.com/user-attachments/assets/d2ae350d-9cf1-48c3-89b1-4dff8de9e9a1">
+
+
+# 8.0 Work calendar
 HR user should create work calendar for the month or for the full year with a very simple steps.
 
 Step 1: Create the default work calendar - Employee work calendar schedule
 Step 2: Process the work calendar
 
-## 6.1 Employee work calendar schedule
+## 8.1 Employee work calendar schedule
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/d939b1d0-d965-4c18-9250-accb416c6307">
 
@@ -74,14 +85,14 @@ Step 2: Process the work calendar
 And then save to execute to step 2 below:
 
 
-## 6.2 Process employee work calendar schedule
+## 8.2 Process employee work calendar schedule
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/1ce4a6a1-9e01-45d2-ac7e-f86aaff2a02a">
 
 Select the work calendar schedule to be processed and then click on the button "Process". This will generate individual employee's daily work schedule as per the default work-shift defined for the employees by integrating the holiday calendar.
 
 
-## 6.3 Changes to work-shift and weekend
+## 8.3 Changes to work-shift and weekend
 Use the employee work calendar screen to visualize in a monthly table.
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/e743cbc5-efa5-4dcb-8994-2412d16ba0d5">
@@ -91,23 +102,23 @@ If you need to change to one or more employees weekend of shift, simply select t
 
 <img width="738" alt="image" src="https://github.com/user-attachments/assets/8de67688-143d-4bf5-843f-bcef2665a7c1">
 
-## 6.4 Work calendar view
+## 8.4 Work calendar view
 
 Select the "Workshift" view or "Day type" view. Then select the year and month to display 1 full-month's data:
 
-### 6.4.1 Worksheet view
+### 8.4.1 Worksheet view
 Select employee(s) and then click to update the current worksheet to the worksheet you select.
 
 <img width="1426" alt="image" src="https://github.com/user-attachments/assets/69da2c68-427d-4fb7-ab4b-38ed5109b1b6">
 
-### 6.4.2 Weekend view
+### 8.4.2 Weekend view
 Select employee(s) and then click to update the current work-day or weekend to the day type you select.
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/107991fa-064d-446c-a535-a0fb63d52001">
 
 
 
-## 7.0 Daily attendance summary
+## 9.0 Daily attendance summary
 
 This process summarizes the employees daily attendance for the date range selected. This transaction is generally used by the HR users.
 
