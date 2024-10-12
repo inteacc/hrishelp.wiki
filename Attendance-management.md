@@ -37,7 +37,7 @@ When any employee lost his/her ID card or forgot to bring the card to office, a 
 When attendance summary is processed, this temporary card's log is taken into consideration for the day's issued for.
 
 # 4. 0 Attendance missed application
-If any employee misses logging into the machine for attendance this option can be used to regularize it, though this is highly discouraged as a good HR practice. 
+If any employee misses logging into the machine for attendance this option can be used to regularize it. 
 
 <img width="1429" alt="image" src="https://github.com/user-attachments/assets/22a19219-bbb5-4102-b428-b65f4a896cc0">
 
