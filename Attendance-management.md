@@ -151,8 +151,8 @@ If you need to change to one or more employees weekend of shift, simply select t
 
 
 
-### 8.4.1 Worksheet view
-Select employee(s) and then click to update the current worksheet to the worksheet you select.
+### 8.4.1 Workshift view
+Select employee(s) and then click to update the current workshift to the workshift you select.
 
 <img width="1426" alt="image" src="https://github.com/user-attachments/assets/69da2c68-427d-4fb7-ab4b-38ed5109b1b6">
 
@@ -192,15 +192,27 @@ Steps:
 
 # CONFIGURATION AND MASTER DATA
 
-### Late penalty
-You can define one or many different late penalty rules that can be applicable to different employees.
-The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here are used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
+## 20 Holiday and Holiday calendar
 
-In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
+### 20.1 Holiday
+Create the list of holidays typically available whether this can be applicable to all or some calendars.
 
-## 20.0 Workshift and rotation
+<img width="1423" alt="image" src="https://github.com/user-attachments/assets/94953ac5-6c20-4719-8c48-f8026f3bcf0c">
 
-### 20.1 Workshift
+There are two different kinds of holidays - 
+
+* Fixed date
+* Floating date
+
+### 20.2 Holiday calendar
+With choice of holidays a holiday calendar can be created.
+
+<img width="1424" alt="image" src="https://github.com/user-attachments/assets/102abc7e-3df1-4e8d-bd52-809d6c2625f3">
+
+
+## 21.0 Workshift and rotation
+
+### 21.1 Workshift
 <img width="1478" alt="image" src="https://github.com/user-attachments/assets/f87543e0-d98d-41dc-b984-e3aa7249186a">
 
 
@@ -224,39 +236,49 @@ In Late penalty profiles, you can define the rule related to "max penalty-free" 
 | OT rounding rule    | Define the rule as to how the overtime will be rounded off |
 | Flexi-hour | Check if this work shift is considered flexi-hour |
 
-### 20.2 Workshift rotate rule
+### 21.2 Workshift rotate rule
 
 When employees has roster of worksheet following a route rules. 
 <img width="1424" alt="image" src="https://github.com/user-attachments/assets/7511ef86-8154-4238-a6f9-d30ef6b54296">
 
 The work shift is changed after completing the days mentioned.
 
-## 20.3 Attendance tracking and configuration
+## 22.0 Attendance tracking and configuration
 
-### 20.3.1 Attend tracking options
+### 22.1 Attend tracking options
 Attendance can have three different option to be chosen from for an employee i.e.
 
 <img width="624" alt="image" src="https://github.com/user-attachments/assets/9045a54f-e115-4edd-91eb-ad45d1913cb7">
 
-### Not monitored
+#### 22.1.1 Not monitored
 When an employee is assigned with this type of tracking, irrespective of type of attendance in place, the attendance of the respective employees is not going to impact salary or leave entitlements. Senior management can be employees under this employee category.
 
-### Standard monitored
+#### 22.1.2 Standard monitored
 When this attendance monitoring type is assigned, the employee's salary or leave days can be penalized through setting up additional rules.
 
-### Manual entry exception only
+#### 22.1.3 Manual entry exception only
 This type is also within the scope of monitoring attendance but used only when there is no automated attendance implemented. In such case, only late in/out would be fine. However, when the employee is entitled to overtime, attendance entry with in/out time will be required as the overtime hours is calculated automatically from the attendance log.
 
-### 20.3.2 Attend tracking type at Operating location
+### 22.2 Attend tracking type at Operating location
 The attend tracking type linked to operating location. But of course it is only used at employee level. When you created an employee, the attenTrackingType is automatically copied into employee profile level.
 
 Go to Attend Config to maintain at Operating location level (Master data > Leave & attendance > Attend config):
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/91510227-7d7f-4acc-8129-9f539819f92f">
 
-### 20.4 Maintenance at employee level
+### 22.3 Maintenance at employee level
 
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/963b9986-0926-4c7a-b791-d021787f5fa5">
+
+## 24.0 Work calendar
+
+
+
+### Late penalty
+You can define one or many different late penalty rules that can be applicable to different employees.
+The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here are used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
+
+In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
 
 
 # 21.0 Overtime
@@ -289,22 +311,5 @@ When you have done the above config and plan, the system will automatically gath
 ## 21.6 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
 
-
-## 22 Holiday and Holiday calendar
-
-### 22.1 Holiday
-Create the list of holidays typically available whether this can be applicable to all or some calendars.
-
-<img width="1423" alt="image" src="https://github.com/user-attachments/assets/94953ac5-6c20-4719-8c48-f8026f3bcf0c">
-
-There are two different kinds of holidays - 
-
-* Fixed date
-* Floating date
-
-### 22.2 Holiday calendar
-With choice of holidays a holiday calendar can be created.
-
-<img width="1424" alt="image" src="https://github.com/user-attachments/assets/102abc7e-3df1-4e8d-bd52-809d6c2625f3">
 
 
