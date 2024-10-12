@@ -280,7 +280,9 @@ The company may have no late penalty or the late penalty can be defined as deduc
 ## 24.2 Late penalty profile
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
 
-## Late penalty calculation
+<img width="1421" alt="image" src="https://github.com/user-attachments/assets/e470e8bf-6744-42d4-8620-8b8844e02936">
+
+## 24.3 Late penalty calculation
 
 
 # 25.0 Overtime
