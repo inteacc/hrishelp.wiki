@@ -279,28 +279,50 @@ Define the grade and subgrade of the employees.
 ## 9.7 Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
-<img width="1755" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/9920400e-1a61-4295-8857-b9e1c240098a">
 
-The configuration options are described as follows:
+<img width="1424" alt="image" src="https://github.com/user-attachments/assets/c8b6a039-22a2-4311-8c06-0ddb52af5fae">
 
-| Attribute.     | Description and usage.                                                                  |
-|----------------|-----------------------------------------------------------------------------------------|
-| Is field-force | Flag for identifying an employee as field force or not.                                 |
-| Is regulated employee | If checked, this category of employees will be included in compliance reporting  |
-| Workshift rotated | Check this field when the employees are working in shifts which is rotated from time to time. When an employee profile is created, the value of this field from the selected employee category is copied to the employee profile. | 
-|Pay overtime.   | When checked, the overtime hours and overtime allowance is calculated automatically during the salary processing. This field value is also copied from the employee category to the employee profile to sale data entry time.  |
-| Probation period -permanent employees | Probation period is calculated i.e. the confirmation due date is calculated for any new employee from the actual join date on the basis of the period defined in this field. |
-| Schedule work calendar | When this option is selected, the daily work calendar is generated for the employee. Such work calendar can be maintained e.g. change of weekend, change of work shift etc. |
-| Workflow group. | Update this field by selecting the appropriate workflow group where different workflows are selected. Such workflows are then used for all the employees under this employee category. |
+Each employee category should be configured with different attributes and rules which is grouped as follows:
 
-There are several other attributes you can select from few Tabs to configure the payroll and HR systems as follows:
+* Employee group rules
+* Work away rule
+* Offboard checklist
 
-| Tab                    | Description                                                                                              |
-|------------------------|----------------------------------------------------------------------------------------------------------|
-| Company rules          | Define if there is the late attendance penalty applicable and if so, the [late penalty rule](https://github.com/inteacc/hrishelp/wiki/Leave-and-attendance#late-penalty) is applicable, default calc Method. The late penalty rule can also be defined by the users authorized. You can define such rules for multiple companies. 
-| Leave rules            | Select the applicable leave profile for employees under this category, whether they can encash earned leave, and the minimum job length, if any, for the leave encashment option |
-| Offboarding process.   | Define the offboarding process step by step which is built on the checklist definable by the users too. It's configurable like many other functionalities. You also can define the minimum notice period required from both company and employee sides for different types of separations |
-| Payroll calc group      |   |
+### 9.7.1 Employee group rules
+The employee group rules defined under each employee category has the following attributes which is classified into two.
+
+* Employee category-group attributes - maintained at group level
+* Employee category-group attributes - initially maintained at group level by finally maintained at employee level
+
+ 
+<img width="902" alt="image" src="https://github.com/user-attachments/assets/85177e3a-a3d9-459f-815f-587990214534">
+
+
+## Employee Category Configuration Options
+
+## Employee Category Configuration Options
+
+| SL | Attribute Name                    | Description                                                                                                                                                          | Also Maintained at Employee Level |
+|----|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
+| 1  | **Company**                       | Selects the company applicable to the employee category.                                                                                                              | Yes                                |
+| 2  | **Employee group**                | Selects the employee group under this category.                                                                                                                       | Yes                                |
+| 3  | **Schedule work calendar**        | Generates a daily work calendar for employees. The calendar can be maintained for changes like weekend shifts or work shift changes.                                   | Yes                               |
+| 4  | **Work shift rotated**            | Specifies if the employee group works in rotating shifts.                                                                                                             | Yes                               |
+| 5  | **Update leave bal ch holiday cal**| Updates the leave balance if the holiday calendar changes for the employee group.                                                                                      | No                               |
+| 6  | **Holiday calendar default**      | Defines the default holiday calendar for employees under this category.                                                                                               | Yes                                |
+| 7  | **Leave profile male**            | Defines the leave profile for male employees under this category.                                                                                                     | Yes                               |
+| 8  | **Auto approve leave**            | Automatically approves leave requests for male employees in this category.                                                                                            | No                               |
+| 9  | **Leave profile female**          | Defines the leave profile for female employees under this category.                                                                                                   | Yes                               |
+| 10 | **Auto approve outst**            | Automatically approves leave requests for female employees in this category for outside/outstation leaves.                                                            | No                               |
+| 11 | **Impose late penalty**           | Imposes a late penalty for employees under this category based on defined rules.                                                                                       | No                               |
+| 12 | **Late penalty**                  | Defines the late penalty rule applicable to employees in this category.                                                                                               | No                               |
+| 13 | **Impose absent penalty**         | Imposes an absent penalty for employees under this category based on defined rules.                                                                                    | No                               |
+| 14 | **Absent penalty**                | Defines the absent penalty rule applicable to employees in this category.                                                                                             | No                               |
+| 15 | **Absent deduct calc method**     | Defines the calculation method for deducting pay for absent employees.                                                                                                | No                               |
+| 16 | **Control account**               | Specifies the control account for wages and salaries of employees in this category.                                                                                    | No                                |
+| 17 | **Pay overtime**                  | Automatically calculates overtime hours and allowance during salary processing.                                                                                        | Yes                               |
+| 18 | **Empl group change holiday cal** | Allows changing the holiday calendar for the employee group.                                                                                                          | No                               |
+
 
 
 
