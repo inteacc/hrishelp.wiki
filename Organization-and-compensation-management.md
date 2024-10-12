@@ -300,8 +300,6 @@ The employee group rules defined under each employee category has the following 
 
 ## Employee Category Configuration Options
 
-## Employee Category Configuration Options
-
 | SL | Attribute Name                    | Description                                                                                                                                                          | Also Maintained at Employee Level |
 |----|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
 | 1  | **Company**                       | Selects the company applicable to the employee category.                                                                                                              | Yes                                |
