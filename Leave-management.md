@@ -17,22 +17,16 @@ Note that, the leave types will be available for selection only those leave type
 <img width="1487" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/bd6d7d80-1be5-49a0-aa88-fc2075ca68e1">
 
 
-# 2.0 Outstation duty application
-Like live applications, employees can submit applications for working outside the usual location of the organization. Once approved, the daily attendance summary reflects on duty for the employee(s).
 
-
-
-
-
-## 7.0 Leave plan
+# 2.0 Leave plan
 Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
 
-### 7.1 Leave plan
+## 2.1 Leave plan
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/061c3a49-c5b1-4a18-851d-aaa71b5bba6a">
 
 
-### 7.2 Leave calendar view
+## 2.2 Leave calendar view
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
 
