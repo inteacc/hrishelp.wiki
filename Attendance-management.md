@@ -19,7 +19,7 @@ Individual employees can submit application for working away office (work from a
 
 <img width="1511" alt="image" src="https://github.com/user-attachments/assets/50b0857e-1e31-4122-b009-26807481cdf1">
 
-The individual employee can apply from self-service. The employees who do not have access to the application for any reason, may apply through the HR or designated staff as may be denied by the company.
+The individual employee can apply from self-service. The employees who do not have access to the application for any reason, may apply through the HR or designated staff as may be decided by the company.
 
 * When attendance summary is processed, the workaway office is reflected in the attendance summary daily for the employee as there will be no attendance log in most cases.
 
