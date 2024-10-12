@@ -80,8 +80,18 @@ Documents/Transactions are developed to be workflow relevant and a workflow is d
 
 # 4. APPROVER's SCREEN AND APPROVAL/REJECTION
 
+<img width="1422" alt="image" src="https://github.com/user-attachments/assets/5706d21e-7735-454c-9e14-6b69266fbe10">
+
+If you want to take your workflow action with comments select the marked button below to get the pop-up screen where you will get a few options to choose from.
+
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/ab9e982e-ba25-4541-8b57-7d389f282608">
+
 
 # 5. APPROVAL STATUS
 
+Each detail screen has current status of the workflow with the persons approved, currently under whose approval and if there is any more approvers existing.
 
+<img width="1418" alt="image" src="https://github.com/user-attachments/assets/4fb403f6-b7d1-4e84-af40-9740ad07c601">
+
+ 
 
