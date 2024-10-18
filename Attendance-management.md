@@ -236,7 +236,12 @@ With choice of holidays a holiday calendar can be created.
 | OT rounding rule    | Define the rule as to how the overtime will be rounded off |
 | Flexi-hour | Check if this work shift is considered flexi-hour |
 
-## 21.2 Workshift rotate rule
+## 21.2 Flexi-hour
+When a shift's Flexi-hour field is checked, this indicates the attendance is flexible i.e. In-time and exit-time is not strict. If the total working hours of the employee meets the today working hours defined in the work-shift then the employee is considered not late.
+
+However, if the employee comes to office before the official start time of the work shift then the shift start time will be the start time of the day for the employee.
+
+## 21.3 Work shift rotate rule
 
 When employees has roster of worksheet following a route rules. 
 <img width="1424" alt="image" src="https://github.com/user-attachments/assets/7511ef86-8154-4238-a6f9-d30ef6b54296">
