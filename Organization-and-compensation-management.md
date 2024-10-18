@@ -272,8 +272,10 @@ In summary, functional areas represent broad domains of expertise, departments a
 ## 9.5 Employee Group
 
 ## 9.6 Employee grade
-Define the grade and subgrade of the employees.
-<img width="899" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/86c9331b-fa1e-463f-b6e8-7ec48536bc5c">
+
+Define the grade and sub-grade of the employees.
+
+<img width="2042" alt="image" src="https://github.com/user-attachments/assets/6868f157-bd33-4350-b413-46a16d2b658e">
 
 
 ## 9.7 Employee category
