@@ -212,7 +212,14 @@ With choice of holidays a holiday calendar can be created.
 ## 20.3 Holiday calendar detail
 This is generated from the list of holidays and weekends from the holiday calendar for the leave year.
 
+Select the respective holiday calendar and click on build button to build the holiday calendar detail.
+
+<img width="1794" alt="image" src="https://github.com/user-attachments/assets/7c66cdc6-a3a6-42ba-adc6-3c9f4108de6a">
+
+View of Holiday calendar detail:
  
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/e3611025-a563-478d-a00d-f2fcdf15b569">
+
 
 # 21.0 Workshift and rotation
 
