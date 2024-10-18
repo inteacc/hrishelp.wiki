@@ -209,6 +209,10 @@ With choice of holidays a holiday calendar can be created.
 
 <img width="1424" alt="image" src="https://github.com/user-attachments/assets/102abc7e-3df1-4e8d-bd52-809d6c2625f3">
 
+## 20.3 Holiday calendar detail
+This is generated from the list of holidays and weekends from the holiday calendar for the leave year.
+
+ 
 
 # 21.0 Workshift and rotation
 
