@@ -275,6 +275,8 @@ In summary, functional areas represent broad domains of expertise, departments a
 
 Define the grade and sub-grade of the employees.
 
+For each Job grade, you may have one or many Empl grade defining variety of Sub-grade (slab) and salary ranges based on the diversified needs of the company or group of companies.
+
 <img width="2042" alt="image" src="https://github.com/user-attachments/assets/6868f157-bd33-4350-b413-46a16d2b658e">
 
 
