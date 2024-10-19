@@ -359,42 +359,10 @@ The allowance defined to be paid manually is available for selection in this scr
 
 ## 5.6 Payroll rules
 
-Create and maintain one payroll rule for every company. The menu option is located in Master data > Payroll.
-
-A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. Thus, Inteacc payroll system presents plenty of benefits in the management and execution of payrolls.
+Create and maintain one payroll rule for every company. The menu option is located in **Master data > Payroll**.
 
 <img width="1782" alt="image" src="https://github.com/user-attachments/assets/b444f4e3-b578-405b-85c2-012ec0318c94">
 
-
-<br/>
-<br/>
-
-| Attribute                        | Description and Usage                                                                                                   |
-|----------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| Rule No. and Name                | The code and name by which the rule can be searched or referred.                                                       |
-| Company                          | The company to which this rule applies. Each company may have its own set of rules.                                    |
-| Payroll Month Period             | Defines how the payroll month is defined: <br/> 1 - Calendar month: The system follows the English calendar month for payroll. <br/> 2 - Specific day of the month: The month starts from a specific day of the previous month (e.g., starts from 26 March 2025 to 25 April 2025). |
-| Conso Salary Percent as Base    | For employees with consolidated salaries, when entitlements are calculated based on the employee's basic salary, the base salary is derived from the consolidated salary by applying this factor. |
-| Min Job Length Bonus             | Company-wide rule for any employee to be entitled to getting a bonus. This rule is automatically applied in [Bonus order](https://github.com/inteacc/hrishelp/wiki/Payroll-management#bonus-order) creation of the company. However, the parameters can be changed by the authorized user in the Bonus order. This job length is measured by days. | 
-| Allowance - Bonus                | Select the allowance master data related to bonuses for the company.                                                    |
-| Allowance - Tax Deduction        | Select the allowance master data related to the income tax of employees (TDS) for the company.                          |
-| Retirement Age                   | Define the age of the employees in years.                                                                             |
-| One Manual Entry per Month       | This rule applies to the manual entry of salary components. When checked, more than one transaction entry for any employee is restricted.  |
-| Payroll Bank, Cash, and Mobile Bank Account | Create those master data first and then select from here so that when a salary payment is processed, the system automatically uses the respective bank/cash account. |
-| Notice Pay Calc Method          | Select the calculation method used for notice pay, at the time of separation of the employees.                         | 
-| Earned Leave Pay Calc Method    | Select the calculation method used for calculating the notice pay, at the time of separation of the employees or encashed during employment, if the company has such policy. |
-| Income Tax Auto Calc.           | Checked, when the tax module of the country is integrated. In such a case, the income tax is automatically calculated and deducted from the salary. |
-| Control Account                  | Selected control account (accounting) is used to use the relevant GL Accounts of the company during the processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
-| Incl Arrear Salary in PR Auto   | If you select this option, arrear salary will be included in payroll automatically after it is calculated based on the respective Salary increment/promotion entries of the employees. When the user posts salary increment/promotion only after that the arrear will be calculated. If you do not check this option, your Inteacc system will take it as you like the manual option to select in which payroll cycle you want to include the arrear payment.  |
-| Use Employee Bonus Entitlement Table | Select this option if you want to map employees to different optional bonus related to religion and their payment time. If not selected, all the employees will be included under the employee category selected for the bonus. |
-| Pay Arrear in Following Month   | If you check this option, when you have selected the above option 'Incl arrear salary in PR auto', then the arrear will be included in the payroll of the following month from the effective date of increment/promotion. Otherwise, it will be in the month of the effective date, if the salary is not paid yet. If the salary is already paid for the effective month, of course, the salary will be calculated up to the new period start date as arrear. |
-| Operating Location and First Salary Month | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from the Inteacc Payroll system. |
-
-## 5.6 Payroll Rules
-
-## 5.6 Payroll Rules
-
-Create and maintain one payroll rule for every company. The menu option is located in **Master data > Payroll**.
 
 A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. The Inteacc payroll system provides significant benefits in managing and executing payrolls efficiently.
 
