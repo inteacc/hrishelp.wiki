@@ -404,8 +404,8 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Name**                                | The name of the payroll rule (e.g., BRAC salary).                                                                                                            |
 | **Company**                             | The company to which this payroll rule applies.                                                                                                              |
 | **Description**                         | A brief description of the rule.                                                                                                                             |
-| **House Rent Allowance**                | The allowance related to house rent, selected from allowance master data.                                                                                     |
-| **Salary Round Allowance**              | The allowance used to round off the salary.                                                                                                                  |
+| **House Rent Allowance**                | The allowance related to house rent, selected from allowance master data. This allowance is used in Loan management as criteria, when applicable.                                                                                    |
+| **Salary Round Allowance**              | The allowance used to round off the salary at allowance level when the gross salary is entered in employee profile or when the increment amount is entered in salary increment/promotion process.                                                                                                               |
 | **Payroll Month Period**                | Defines how the payroll month is determined: <br/> - **Calendar month**: follows the calendar month <br/> - **Specific day of the month**: defines a custom period. |
 
 ### Arrear and Bonus Rules
