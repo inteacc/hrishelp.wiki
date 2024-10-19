@@ -392,6 +392,8 @@ A payroll rule configuration is used to steer different calculations and busines
 
 ## 5.6 Payroll Rules
 
+## 5.6 Payroll Rules
+
 Create and maintain one payroll rule for every company. The menu option is located in **Master data > Payroll**.
 
 A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. The Inteacc payroll system provides significant benefits in managing and executing payrolls efficiently.
@@ -400,20 +402,18 @@ A payroll rule configuration is used to steer different calculations and busines
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Payroll Rule No.**                    | The unique number for the payroll rule.                                                                                                                      |
-| **Name**                                | The name of the payroll rule (e.g., BRAC salary).                                                                                                            |
-| **Company**                             | The company to which this payroll rule applies.                                                                                                              |
-| **Description**                         | A brief description of the rule.                                                                                                                             |
-| **House Rent Allowance**                | The allowance related to house rent, selected from allowance master data. This allowance is used in Loan management as criteria, when applicable.                                                                                    |
-| **Salary Round Allowance**              | The allowance used to round off the salary at allowance level when the gross salary is entered in employee profile or when the increment amount is entered in salary increment/promotion process.                                                                                                               |
-| **Payroll Month Period**                | Defines how the payroll month is determined: <br/> - **Calendar month**: follows the calendar month <br/> - **Specific day of the month**: defines a custom period. The month starts from a specific day of the previous month (e.g., starts from 26 March 2025 to 25 April 2025). |
+| **Rule No. and Name**                   | The code and name by which the rule can be searched or referred.                                                                                             |
+| **Company**                             | The company to which this rule applies. Each company may have its own set of rules.                                                                          |
+| **Payroll Month Period**                | Defines how the payroll month is defined: <br/> 1 - Calendar month: The system follows the English calendar month for payroll. <br/> 2 - Specific day of the month: The month starts from a specific day of the previous month (e.g., starts from 26 March 2025 to 25 April 2025). |
+| **House Rent Allowance**                | The allowance related to house rent, selected from allowance master data.                                                                                     |
+| **Salary Round Allowance**              | The allowance used to round off the salary.                                                                                                                  |
 
 ### Arrear and Bonus Rules
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Include Arrear Salary in Payroll Auto**| Automatically includes arrear salary in the payroll after salary increments or promotions are posted.                                                         |
-| **Pay Arrear in Following Month**        | If selected, arrear payments are included in the payroll of the month following the salary increment/promotion effective date. Otherwise, arrears are calculated in the same payroll cycle. |
+| **Incl Arrear Salary in PR Auto**        | If you select this option, arrear salary will be included in payroll automatically after it is calculated based on the respective Salary increment/promotion entries of the employees. When the user posts salary increment/promotion only after that the arrear will be calculated. If you do not check this option, your Inteacc system will take it as you like the manual option to select in which payroll cycle you want to include the arrear payment. |
+| **Pay Arrear in Following Month**        | If you check this option, when you have selected the above option 'Incl arrear salary in PR auto', then the arrear will be included in the payroll of the following month from the effective date of increment/promotion. Otherwise, it will be in the month of the effective date, if the salary is not paid yet. If the salary is already paid for the effective month, of course, the salary will be calculated up to the new period start date as arrear. |
 | **Allowance Arrear Salary**             | Select the relevant allowance for arrear salary.                                                                                                              |
 | **Allowance Arrear PF Deduction**       | Select the allowance for arrear Provident Fund (PF) deduction.                                                                                                |
 
@@ -422,6 +422,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Bonus Base Salary Month**             | Defines the base month for calculating bonus (current or previous month).                                                                                     |
+| **Use Employee Bonus Entitlement Table**| Select this option if you want to map employees to different optional bonus related to religion and their payment time. If not selected, all the employees will be included under the employee category selected for the bonus. |
 | **Allowance Bonus Provision**           | Select the allowance related to bonus provisions.                                                                                                            |
 | **Bonus Provision Calculation**         | Checkbox to include bonus provisions in calculations.                                                                                                        |
 
@@ -429,8 +430,7 @@ A payroll rule configuration is used to steer different calculations and busines
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Employee Category**                   | Defines the employee category (e.g., Regular, Service, Project).                                                                                              |
-| **Min Job Length for Full Bonus**       | Minimum job length (in months) required to receive the full bonus.                                                                                            |
+| **Min Job Length Bonus**                | Company-wide rule for any employee to be entitled to getting a bonus. This rule is automatically applied in Bonus order creation of the company. However, the parameters can be changed by the authorized user in the Bonus order. This job length is measured by days. |
 | **Pro-rata Bonus for New Employees**    | Checkbox to enable pro-rata bonus calculation for new employees.                                                                                              |
 | **Pro-rata Bonus Minimum Job Length**   | Defines the minimum job length (in months) for pro-rata bonus eligibility.                                                                                    |
 | **Month Round Rule**                    | Defines the rounding rule for bonus calculations (e.g., Round floor).                                                                                         |
@@ -442,20 +442,21 @@ A payroll rule configuration is used to steer different calculations and busines
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Allowance for Tax Deduction**         | Select the allowance for income tax deductions (TDS).                                                                                                        |
-| **Income Tax Auto Calculation**         | Checkbox to enable automatic tax calculation and deduction.                                                                                                  |
-| **Retirement Age**                      | Defines the retirement age of employees, in years.                                                                                                           |
-| **One Manual Entry Per Month**          | Checkbox to restrict manual salary entries to one per month.                                                                                                 |
+| **Allowance - Tax Deduction**           | Select the allowance master data related to the income tax of employees (TDS) for the company.                                                                |
+| **Income Tax Auto Calc.**               | Checked, when the tax module of the country is integrated. In such a case, the income tax is automatically calculated and deducted from the salary.            |
+| **Retirement Age**                      | Define the age of the employees in years.                                                                                                                    |
+| **One Manual Entry Per Month**          | This rule applies to the manual entry of salary components. When checked, more than one transaction entry for any employee is restricted.                     |
 | **Leave Encashment Allowed**            | Checkbox to allow leave encashment.                                                                                                                          |
 | **Leave Encashment Payment Method**     | Defines whether leave encashment is processed via payroll or separate payment process.                                                                        |
-| **Notice Pay Deductible**               | Checkbox to enable the deduction of notice pay.                                                                                                              |
-| **Notice Pay Calculation Method**       | Defines the calculation method for notice pay (e.g., Encashment).                                                                                            |
-| **Control Account**                     | Select the control account to map relevant General Ledger (GL) accounts for payroll processing.                                                               |
+| **Notice Pay Calc Method**              | Select the calculation method used for notice pay, at the time of separation of the employees.                                                                |
+| **Earned Leave Pay Calc Method**        | Select the calculation method used for calculating the notice pay, at the time of separation of the employees or encashed during employment, if the company has such policy. |
+| **Control Account**                     | Selected control account (accounting) is used to use the relevant GL Accounts of the company during the processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
 
 ### Salary Payment Bank Account
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Payroll Bank, Cash, and Mobile Bank Account** | Create those master data first and then select from here so that when a salary payment is processed, the system automatically uses the respective bank/cash account. |
 | **Payroll Bank Map**                    | Defines the bank mapping level: <br/> - **Company level** <br/> - **Department level**                                                                       |
 | **Payment Method Rule**                 | Defines the default payment method: <br/> - **Employee level default** <br/> - **Allowance level default**                                                   |
 | **Bank Account**                        | Lists the bank accounts associated with departments for salary payments.                                                                                      |
@@ -464,9 +465,10 @@ A payroll rule configuration is used to steer different calculations and busines
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Operating Location**                  | Defines the operating location for the payroll rule.                                                                                                         |
+| **Operating Location and First Salary Month** | You can define all relevant operating locations of the company and the month from when the first month's salary will be generated from the Inteacc Payroll system. |
 | **First Calendar Year**                 | Defines the first calendar year for the payroll process.                                                                                                     |
 | **First Payroll Month**                 | Defines the first payroll month for each operating location.                                                                                                 |
+                                                                                               |
 
 
 ## 5.7 Payscale structure
