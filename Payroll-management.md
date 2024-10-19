@@ -394,7 +394,10 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Allowance Bonus Provision**           | Select the allowance related to bonus provisions.                                                                                                            |
 | **Bonus Provision Calculation**         | Checkbox to include bonus provisions in calculations.                                                                                                        |
 
-### Employee Categories
+### Bonus rule by Employee Categories
+
+<img width="1785" alt="image" src="https://github.com/user-attachments/assets/b42d5575-bbcf-426a-9639-53f0cebf487f">
+
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -407,6 +410,9 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Bonus Provision Multiplier**          | Defines the multiplier applied to the bonus provision calculation.                                                                                            |
 
 ### Income Tax and Other Rules
+
+<img width="1783" alt="image" src="https://github.com/user-attachments/assets/a34e5111-2728-4fa3-a9e9-251c00d3e510">
+
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -421,6 +427,8 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Control Account**                     | Selected control account (accounting) is used to use the relevant GL Accounts of the company during the processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
 
 ### Salary Payment Bank Account
+
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/0cab28be-5093-45d0-af4c-e441f498e982">
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
