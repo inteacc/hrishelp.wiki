@@ -340,7 +340,7 @@ When you have done the above config and plan, the system will automatically gath
 ## 25.6 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
 
-# Late notification config.
+# 26.0 Late notification config.
 For executing the late notification, the system admin has access to schedule background job (cron job).
 
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/973f30a2-521d-4b99-9646-eb81b79ec584">
