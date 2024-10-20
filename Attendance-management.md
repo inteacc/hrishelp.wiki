@@ -343,6 +343,8 @@ If you manage the overtime schedule, employees and overtime hours will be contro
 # 26.0 Late notification config.
 For executing the late notification, the system admin has access to schedule background job (cron job).
 
+## 26.1 Cron job
+
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/973f30a2-521d-4b99-9646-eb81b79ec584">
 
 0 0 0 10 * ?
@@ -358,5 +360,7 @@ This expression breaks down as follows:
 
 This expression will ensure the job fires at midnight on the 10th of every month.
 
+## 26.1 Report for the late attendance
+Ensure a report with system code "ATTEN_LATE_NOTIF_EMAIL_MANAGER" exists. This report (letter) will be attached to the email to the respective supervisor.
 
 
