@@ -190,6 +190,15 @@ Steps:
      * employees work starts at 9:00 AM 
      * Shift starts at 10:00 pm and ends at 6:00 AM next day.
 
+# 11. Late notifications
+This option is to notify supervisor when any employee is late more than 7 days in a month.
+Here is the screen showing the notifications -
+
+<img width="1762" alt="image" src="https://github.com/user-attachments/assets/5a7b02fe-c2b5-45d1-b376-47bd51f36f04">
+
+you can select the notification and click "read" button to display the details of late for individual employees.
+
+
 # CONFIGURATION AND MASTER DATA
 
 # 20 Holiday and Holiday calendar
@@ -330,6 +339,24 @@ When you have done the above config and plan, the system will automatically gath
 
 ## 25.6 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
+
+# Late notification config.
+For executing the late notification, the system admin has access to schedule background job (cron job).
+
+<img width="1421" alt="image" src="https://github.com/user-attachments/assets/973f30a2-521d-4b99-9646-eb81b79ec584">
+
+0 0 0 10 * ?
+
+This expression breaks down as follows:
+
+    0 (Seconds) – The job will fire at the start of the minute.
+    0 (Minutes) – The job will fire at the start of the hour.
+    0 (Hours) – The job will fire at midnight.
+    10 (Day of the month) – The job will fire on the 10th day of the month.
+    * (Month) – The job will fire every month.
+    ? (Day of the week) – No specific day of the week is specified (it’s handled by the day of the month field).
+
+This expression will ensure the job fires at midnight on the 10th of every month.
 
 
 
