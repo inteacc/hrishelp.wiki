@@ -16,17 +16,24 @@ Note that, the leave types will be available for selection only those leave type
 
 <img width="1487" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/bd6d7d80-1be5-49a0-aa88-fc2075ca68e1">
 
+# 2.0 Pregnancy health notification
+
+Employees has option to notify manager through Pregnancy health notification within the self-service menu.
+
+<img width="1552" alt="image" src="https://github.com/user-attachments/assets/072b9701-2d04-4271-b454-af27f97a0bd5">
+
+When saved, an email is automatically generated and sent to the supervisor's (Manager) company email account if any.
 
 
-# 2.0 Leave plan
+# 3.0 Leave plan
 Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
 
-## 2.1 Leave plan
+## 3.1 Leave plan
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/061c3a49-c5b1-4a18-851d-aaa71b5bba6a">
 
 
-## 2.2 Leave calendar view
+## 3.2 Leave calendar view
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
 
