@@ -80,11 +80,21 @@ Documents/Transactions are developed to be workflow relevant and a workflow is d
 
 # 4. APPROVER's SCREEN AND APPROVAL/REJECTION
 
-<img width="1422" alt="image" src="https://github.com/user-attachments/assets/5706d21e-7735-454c-9e14-6b69266fbe10">
+You can open the workflow approval task screen from the menu within self-service or by clicking on the bell icon on the right-top corner of the screen.
+<img width="2048" alt="image" src="https://github.com/user-attachments/assets/6a3a6b67-e790-424b-af95-850bd3dee164">
 
 If you want to take your workflow action with comments select the marked button below to get the pop-up screen where you will get a few options to choose from.
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/ab9e982e-ba25-4541-8b57-7d389f282608">
+
+# 4.1 Display original document
+From the approval screen you can display the original document e.g. Leave application, outstation duty application etc.
+
+<img width="1761" alt="image" src="https://github.com/user-attachments/assets/774533c2-c0e3-4f1b-ab2f-1b8dd6987d9f">
+
+Select the workflow and then click on the button "Show workflow task".
+
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/6f0af297-b982-43f9-b5bf-6f814aaf9e6c">
 
 
 # 5. APPROVAL STATUS
