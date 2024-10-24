@@ -33,7 +33,10 @@ This means, what you leave in the reversal document will be reversed.
 The reversal will require approval through the workflow relevant. Once approved, the leave balance days will be updated accordingly.
 
 
-# 3.0 Pregnancy health notification
+# 3.0 Leave approval process
+When electronic workflow is activated, approval is done within the builtin workflow process as described in the [workflow process here.](https://github.com/inteacc/hrishelp/wiki/Workflow-management#4-approvers-screen-and-approvalrejection)
+
+# 4.0 Pregnancy health notification
 
 Employees has option to notify manager through Pregnancy health notification within the self-service menu.
 
@@ -42,15 +45,15 @@ Employees has option to notify manager through Pregnancy health notification wit
 When saved, an email is automatically generated and sent to the supervisor's (Manager) company email account if any.
 
 
-# 4.0 Leave plan
+# 5.0 Leave plan
 Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
 
-## 4.1 Leave plan
+## 5.1 Leave plan
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/061c3a49-c5b1-4a18-851d-aaa71b5bba6a">
 
 
-## 4.2 Leave calendar view
+## 5.2 Leave calendar view
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
 
