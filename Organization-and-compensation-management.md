@@ -326,6 +326,8 @@ The employee group rules defined under each employee category has the following 
 | 18 | **Empl group change holiday cal** | Allows changing the holiday calendar for the employee group.                                                                                                          | No                               |
 
 
+### 9.7.2 Other usage of employee category & employee group
+Apart from use of Employee category and group as explained above, it is also used in payroll module in defining the [Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management#52-allowance-rates) where different allowances entitlements and calculation methods are configured.
 
 
 ## 9.8 Designation
