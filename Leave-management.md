@@ -16,7 +16,24 @@ Note that, the leave types will be available for selection only those leave type
 
 <img width="1487" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/bd6d7d80-1be5-49a0-aa88-fc2075ca68e1">
 
-# 2.0 Pregnancy health notification
+# 2.0 Leave withdrawal
+An approved Leave can be withdrawn by the employee. In order to withdraw a leave application fully or partially, go to the leave applications list screen, select the specific leave application and hit on the "withdraw" button to get started -
+
+<img width="1790" alt="image" src="https://github.com/user-attachments/assets/5569d669-3608-49d1-8216-8a01260d8ce7">
+
+After you confirm withdrawal, the system will open the reversal application loaded with the original leave application you selected from list screen to be reversed after confirmation.
+
+<img width="1785" alt="image" src="https://github.com/user-attachments/assets/9f28a825-ed4b-4ed5-978c-8745672beeea">
+
+Then go to the Tab "Leave days" and remove any days that you don't want to reverse.
+<img width="1820" alt="image" src="https://github.com/user-attachments/assets/0ca6bf41-8869-472d-9a02-0b30c4871713">
+
+This means, what you leave in the reversal document will be reversed.
+
+The reversal will require approval through the workflow relevant. Once approved, the leave balance days will be updated accordingly.
+
+
+# 3.0 Pregnancy health notification
 
 Employees has option to notify manager through Pregnancy health notification within the self-service menu.
 
@@ -25,15 +42,15 @@ Employees has option to notify manager through Pregnancy health notification wit
 When saved, an email is automatically generated and sent to the supervisor's (Manager) company email account if any.
 
 
-# 3.0 Leave plan
+# 4.0 Leave plan
 Employees can plan their leave and share it with the supervisor. The respective supervisor will have visibility of the actual leave days and plan on the same intuitive calendar view.
 
-## 3.1 Leave plan
+## 4.1 Leave plan
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/061c3a49-c5b1-4a18-851d-aaa71b5bba6a">
 
 
-## 3.2 Leave calendar view
+## 4.2 Leave calendar view
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
 
