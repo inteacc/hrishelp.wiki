@@ -13,7 +13,21 @@ In order to automatically update the approval status, you have two alternative o
 1) Quartz job in Inteacc
 2) Schedule job in the database
 
-### 1.3.1. Schedule the job in the database
+### 1.3.1 Quartz job
+In your Inteacc HCM system there is a built-in functionality to schedule specific job to be executed automatically based on the frequency scheduled.
+
+In quartz job you can:
+
+* Create new Quartz jobs from the existing implementation of org.quartz.Job interface.
+* Pause and resume jobs execution.
+* Trigger immediate execution of inactive jobs.
+* Edit job triggers and parameters.
+* Delete jobs.
+
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/6a952c4e-779c-4f4f-9b12-c3291a83f615">
+
+
+### 1.3.2. Schedule the job in the database
 Follow the documentation of respective database.
 
 
