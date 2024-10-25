@@ -6,30 +6,6 @@
 ## 1.2 Configure workflow
 
 
-## 1.3 Background job
-You can schedule a background job to run a program to update the approval status of different documents e.g. When the workflow is fully approved/declined, the approval status of the original document e.g. Leave application, hiring request etc. to be updated automatically.
-
-In order to automatically update the approval status, you have two alternative options:
-1) Quartz job in Inteacc
-2) Schedule job in the database
-
-### 1.3.1 Quartz job
-In your Inteacc HCM system there is a built-in functionality to schedule specific job to be executed automatically based on the frequency scheduled.
-
-In quartz job you can:
-
-* Create new Quartz jobs from the existing implementation of org.quartz.Job interface.
-* Pause and resume jobs execution.
-* Trigger immediate execution of inactive jobs.
-* Edit job triggers and parameters.
-* Delete jobs.
-
-<img width="1788" alt="image" src="https://github.com/user-attachments/assets/6a952c4e-779c-4f4f-9b12-c3291a83f615">
-
-
-### 1.3.2. Schedule the job in the database
-Follow the documentation of respective database.
-
 
 # 2 - Security and user access management
 
@@ -81,7 +57,7 @@ Example
 | 09           | Employee fund                                       |
 
 
-### 2. Segment 2 - Role code
+### 2.2 Segment 2 - Role code
 
 Role codes will have 3 different categories for which the serial starts as defined below:
 
@@ -99,7 +75,7 @@ Role creation recorded training session.
 https://us06web.zoom.us/rec/share/D1TQx_XlPYAdG5cqC6sPY88Xvd0p3_MENZsUWAbcIdn395SbEaohDcQJxyitiG01.7DnvxXzfXIipUrkm
 
 
-### 3. Segment 3 - CRUD privilage
+### 2.3 Segment 3 - CRUD privilage
 
 | Value | Meaning                                                                                         |
 |-------|-------------------------------------------------------------------------------------------------|
@@ -111,15 +87,39 @@ https://us06web.zoom.us/rec/share/D1TQx_XlPYAdG5cqC6sPY88Xvd0p3_MENZsUWAbcIdn395
 | 5     | Create, Read, Update (no delete)                                                                |
 | 6     | Read entity and attributes only (no menu access)                                                |
 
-## 2.2 Row level role
+## 2.4 Row level role
 
 Row-level roles allow you to restrict access to particular rows of data, in other words to entity instances.
 
 
+# 3.0 Background job
+You can schedule a background job to run a program to update the approval status of different documents e.g. When the workflow is fully approved/declined, the approval status of the original document e.g. Leave application, hiring request etc. to be updated automatically.
 
-# 3 - Configuration and master data
+In order to automatically update the approval status, you have two alternative options:
+1) Quartz job in Inteacc
+2) Schedule job in the database
 
-## 3.1 Master data: create 
+### 3.1 Quartz job
+In your Inteacc HCM system there is a built-in functionality to schedule specific job to be executed automatically based on the frequency scheduled.
+
+In quartz job you can:
+
+* Create new Quartz jobs from the existing implementation of org.quartz.Job interface.
+* Pause and resume jobs execution.
+* Trigger immediate execution of inactive jobs.
+* Edit job triggers and parameters.
+* Delete jobs.
+
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/6a952c4e-779c-4f4f-9b12-c3291a83f615">
+
+
+## 3.2. Schedule the job in the database
+Follow the documentation of respective database.
+
+
+# 4 - Configuration and master data
+
+## 4.1 Master data: create 
 Create the master data according to the following sequence
 
 ### General master data
