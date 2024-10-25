@@ -296,18 +296,23 @@ Go to Attend Config to maintain at Operating location level (Master data > Leave
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/963b9986-0926-4c7a-b791-d021787f5fa5">
 
 
-# 24.0 Late penalty
+# 24.0 Late and absent penalty
 
 ## 24.1 Late penalty
 You can define one or many different late penalty rules that can be applicable to different employees.
 The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here are used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
 
-## 24.2 Late penalty profile
+### 24.1.1 Late penalty profile
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
 
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/e470e8bf-6744-42d4-8620-8b8844e02936">
 
-## 24.3 Late penalty calculation
+### 24.1.2 Late penalty calculation
+
+
+## 24.2 Absent penalty
+
+
 
 
 # 25.0 Overtime
