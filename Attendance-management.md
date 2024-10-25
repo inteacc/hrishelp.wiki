@@ -297,21 +297,34 @@ Go to Attend Config to maintain at Operating location level (Master data > Leave
 
 
 # 24.0 Late and absent penalty
+Define the late and absent penalty (or no penalty) at the employee category & employee group level:
+
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/6990e247-250b-41d2-9780-0115c23582a2">
+
 
 ## 24.1 Late penalty
 You can define one or many different late penalty rules that can be applicable to different employees.
 The company may have no late penalty or the late penalty can be defined as deducting leave days entitled and/or deduction of salary. The late penalty rules defined here are used in configuring different [employee categories](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#employee-category) that can be different from company to company and employee category by category.
 
-### 24.1.1 Late penalty profile
+### 24.1.1 Late penalty rule
 In Late penalty profiles, you can define the rule related to "max penalty-free" late days in a month and define the rules related to additional late days e.g. deduction of different kinds of leaves, or even define deduction of salary. When configured, all these rules are followed by the system in calculating penalties as well and exceptions can also be accommodated e.g. waiving an employee from such automation.
 
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/e470e8bf-6744-42d4-8620-8b8844e02936">
 
 ### 24.1.2 Late penalty calculation
-
+User definable calculation method
 
 ## 24.2 Absent penalty
+Define penalty, if any, for any days absent without a proper leave taken.
 
+### 24.2.1 Rule and calculation method
+
+<img width="1406" alt="image" src="https://github.com/user-attachments/assets/096cf668-de3a-4104-94cf-83476683ee58">
+
+### 24.2.2 Calculation method
+User definable calculation method for late or absent
+
+<img width="1745" alt="image" src="https://github.com/user-attachments/assets/1d105910-e2fb-4930-a937-dc5c556a5320">
 
 
 
