@@ -198,6 +198,15 @@ Here is the screen showing the notifications -
 
 you can select the notification and click "read" button to display the details of late for individual employees.
 
+# 12.0 Special holiday declared
+Sometimes the local authority declares specific days as holiday e.g. Local election, natural calamity etc. If the day is declared public holiday for the country then that day can be maintained in holiday calendars. However, if it is applicable to specific one or few operating locations, then this option should be used.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/8e9d0b4f-865a-4466-be8c-61e87ad9c482">
+
+Create the holiday date and select related operating locations.
+
+The system will take care of the rest of the job automatically.
+ 
 
 # CONFIGURATION AND MASTER DATA
 
