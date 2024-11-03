@@ -145,5 +145,8 @@ If you leave the workflow field as indicated in the above screen, the default wo
 
 Same to Loans, it can be selected by loan type.
 
+<img width="1782" alt="image" src="https://github.com/user-attachments/assets/01924d5c-4e02-474f-acc4-d4f13026db5e">
+
+
 
 
