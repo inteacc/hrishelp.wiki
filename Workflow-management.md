@@ -103,5 +103,15 @@ Each detail screen has current status of the workflow with the persons approved,
 
 <img width="1418" alt="image" src="https://github.com/user-attachments/assets/4fb403f6-b7d1-4e84-af40-9740ad07c601">
 
- 
+# 6.0 WORKFLOW CONFIGURATION
+Workflow can be configured in three different ways based on the needs of the company. 
+
+1. A Common workflow for each category of document
+1. Group of workflows applicable to one or more employee category
+1. Workflow by leave/loan type
+
+## 6.1 A Common workflow for each category of document
+Simply create workflow for each category like below:
+
+
 
