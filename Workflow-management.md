@@ -112,6 +112,38 @@ Workflow can be configured in three different ways based on the needs of the com
 
 ## 6.1 A Common workflow for each category of document
 Simply create workflow for each category like below:
+* Leave application
+* Outstation duty
+* Attend missed application
+* etc.
+
+<img width="1793" alt="image" src="https://github.com/user-attachments/assets/907dc55a-1caf-4481-9aed-4c9b003cf786">
+
+When a new application is created by an employee, system automatically checks if there is any workflow defined for the Workflow Category
+
+## 6.2 Group of workflows applicable to one or more employee category
+
+First create a number of groups of workflows
+<img width="1299" alt="image" src="https://github.com/user-attachments/assets/4038e66e-4604-48f3-a7df-b5d9a437a705">
+
+Then assign the workflow groups to respective employee category
+
+<img width="1799" alt="image" src="https://github.com/user-attachments/assets/f5ef4387-5ac6-42aa-9b85-aa37f5f4f56c">
+
+When a workflow is triggered, the workflow is selected based on the WF category and the employee category associated.
+
+
+## 6.3 Workflow by leave/loan type
+
+Workflow can be optionally tagged by specific transaction category, for example -
+
+Leave profile (by leave type)
+
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/9bf10e27-a54f-4c74-8603-68fb2098a989">
+
+If you leave the workflow field as indicated in the above screen, the default workflow will be used otherwise as selected.
+
+Same to Loans, it can be selected by loan type.
 
 
 
