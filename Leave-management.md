@@ -57,7 +57,7 @@ Employees can plan their leave and share it with the supervisor. The respective 
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
 
-## 6.0 Leave adjustment
+# 6.0 Leave adjustment
 
 Generally employees are expected to apply and have the leave application approved before starting the leave of absence. And those leave which are in unpredictable in nature e.g. accidental, should be regularized as soon as possible. If such unpredictable absence is long respective HR should be notified and HR should initiate such leave to prevent from deduction of annual leave or leave without pay resulting deduction from salary.
 
