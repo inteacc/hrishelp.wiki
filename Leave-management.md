@@ -57,6 +57,50 @@ Employees can plan their leave and share it with the supervisor. The respective 
 
 <img width="2047" alt="image" src="https://github.com/user-attachments/assets/da4a81e8-f2aa-4255-87b5-5b170a36e9a8">
 
+## 6.0 Leave adjustment
+
+Generally employees are expected to apply and have the leave application approved before starting the leave of absence. And those leave which are in unpredictable in nature e.g. accidental, should be regularized as soon as possible. If such unpredictable absence is long respective HR should be notified and HR should initiate such leave to prevent from deduction of annual leave or leave without pay resulting deduction from salary.
+
+However, in exceptional cases, the deduction of annual leave or deduction of salary can be reversed by leave adjustment as described in this process.
+
+This transaction has to be processed by HR or leave administrator of the company on behalf of the employee and company.
+
+Menu path: LEAVE MANAGEMENT > Leave adjustment
+
+<img width="1790" alt="image" src="https://github.com/user-attachments/assets/2b99436e-f421-44ad-8b15-d0cc92328e6c">
+
+### STEPS:
+1. Select employee profile, the system will automatically load current and last leave year's all related summary of absence, days deducted with annual leave, days deducted with leave without pay (salary is deducted).
+1. Select the rows for which the adjustment to be made
+1. Click the button "Update" (on top of the table in the bottom of the screen).
+
+The system will automatically summarize the days into annual leave (earned) and leave without pay leave profile with summary by leave year (when more than one leave year related).
+
+<img width="1789" alt="image" src="https://github.com/user-attachments/assets/579e2f11-7c15-451d-a552-2ae89ebde2ea">
+
+The system will also update the new days and keep the new leave profile line filed empty. Now, select the line and click "Edit" button. A pop-up will appear where select the leave profile line to be adjusted with.
+
+Once updated, saved.
+
+When the leave adjustment is approved the following actions will be executed by the system automatically:
+
+### LEAVE
+* Adjust those days with the year related (e.g. previous year)
+* Update the carry-forward days of the previous year
+* Update new leave for the current year
+* Update current year leave balance
+
+### PAYROLL
+* Calculate the reversal of salary deducted against absence
+* Apply to next payroll being processed as arrears salary
+
+
+
+
+
+
+
+
 
 # CONFIGURATION AND MASTER DATA
 
