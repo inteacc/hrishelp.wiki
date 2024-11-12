@@ -167,12 +167,14 @@ Select employee(s) and then click to update the current work-day or weekend to t
 
 This process summarizes the employees daily attendance for the date range selected. This transaction is generally used by the HR users.
 
-<img width="1426" alt="image" src="https://github.com/user-attachments/assets/088e6dd0-5eb9-466a-b5fb-9eefe0c201ae">
+Step 1: Integrate attendance log and Empl work schedule data
+Select the company for which you want to integrate the machine log data and the employee work calendar data. Click the button as indicated below.
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/2dad3020-ec99-41d3-b212-28bd53834566">
 
-Here are the main steps:
-* Expand the Selection options and select the company, Operating location and date range. Other fields are optional.
-* Select the "Machine & shift data" option which will refresh also the log data to the summary calculation.
-* Click on "Calculate summary"
+Step 2: Calculate attendance summary
+Select the operating location (Company and date range already selected in above step 1) and then click the Calc button as indicated.
+<img width="1785" alt="image" src="https://github.com/user-attachments/assets/e5d8897f-16cf-4145-872d-e33ba065298c">
+
 
 The above actions will calculate the attendance summary following the company's attendance policy and respectiove emplopyees attendance log data, outstation duty, Work away office, leave, holidays, weekend etc.
 
