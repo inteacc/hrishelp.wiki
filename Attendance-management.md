@@ -176,6 +176,12 @@ Here are the main steps:
 
 The above actions will calculate the attendance summary following the company's attendance policy and respectiove emplopyees attendance log data, outstation duty, Work away office, leave, holidays, weekend etc.
 
+## 9.1 Attendance of suspended employees
+The attendance of suspended employees is governed by the suspension decision that defines whether attendance is required or not as described in [here in organization module](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#70-suspension)
+
+Attendance summary automatically considers the respective suspension decisions of the employee for the effective date which is applied both in 
+attendance summary and payroll as applicable.
+
 
 # 10.0 Overtime schedule
 
