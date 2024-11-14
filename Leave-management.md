@@ -246,16 +246,28 @@ If you select the eligibility to selected employee category, a table to maintain
 # 10.4 Seniority loss due to taking leave without pay
 The number of days leave without pay is taken into consideration to reduce the length of service of the employee.
 
-The calculation is done through background job or it can be manually trigger the calculation.
+## 10.4.1 Configuration
+This rule is setup at [employee category-group rule](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#1071-employee-group-rules) level within the master data.
+
+## 10.4.2 Rule master data
+
+<img width="1124" alt="image" src="https://github.com/user-attachments/assets/a47c921d-c00f-45e1-92f3-cbd10a116656">
+
+Example list of seniority loss:
+<img width="1762" alt="image" src="https://github.com/user-attachments/assets/a43a76a1-818a-48ec-8bec-f8c5f7d76c9c">
+
+
+## 10.4.3 Calculation job
+The calculation is based on the above rule which is executed through background job or it can be manually trigger the calculation.
 
 <img width="2036" alt="image" src="https://github.com/user-attachments/assets/f53872e9-9eb2-47d3-8945-6868064018f1">
 
 
-## 10.4.1 Schedule Quartz job
+## 10.4.4 Schedule Quartz job
 Schedule job to execute the job:
 
 <img width="1423" alt="image" src="https://github.com/user-attachments/assets/e6c9e291-b828-4287-b2dd-ef72bb83eaeb">
 
-## 10.4.2 The calculation can also be done from Leave balance screen when needed.
+## 10.4.5 The calculation can also be done from Leave balance screen when needed.
 
 <img width="1734" alt="image" src="https://github.com/user-attachments/assets/75372c0d-cac9-4d4d-bc7f-c5ebb15b1538">
