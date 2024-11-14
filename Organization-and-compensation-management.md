@@ -332,7 +332,7 @@ The employee group rules defined under each employee category has the following 
 | 17 | **Absent deduct calc method**     | Defines the calculation method for deducting pay for absent employees.                                                                                                | No                                |
 | 18 | **Control account**               | Specifies the control account for wages and salaries of employees in this category.                                                                                    | No                                |
 | 19 | **Seniority loss applicable**     | Indicates whether seniority loss is applicable for employees under this category.                                                                                      | No                                |
-| 20 | **Seniority loss rule**           | Defines the seniority loss rules for employees under this category based on their leave without pay (LWOP) days or working days.                                       | No                                |
+| 20 | **Seniority loss rule**           | Defines the seniority loss rules for employees under this category based on their leave without pay (LWOP) days or working days. Seniority loss rule has been in [employee category-group master data](https://github.com/inteacc/hrishelp/wiki/Leave-management#104-seniority-loss-due-to-taking-leave-without-pay)                                      | No                                |
 
 
 
