@@ -306,31 +306,34 @@ The employee group rules defined under each employee category has the following 
 * Employee category-group attributes - initially maintained at group level by finally maintained at employee level
 
  
-<img width="902" alt="image" src="https://github.com/user-attachments/assets/85177e3a-a3d9-459f-815f-587990214534">
+<img width="1002" alt="image" src="https://github.com/user-attachments/assets/8f87ee23-7876-4f7c-af87-13d77c057e56">
 
 
 ## Employee Category Configuration Options
 
 | SL | Attribute Name                    | Description                                                                                                                                                          | Also Maintained at Employee Level |
 |----|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
-| 1  | **Company**                       | Selects the company applicable to the employee category.                                                                                                              | Yes                                |
-| 2  | **Employee group**                | Selects the employee group under this category.                                                                                                                       | Yes                                |
+| 1  | **Company**                       | Selects the company applicable to the employee category.                                                                                                              | Yes                               |
+| 2  | **Employee group**                | Selects the employee group under this category.                                                                                                                       | Yes                               |
 | 3  | **Schedule work calendar**        | Generates a daily work calendar for employees. The calendar can be maintained for changes like weekend shifts or work shift changes.                                   | Yes                               |
 | 4  | **Work shift rotated**            | Specifies if the employee group works in rotating shifts.                                                                                                             | Yes                               |
-| 5  | **Update leave bal ch holiday cal**| Updates the leave balance if the holiday calendar changes for the employee group.                                                                                      | No                               |
-| 6  | **Holiday calendar default**      | Defines the default holiday calendar for employees under this category.                                                                                               | Yes                                |
-| 7  | **Leave profile male**            | Defines the leave profile for male employees under this category.                                                                                                     | Yes                               |
-| 8  | **Auto approve leave**            | Automatically approves leave requests for male employees in this category.                                                                                            | No                               |
-| 9  | **Leave profile female**          | Defines the leave profile for female employees under this category.                                                                                                   | Yes                               |
-| 10 | **Auto approve outst**            | Automatically approves leave requests for female employees in this category for outside/outstation leaves.                                                            | No                               |
-| 11 | **Impose late penalty**           | Imposes a late penalty for employees under this category based on defined rules.                                                                                       | No                               |
-| 12 | **Late penalty**                  | Defines the late penalty rule applicable to employees in this category.                                                                                               | No                               |
-| 13 | **Impose absent penalty**         | Imposes an absent penalty for employees under this category based on defined rules.                                                                                    | No                               |
-| 14 | **Absent penalty**                | Defines the absent penalty rule applicable to employees in this category.                                                                                             | No                               |
-| 15 | **Absent deduct calc method**     | Defines the calculation method for deducting pay for absent employees.                                                                                                | No                               |
-| 16 | **Control account**               | Specifies the control account for wages and salaries of employees in this category.                                                                                    | No                                |
-| 17 | **Pay overtime**                  | Automatically calculates overtime hours and allowance during salary processing.                                                                                        | Yes                               |
-| 18 | **Empl group change holiday cal** | Allows changing the holiday calendar for the employee group.                                                                                                          | No                               |
+| 5  | **Pay overtime**                  | Automatically calculates overtime hours and allowance during salary processing.                                                                                        | Yes                               |
+| 6  | **Update leave bal ch holiday cal**| Updates the leave balance if the holiday calendar changes for the employee group.                                                                                      | No                                |
+| 7  | **Empl group change holiday cal** | Allows changing the holiday calendar for the employee group.                                                                                                          | No                                |
+| 8  | **Holiday calendar default**      | Defines the default holiday calendar for employees under this category.                                                                                               | Yes                               |
+| 9  | **Leave profile male**            | Defines the leave profile for male employees under this category.                                                                                                     | Yes                               |
+| 10 | **Auto approve leave**            | Automatically approves leave requests for male employees in this category.                                                                                            | No                                |
+| 11 | **Leave profile female**          | Defines the leave profile for female employees under this category.                                                                                                   | Yes                               |
+| 12 | **Auto approve outst**            | Automatically approves leave requests for female employees in this category for outside/outstation leaves.                                                            | No                                |
+| 13 | **Impose late penalty**           | Imposes a late penalty for employees under this category based on defined rules.                                                                                       | No                                |
+| 14 | **Late penalty**                  | Defines the late penalty rule applicable to employees in this category.                                                                                               | No                                |
+| 15 | **Impose absent penalty**         | Imposes an absent penalty for employees under this category based on defined rules.                                                                                    | No                                |
+| 16 | **Absent penalty**                | Defines the absent penalty rule applicable to employees in this category.                                                                                             | No                                |
+| 17 | **Absent deduct calc method**     | Defines the calculation method for deducting pay for absent employees.                                                                                                | No                                |
+| 18 | **Control account**               | Specifies the control account for wages and salaries of employees in this category.                                                                                    | No                                |
+| 19 | **Seniority loss applicable**     | Indicates whether seniority loss is applicable for employees under this category.                                                                                      | No                                |
+| 20 | **Seniority loss rule**           | Defines the seniority loss rules for employees under this category based on their leave without pay (LWOP) days or working days.                                       | No                                |
+
 
 
 ### 10.7.2 Other usage of employee category & employee group
