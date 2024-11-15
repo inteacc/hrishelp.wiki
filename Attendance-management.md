@@ -171,12 +171,23 @@ Step 1: Integrate attendance log and Empl work schedule data
 Select the company for which you want to integrate the machine log data and the employee work calendar data. Click the button as indicated below.
 <img width="1788" alt="image" src="https://github.com/user-attachments/assets/2dad3020-ec99-41d3-b212-28bd53834566">
 
+Generally you import once fro the whole company selected (all operating location of the company when you keep the operating location blank). If you have any changes in other attendance related data, you just use the calculation button.
+
+
 Step 2: Calculate attendance summary
 Select the operating location (Company and date range already selected in above step 1) and then click the Calc button as indicated.
 <img width="1785" alt="image" src="https://github.com/user-attachments/assets/e5d8897f-16cf-4145-872d-e33ba065298c">
 
 
 The above actions will calculate the attendance summary following the company's attendance policy and respectiove emplopyees attendance log data, outstation duty, Work away office, leave, holidays, weekend etc.
+
+When you want to display pre-calculated attendance summary, select the company, operating location and date range, then click on the refresh button as indicated below:
+
+
+<img width="1790" alt="image" src="https://github.com/user-attachments/assets/e733596e-3530-41bd-ae89-ceb4ce99c261">
+
+You can select specific employee to display the employee's attendance summary.
+
 
 ## 9.1 Attendance of suspended employees
 The attendance of suspended employees is governed by the suspension decision that defines whether attendance is required or not as described in [here in organization module](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#70-suspension)
