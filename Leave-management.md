@@ -242,6 +242,27 @@ If you select the eligibility to selected employee category, a table to maintain
 
 <img width="1333" alt="image" src="https://github.com/user-attachments/assets/4d3bd7eb-3a5b-4e6e-869e-5b82205ccc14">
 
+### 10.3.1 Hospitalization leave
+
+#### Configuration
+Hospitalization leave falls under event-based leave that may have occurrence in one or multiple times or none in a year for an employee. There are two elements of hospitalization leave i.e. during the event and after the event. Event here starts from event date i.e. the date when the employee was hospitalized and ended when released from hospital.
+
+<img width="1204" alt="image" src="https://github.com/user-attachments/assets/002d66d8-f0ca-40ef-96d7-b39feaf486d3">
+
+Generally for the hospitalization or similar leave types, documents issued by respective organization (e.g. hospital release certificate, doctors certificate) is required to be submitted to HR through the leave applicaition. You may make it mandatory at the time of configuration of respective leave profile lines as follows:
+
+<img width="882" alt="image" src="https://github.com/user-attachments/assets/a8151db1-03b8-4528-b7c6-60a36acbb564">
+
+
+
+#### Hospitalization leave application
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/fdfbdc29-d305-4b15-bb1d-3c0b5f9c7dd0">
+
+Hospitalization period: Starts from "Event date" and ends on "Event end date"
+Post hospitalization period: Start next day of "Event end date" to "End date"
+
+ 
 
 # 10.4 Seniority loss due to taking leave without pay
 The number of days leave without pay is taken into consideration to reduce the length of service of the employee.
