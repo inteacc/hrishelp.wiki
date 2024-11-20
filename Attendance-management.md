@@ -116,6 +116,10 @@ Schedule a crob job under Quartz module
 <img width="1346" alt="image" src="https://github.com/user-attachments/assets/1ab64084-541e-441e-8834-d7ba1cc76f63">
 
 
+After create the background job rule above, create and schedule Quartz job as explained in [admin module](https://github.com/inteacc/hrishelp/wiki/System-administration-and-technical-guide#30-background-job)
+
+
+
 For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
 
 Here is a simple two steps process
