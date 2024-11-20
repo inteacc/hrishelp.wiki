@@ -220,15 +220,16 @@ you can select the notification and click "read" button to display the details o
 
 # 12.0 Special holiday declared
 
-Sometimes the local authority declares specific days as holiday e.g. Local election, natural calamity etc. If the day is declared public holiday for the country then that day can be maintained in holiday calendars. However, if it is applicable to specific one or few operating locations, then this option should be used.
+Sometimes the local authority declares specific day(s) as holiday e.g. Local election, natural calamity etc. If the day is declared public holiday for the country as applicable to every year in future then that day can be maintained in holiday calendars. However, if it is applicable to the current year/date for the country or any specific operating locations, then this option should be used.
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/8e9d0b4f-865a-4466-be8c-61e87ad9c482">
 
+Prerequisite: Before you use this option, create respective "Holiday".
 
-Create the holiday date and select related operating locations.
+After the special holiday is created,  post from list screen. This process will automatically update all related employees's work calendar and attendance summary for the day. 
 
-The system will take care of the rest of the job automatically.
- 
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/ad81fcc0-7998-4ff2-95e1-2e4a73e56387">
+
 
 # CONFIGURATION AND MASTER DATA
 
