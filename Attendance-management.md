@@ -104,10 +104,16 @@ You will see all the records have been generated
 
 
 # 8.0 Work calendar
-HR user should create work calendar for the month or for the full year with a very simple steps.
+The HR admin user(s) should create work calendar for the upcoming month9s) or for the full year with a very simple steps or this can be scheduled as background job in Quartz module.
 
+1 - Through Work schedule
 Step 1: Create the default work calendar - Employee work calendar schedule
 Step 2: Process the work calendar
+
+2 - Through background job
+Schedule a crob job under Quartz module
+
+<img width="1346" alt="image" src="https://github.com/user-attachments/assets/1ab64084-541e-441e-8834-d7ba1cc76f63">
 
 
 For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
