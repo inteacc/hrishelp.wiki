@@ -5,7 +5,7 @@ The employees can submit their own leave application through the self-service me
 
 <img width="1634" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/51e0fa19-2791-461a-aff8-21272d0c527b">
 
-## 1.1 Leave adjustments
+## 1.1 Leave entitlement adjustments
 
 Leave days can be adjusted through this transaction for very exceptional cases. 
 
