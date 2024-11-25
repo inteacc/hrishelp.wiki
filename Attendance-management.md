@@ -297,6 +297,8 @@ View of Holiday calendar detail:
 | Punctual attendance criteria    | Setup criteria to measure the employee has punctual attendance |
 | OT rounding rule    | Define the rule as to how the overtime will be rounded off |
 | Flexi-hour | Check if this work shift is considered flexi-hour |
+| Count holiday we in absence | When checked, if the employees related to the work shift has any absence having week-end within, then those weekend/holidays are to be considered as absent too. If not checked, then weekend/holiday between absent days are not to be counted as part of absent days |
+
 
 ## 21.2 Flexi-hour
 When a shift's Flexi-hour field is checked, this indicates the attendance is flexible i.e. In-time and exit-time is not strict. If the total working hours of the employee meets the today working hours defined in the work-shift then the employee is considered not late.
