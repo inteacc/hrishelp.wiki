@@ -54,6 +54,7 @@ A DPS final settlement can be originated from different routes that you can sele
 
 Depending on the route of the final settlement and age of the DPS account, the final settlement will be calculated automatically following the roles defined.
 
-<img width="1794" alt="image" src="https://github.com/user-attachments/assets/5a4c919f-775f-4fd4-9eee-0a591f9d83ba">
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/a46ad3d9-1e84-4c7e-b847-ecc78078e2cf">
 
-This final settlement amount will be the payable to the employee which is settled by accounts.
+
+This final settlement amount will be the payable to the employee which is settled by accounts and update is made accordingly.
