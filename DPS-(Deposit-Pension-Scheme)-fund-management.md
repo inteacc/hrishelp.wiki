@@ -60,3 +60,10 @@ Depending on the route of the final settlement and age of the DPS account, the f
 In case of separation, the final settlement document is created automatically when the separation case is approved in the system.
 
 This final settlement amount will be the payable to the employee which is settled by accounts and update is made accordingly.
+
+# 6.0 Interest provision
+
+WHich clicked on the calculate button, this screen helps calculate interest provision automatically for all the individual DPS accounts.
+
+<img width="2021" alt="image" src="https://github.com/user-attachments/assets/6dfa726c-b455-4145-95bd-cfc444480593">
+
