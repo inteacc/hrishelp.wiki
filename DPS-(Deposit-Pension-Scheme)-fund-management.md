@@ -41,3 +41,19 @@ After the DPS account is put on hold, you will have option to cancel as appropri
 
 <img width="1795" alt="image" src="https://github.com/user-attachments/assets/b9dd024e-6c7d-4274-a5c2-59056896efdb">
 
+When DPS is cancelled, a cancellation document will be created automatically as below:
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/f60870fc-8aa0-4a4e-8c28-d1419db6e5f2">
+
+this will be available for final settlement/refund.
+
+# 5.0 Final settlement
+A DPS final settlement can be originated from different routes that you can select from the drop-down menu in the final settlement screen.
+
+<img width="371" alt="image" src="https://github.com/user-attachments/assets/22a2f66a-b2c4-4926-99e7-49f0b5afdd07">
+
+Depending on the route of the final settlement and age of the DPS account, the final settlement will be calculated automatically following the roles defined.
+
+<img width="1794" alt="image" src="https://github.com/user-attachments/assets/5a4c919f-775f-4fd4-9eee-0a591f9d83ba">
+
+This final settlement amount will be the payable to the employee which is settled by accounts.
