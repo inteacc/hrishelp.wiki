@@ -13,6 +13,31 @@ In case of self-service, when you submit, approval workflow will be initiated fo
 Same process above, in this case, the admin user will have option to select employee. Upload manual application, if applicable, in PDF.
 In case of application submitted by the admin user, the presumption is that it is a manual application which has been approved already, therefore, it will have approved status automatically.
 
-# 
+# 2.0 DPS Account
+The next step is, the employee deposit's the first month's amount direct into respective fund's bank account or cash to accounts who then creates the entry and DPS account is opened accordingly.
 
-# 
+<img width="2034" alt="image" src="https://github.com/user-attachments/assets/dae11401-f33f-4a7d-b544-77facad3dddc">
+
+The nominee in the DPS application will automatically loaded into the DPS account. Account statement i.e. monthly payment schedule will also be scheduled automatically.
+
+# 3.0 Instalment payment
+Generally, the monthly installments are deducted from salary automatically every month. However, sometimes, employees may need to deposit outside the payroll process e.g. long leave without pay. In such events, the accounts team will receive the payment.
+
+<img width="2022" alt="image" src="https://github.com/user-attachments/assets/c9d6c4b7-993b-42f0-98c8-596ee1476caa">
+
+## 3.1 Penalty collection due to delay 
+The Installment payment outside the payroll process described above will automatically deduct the late payment penalty, if applicable.
+
+# 4.0 DPS Unpaid and on-hold
+
+This option provides -
+* Visibility of the DPS accounts where the monthly installments are unpaid, if any
+* Option to put on hold the DPS account for cancellation process, or revert it even.
+
+<img width="2048" alt="image" src="https://github.com/user-attachments/assets/ba133dbc-072f-424b-b9fb-54d857763c5f">
+
+## 4.1 Cancellation
+After the DPS account is put on hold, you will have option to cancel as appropriate. Select the radio button "on-hold" to display all the on-hold DPS accounts, select the DPS account when the "Cancel" button will be activated as shown in the screen-shot below. 
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/b9dd024e-6c7d-4274-a5c2-59056896efdb">
+
