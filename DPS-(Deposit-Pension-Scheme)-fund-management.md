@@ -50,7 +50,8 @@ this will be available for final settlement/refund.
 # 5.0 Final settlement
 A DPS final settlement can be originated from different routes that you can select from the drop-down menu in the final settlement screen.
 
-<img width="371" alt="image" src="https://github.com/user-attachments/assets/22a2f66a-b2c4-4926-99e7-49f0b5afdd07">
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/dc599c9c-c21e-4ace-8377-eb79a8bdfa21">
+
 
 Depending on the route of the final settlement and age of the DPS account, the final settlement will be calculated automatically following the roles defined.
 
