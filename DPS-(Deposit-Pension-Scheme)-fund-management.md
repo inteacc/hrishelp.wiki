@@ -57,5 +57,6 @@ Depending on the route of the final settlement and age of the DPS account, the f
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/a46ad3d9-1e84-4c7e-b847-ecc78078e2cf">
 
+In case of separation, the final settlement document is created automatically when the separation case is approved in the system.
 
 This final settlement amount will be the payable to the employee which is settled by accounts and update is made accordingly.
