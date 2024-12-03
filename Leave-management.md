@@ -95,8 +95,34 @@ When the leave adjustment is approved the following actions will be executed by 
 * Apply to next payroll being processed as arrears salary
 
 
+# 7.0 Leave balance
+Leave balance can be accessed from both Employee self-service and HR leave admin menu.
+
+## 7.1. Leave balance - all excluding event based
+
+<img width="2046" alt="image" src="https://github.com/user-attachments/assets/dd29f994-c5eb-4b4e-83da-dc4c0174c952">
 
 
+## 7.2 Leave balance - event based leave
+
+The leave balance is displayed by Leave type and event i.e. if any employee has more than one event for the same leave type then it will be that many lines where each line will have respective info like event date, entitlement days, leave used etc.
+
+<img width="1789" alt="image" src="https://github.com/user-attachments/assets/0d1d68c9-e955-42f5-841c-22843acf6c3a">
+
+Here is details of each column above:
+
+| **Column**              | **Description**                                                                                                                                                                                                                 |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Employee Profile**     | Represents the employee's unique identifier and name. Example: `00000012 Morton`.                                                                                                                                            |
+| **Leave Profile Line**   | Specifies the type of leave associated with the employee. Example: `PL Paternity Leave` (indicating Paternity Leave).                                                                                                        |
+| **Event Date**           | The start date or reference date for the leave event. Example: `18/09/2024`.                                                                                                                                                 |
+| **Entitlement Days**     | The total number of leave days the employee is entitled to for this leave type. Example: `30`.                                                                                                                               |
+| **Leave Days Used**      | The number of leave days the employee has already used. Example: `0`.                                                                                                                                                        |
+| **In Process Days**      | The number of leave days currently in process or under review for approval. Example: `5`.                                                                                                                                    |
+| **Approved Days**        | The number of leave days approved but not yet used (leave dates are not over based on the current date). When any date is over, the day is added to **"Leave Days Used"**, and **"Approved Days"** is reduced automatically. |
+| **Lapsed Days**          | The number of leave days that have lapsed or expired without being used. Example: `0`.                                                                                                                                       |
+| **Balance Days**         | The days the employee can still apply for, which are within the entitlement and must be used before the leave expiry date. Example: `30`.                                                                                   |
+| **Leave Expiry Date**    | Calculated based on the event date and the validity days as per the respective leave rules. Example: `17/03/2025`.                                                                                                           |
 
 
 
@@ -211,23 +237,23 @@ Here, let's discuss what those fields mean.
 
 When the Leave Profile is defined as "Depends on event" for the option "Leave entitle type", the key fields for the leave type are as follows:
 
-## Event limit applicable
+## 10.3.1 Event limit applicable
 Each event has a limit on max number of leave days entitled
 
-## Days valid from the event date
+## 10.3.2 Days valid from the event date
 The number of days after the event date the leave entitlement has expired. 
 
-## Intermittent
+## 10.3.3 Intermittent
 If the employee can apply several applications for the same event. However, the event limit will still be applicable. The system will calculate the past leave days taken if any and compare with the leave days entitled.
 
-## Min days per schedule
+## 10.3.4 Min days per schedule
 When You choose intermittent leave type, use this option if there is any minimum number of days of leave taken
 
-## Max number of events
+## 10.3.5 Max number of events
 The maximum number of events per leave year entitled for leave days.
 
 
-# EVENT BASED LEAVE APPLICATION
+# 10.3.6 EVENT BASED LEAVE APPLICATION
 When the employees apply for the event-based leave application, the event date will be a mandatory field on the screen.
 
 <img width="1780" alt="image" src="https://github.com/user-attachments/assets/0f9a58b2-442e-4490-aa4e-7e606fef3770">
