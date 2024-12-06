@@ -229,7 +229,7 @@ Here, let's discuss what those fields mean.
 | 29  | **Workflow**      | Select the respective leave type's workflow here when you want the specific leave type will have the spepcific workflow. If you do not select the workflow in this field, the system will use the workflow of the respective category automatically which will be common across all leave types.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
 
-10.2.4.07 Post event limit type
+#### 10.2.4.07 Post event limit type
 
 Options:
 * 10 - Not applicable
