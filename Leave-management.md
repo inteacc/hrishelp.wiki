@@ -229,7 +229,19 @@ Here, let's discuss what those fields mean.
 | 29  | **Workflow**      | Select the respective leave type's workflow here when you want the specific leave type will have the spepcific workflow. If you do not select the workflow in this field, the system will use the workflow of the respective category automatically which will be common across all leave types.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
 
-#### 10.2.4.07 Post event limit type
+## 10.3 Event-based leave
+
+
+Event based leave solely depends on occurrence or non-occurrence of a specific event for which employees may qualify for leave (with/without pay).
+
+<img width="1201" alt="image" src="https://github.com/user-attachments/assets/3911ef9f-8fea-4e0a-880c-18ce6fbc6d73">
+
+Select option from "Leave entitle period" to identify during configuration of leave profiles if the leave is a event-based.
+
+### 10.3.1 Event limit
+Number of days limit, which is dependent on the option "event limit type" - Max days or actual. For example, if an employee is hospitalized the actual days may be granted as leave with pay in company policy.
+
+### 10.3.2 Post event limit type
 
 Options:
 * 10 - Not applicable
@@ -237,22 +249,10 @@ Options:
 * 30 - Min days in event limit
 
 
-<img width="1201" alt="image" src="https://github.com/user-attachments/assets/3911ef9f-8fea-4e0a-880c-18ce6fbc6d73">
-
 If 20 or 30 option is selected, the applicant will be prompted with post-event days. 
 * Use option 20 when the post event days is allowed in addition to the event days. Use case: Taking leave days after the employee has been released from the hospital. 
 * Use option 30 when the post event days is part of event limit but portion of it is enforced to be taken after the event date. Use case, minimum 60 days out of 180 days maternity leave entitled has to be taken after the birth of the child as a mandatory.
 
-
-# 10.3 EVENT BASED LEAVE
-
-
-<img width="1204" alt="image" src="https://github.com/user-attachments/assets/9b4ffcd5-9a51-40e1-96e8-202f6e96cae9">
-
-When the Leave Profile is defined as "Depends on event" for the option "Leave entitle type", the key fields for the leave type are as follows:
-
-## 10.3.1 Event limit applicable
-Each event has a limit on max number of leave days entitled
 
 ## 10.3.2 Days valid from the event date
 The number of days after the event date the leave entitlement has expired. 
