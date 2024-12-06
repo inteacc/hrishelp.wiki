@@ -189,7 +189,7 @@ As you may have noticed in the screenshot above, one leave profile generally hol
 
 To Create or modify the details configuration of a leave type, click on the create or edit button that will bring the following screen to maintain the leave type within the leave profile.
 
-<img width="1334" alt="image" src="https://github.com/user-attachments/assets/fef53d8e-39e5-41ac-b020-604f8ddcd6d8">
+<img width="1203" alt="image" src="https://github.com/user-attachments/assets/085f4846-4bb2-4e42-aecd-6c005cfeec05">
 
 
 Select the leave type and the characteristics of the leave type you want to configure with.
