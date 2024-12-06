@@ -231,12 +231,17 @@ Here, let's discuss what those fields mean.
 
 10.2.4.07 Post event limit type
 
-If 20 or 30 option is selected, the applicant will be prompted with post-event days. 
-* Use option 20 when the post event days is allowed in addition to the event days. Use case: Taking leave days after the employee has been released from the hospital. 
-* Use option 30 when the post event days is part of event limit but portion of it is enforced to be taken after the event date. Use case, minimum 60 days out of 180 days maternity leave entitled has to be taken after the birth of the child as a mandatory.
+Options:
+* 10 - Not applicable
+* 20 - Additional days limit
+* 30 - Min days in event limit
+
 
 <img width="1201" alt="image" src="https://github.com/user-attachments/assets/3911ef9f-8fea-4e0a-880c-18ce6fbc6d73">
 
+If 20 or 30 option is selected, the applicant will be prompted with post-event days. 
+* Use option 20 when the post event days is allowed in addition to the event days. Use case: Taking leave days after the employee has been released from the hospital. 
+* Use option 30 when the post event days is part of event limit but portion of it is enforced to be taken after the event date. Use case, minimum 60 days out of 180 days maternity leave entitled has to be taken after the birth of the child as a mandatory.
 
 
 # 10.3 EVENT BASED LEAVE
