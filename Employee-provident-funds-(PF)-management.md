@@ -41,8 +41,10 @@ The members can optionally withdraw their own membership. This is permanent, can
 
 
 Approval
+
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
 
+After the membership withdrawal (partial or full) is approved, accounts payable will be created automatically and let accounts department process the payments. 
 
 
 # 3.0 Contribution of the funds
