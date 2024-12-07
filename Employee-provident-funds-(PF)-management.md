@@ -1,15 +1,17 @@
-# 1.0 Fund category
+# Fund category
 Employee funds could be either of the following categories -
 * Provident fund
 * Gratuity fund
 * DPS fund
 
-# 2.0 Membership
+# PROVIDENT FUND
+
+# 1.0 Membership
 From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create the membership of those employees.
  
 <img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
 
-## 2.1 Fund profile and contribution rules
+## 1.1 Fund profile and contribution rules
 Different rules are defined for each fund created which is applicable to all the members equally.
 There are different rules and parameters configured like..
 
@@ -18,11 +20,29 @@ There are different rules and parameters configured like..
 - Control account: This registers a set of GL Accounts in order to prepare journals automatically.
 - Company: The company field registers the company, related to the fund
 
-## 2.2 Membership transfer
+## 1.2 Membership transfer
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
 
-## 2.3 Withdrawal of membership
+## 1.3 Withdrawal of membership
 A fund membership can be voluntarily withdrawn or terminated by the management or will be closed at the time of separation of the employee from the company.
+
+
+### 1.3.1 Partial withdrawal
+Provident fund can be withdrawn partially as follows which will be taken into consideration when the profit is distributed. This withdrawal is one way transaction, can't be returned to the trustee account anymore.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/b5e3c5d8-60be-4fca-a292-a4a14f87bfe2">
+
+
+### 1.3.1 Permanent withdrawal
+The members can optionally withdraw their own membership. This is permanent, can not be revoked.
+
+<img width="1765" alt="image" src="https://github.com/user-attachments/assets/dfb054cf-337e-49bc-8f37-974e48226415">
+
+
+
+Approval
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
+
 
 
 # 3.0 Contribution of the funds
