@@ -82,36 +82,8 @@ As explained in the [organization module](https://github.com/inteacc/hrishelp/wi
 The fund rule of the respective fund drives the entitlement and amount of benefits the employee will get.
 
 
-## Bank and cash accounts
+# 2.0 Investment
 
-### Bank-cash transactions
-Bank or cash transactions can be processed to deal with - 
-
-1 - General - payment of expenses and receipt of misc. revenues
-2 - Loan payments
-3 - Early loan repayments
-4 - Final settlements
-
-
-## General ledger
-When Bank cash entries are posted, general ledger details and Trust gl account balance is updated e.g. a Fund loan of 60,000 paid reflected as follows in the Trust GL account details:
-
-<img width="1766" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/db4d524e-5b32-440d-81cf-930699010e1f">
-
-
-### Journals
-Journals can be created manually for accounting closing apart from payroll interface journals.
-
-
-## Loan management
-Loan process overview:
-<img width="1530" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/517cbe3b-3b56-4e57-be90-dac391c88a07">
-
-
-## Collection of installments
-The collection of loan installments is totally automatic based on the loan payment schedule of the respective loan account. The loan installment collection from Payroll to Employee funds is interfaced into the Fund account. Like in the Contribution of funds, this data can be interfaced in 3 different alternative ways.
-
-## Investment
 Investment has two steps - 
 1. Bank-Cash entry for the investment made
 1. Creation of the investment account
@@ -120,6 +92,57 @@ When the invest entry (step 1 above) is approved, the corresponding investment a
 
 ### Investment renewal
 When renewed, the interest rate is updated so that the interest can be calculated accurately with relevant rates for the periods.
+
+
+# 3.0 Loan
+
+Loan process overview:
+<img width="1530" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/517cbe3b-3b56-4e57-be90-dac391c88a07">
+
+
+## Collection of instalments
+The collection of loan instalments is totally automatic based on the loan payment schedule of the respective loan account. The loan instalment collection from Payroll to Employee funds is interfaced into the Fund account. Like in the Contribution of funds, this data can be interfaced in 3 different alternative ways.
+
+
+
+# 4.0 Accounts payable
+The accounts payable module makes bridge between different transactions and payments by accounts department. For example, when the membership is withdrawn or the membership is closed due to separation, accounts payable is generated automatically when the original document (e.g. membership withdrawal) is approved
+
+
+
+# 5.0 Financial Accounts
+
+## 5.2 Profit distribution
+
+<img width="1764" alt="image" src="https://github.com/user-attachments/assets/9fb95e01-b364-45f9-b5d8-921f4893de6b">
+
+
+# 5.1 Bank-cash transactions
+
+Bank or cash transactions can be processed to deal with - 
+
+1 - General - payment of expenses and receipt of misc. revenues
+2 - Loan payments
+3 - Early loan repayments
+4 - A/P - Withdrawal of membership 
+5 - Final settlements
+
+### 6.1.1 General - payment of expenses and receipt of misc. revenues
+
+### 6.1.4 A/P - Withdrawal of membership
+
+
+
+## 6.2 General ledger
+When Bank cash entries are posted, general ledger details and Trust gl account balance is updated e.g. a Fund loan of 60,000 paid reflected as follows in the Trust GL account details:
+
+<img width="1766" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/db4d524e-5b32-440d-81cf-930699010e1f">
+
+
+### 6.3 Journals
+Journals can be created manually for accounting closing apart from payroll interface journals.
+
+
 
 ## Income/expense and Profit distribution
 
