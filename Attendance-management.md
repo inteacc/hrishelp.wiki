@@ -241,6 +241,24 @@ After the special holiday is created,  post from list screen. This process will 
 <img width="1788" alt="image" src="https://github.com/user-attachments/assets/ad81fcc0-7998-4ff2-95e1-2e4a73e56387">
 
 
+# 13.0 Workshift time override
+
+Sometimes, you may need to change the workshift time temporarily for a certain period, e.g. during ramadan, the shift working time is generally reduced. In order to avoid mass maintenance, you can use this option.
+
+<img width="2048" alt="image" src="https://github.com/user-attachments/assets/32346072-5f8f-49e4-a03b-fc1cde0db97a">
+
+## Steps
+Very simple steps -
+1. Just click on the "Load work shift" button to let all the work shifts loaded automatically. remove if any workshift is not relevant for this change
+1. Select respective Work shift and edit the new time and rules.
+
+
+Once this is approved, it it is ready to update the attendance summary in your attendance module for the period . 
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/17d3d40f-46d7-484d-a590-f1fb3640ab0d">
+
+
+
 # CONFIGURATION AND MASTER DATA
 
 # 20 Holiday and Holiday calendar
