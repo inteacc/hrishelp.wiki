@@ -38,6 +38,22 @@ The members can optionally withdraw their own membership. This is permanent, can
 
 <img width="1765" alt="image" src="https://github.com/user-attachments/assets/dfb054cf-337e-49bc-8f37-974e48226415">
 
+## 1.4 Membership on hold or unhold
+For any special reasons (e.g. employee on suspension) the membership of the employee can be on-hold.
+
+### Impact on payroll and deduction of PF contribution.
+When any membership is in "on-hold" status, PF contribution will be stopped and it will be started after the member status is "Active".
+
+<img width="1325" alt="image" src="https://github.com/user-attachments/assets/c924f405-f346-4ab9-964a-d6682961ab10">
+
+When Posted, the membership hold becomes effective and the member status becomes "on-hold".
+
+<img width="1072" alt="image" src="https://github.com/user-attachments/assets/59cf18df-c1b9-4383-85e1-333ecfb385b9">
+
+### 1.4.1 Unhold
+When the membership needs to be resumed to be active, somply select the on-hold member(s) and click "Post unhold". This will unhold the member and the status of the member will become "Active".
+
+<img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
 
 
 Approval
