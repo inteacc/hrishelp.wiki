@@ -38,7 +38,14 @@ The members can optionally withdraw their own membership. This is permanent, can
 
 <img width="1765" alt="image" src="https://github.com/user-attachments/assets/dfb054cf-337e-49bc-8f37-974e48226415">
 
-## 1.4 Membership on hold or unhold
+### 1.3.2 Approval
+
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
+
+After the membership withdrawal (partial or full) is approved, accounts payable will be created automatically and let accounts department process the payments. 
+
+
+## 1.4 Membership on hold or un-hold
 For any special reasons (e.g. employee on suspension) the membership of the employee can be on-hold.
 
 ### Impact on payroll and deduction of PF contribution.
@@ -56,11 +63,6 @@ When the membership needs to be resumed to be active, somply select the on-hold 
 <img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
 
 
-Approval
-
-<img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
-
-After the membership withdrawal (partial or full) is approved, accounts payable will be created automatically and let accounts department process the payments. 
 
 
 # 3.0 Contribution of the funds
