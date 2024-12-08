@@ -255,7 +255,8 @@ Very simple steps -
 
 Once this is approved, it it is ready to update the attendance summary in your attendance module for the period . 
 
-<img width="1766" alt="image" src="https://github.com/user-attachments/assets/17d3d40f-46d7-484d-a590-f1fb3640ab0d">
+<img width="1765" alt="image" src="https://github.com/user-attachments/assets/0c28be0e-2f10-4e11-9ac7-477face832d2">
+
 
 
 
