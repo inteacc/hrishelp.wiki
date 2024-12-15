@@ -155,12 +155,12 @@ There is an option to upload the payment certificate in pdf file format.
 # 6.0 RETURN SUBMISSION
 
 ## 6.1 Proof of submission of return
-
+Option to update the return submission information. 
 <img width="1624" alt="image" src="https://github.com/user-attachments/assets/e8476f4a-8769-4577-8b18-2356bc4082fc" />
 
 
 ## 6.2 List of employees not submitted the return
-
+This tab shows the list of tax payers not submitted the tax return submission information yet with the company. When submitted this list is updated automatically.
 <img width="1623" alt="image" src="https://github.com/user-attachments/assets/849851e6-a51a-4fee-9669-9af073a62c89" />
 
 
