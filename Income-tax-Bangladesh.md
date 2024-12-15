@@ -152,6 +152,18 @@ There is an option to upload the payment certificate in pdf file format.
 
 # 5.0 TREASURY CHALLAN
 
+# 6.0 RETURN SUBMISSION
+
+## 6.1 Proof of submission of return
+
+<img width="1624" alt="image" src="https://github.com/user-attachments/assets/e8476f4a-8769-4577-8b18-2356bc4082fc" />
+
+
+## 6.2 List of employees not submitted the return
+
+<img width="1623" alt="image" src="https://github.com/user-attachments/assets/849851e6-a51a-4fee-9669-9af073a62c89" />
+
+
 
 # 6.0 TAX CERTIFICATE AND REPORTS
 
