@@ -169,19 +169,35 @@ The auto distribution has following control and functionalities:
 * Refund amount, if any, is also populated in the screen to ensure data integrity
 
 
+# 6.0 Refund of excess deduction
+At the financial year end, when the new tax rule is published after the salary is processed, an option to recalculate tax and refund, if any, to employees outside payroll.
 
-# 6.0 RETURN SUBMISSION
+Recalculate tax after the year-end (if the salary is already processed for the last month of the income year) and generate refund advice for excess tax deducted, if any. Short-deduction will not be adjusted. This refund will be paid outside the payroll, but the tax amount will be netted off to calculate payment to the treasury. this refund calc will be done before the last payment to the treasury for the income year
 
-## 6.1 Proof of submission of return
+## 6.1 Calculate refund
+Create a Tax refund document and save. In List screen select the refund document line and click on "Calculate refund" to have the refunds calculated automatically:
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/e41576de-127c-42cc-af00-40dac765e5d8" />
+
+
+## 6.2 
+Display the detail screen to check or filter different employees having such refunds and payment status.
+
+<img width="1754" alt="image" src="https://github.com/user-attachments/assets/300acb61-1525-408b-bf5e-28c9f0aef0ec" />
+
+
+# 7.0 RETURN SUBMISSION
+
+## 7.1 Proof of submission of return
 Option to update the return submission information. 
 <img width="1624" alt="image" src="https://github.com/user-attachments/assets/e8476f4a-8769-4577-8b18-2356bc4082fc" />
 
 
-## 6.2 List of employees not submitted the return
+## 7.2 List of employees not submitted the return
 This tab shows the list of tax payers not submitted the tax return submission information yet with the company. When submitted this list is updated automatically.
 <img width="1623" alt="image" src="https://github.com/user-attachments/assets/849851e6-a51a-4fee-9669-9af073a62c89" />
 
 
 
-# 6.0 TAX CERTIFICATE AND REPORTS
+# 8.0 TAX CERTIFICATE AND REPORTS
 
