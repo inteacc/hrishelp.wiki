@@ -150,7 +150,23 @@ Any TDS paid by the employee during the income year, information will be updated
 
 There is an option to upload the payment certificate in pdf file format.
 
-# 5.0 TREASURY CHALLAN
+# 5.0 TDS Deposit / TREASURY CHALLAN
+Record the treasury challan when the TDS income tax is deposited into the central bank.
+When created, after selecting the company and the income year, 
+1. the system will automatically calculate the total amount collected from employees salary as income tax deduction, total amount paid to the treasury for the income year and net amount payable.
+1. Load employees and their respective TDS amount, paid amount etc.
+
+<img width="1612" alt="image" src="https://github.com/user-attachments/assets/590083b7-b1fe-4419-bdf3-36329fe939dd" />
+
+Paid amount is automatically distributed across employees.
+
+<img width="1902" alt="image" src="https://github.com/user-attachments/assets/0561efcc-54a1-429b-9b13-74ab4c3e9e78" />
+
+* The auto distribution has following control and functionalities:
+* Option to pay in full for selection of employees
+* Refund amount, if any, is also populated in the screen to ensure data integrity
+
+
 
 # 6.0 RETURN SUBMISSION
 
