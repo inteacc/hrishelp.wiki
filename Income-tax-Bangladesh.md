@@ -158,11 +158,13 @@ When created, after selecting the company and the income year,
 
 <img width="1612" alt="image" src="https://github.com/user-attachments/assets/590083b7-b1fe-4419-bdf3-36329fe939dd" />
 
+
 Paid amount is automatically distributed across employees.
 
 <img width="1902" alt="image" src="https://github.com/user-attachments/assets/0561efcc-54a1-429b-9b13-74ab4c3e9e78" />
 
-* The auto distribution has following control and functionalities:
+
+The auto distribution has following control and functionalities:
 * Option to pay in full for selection of employees
 * Refund amount, if any, is also populated in the screen to ensure data integrity
 
