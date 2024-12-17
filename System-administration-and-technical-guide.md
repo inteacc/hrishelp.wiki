@@ -1,9 +1,47 @@
 
-# 1 - Workflow
-## 1.1 Create the workflow profile for the screen
+# 1 - Security
 
 
-## 1.2 Configure workflow
+
+The security subsystem provides an easily configurable access control mechanism for your application. It is based on Spring Security and adds the following features:
+
+    Integration with your data model.
+
+        Permissions to invoke CRUD operations on entities and to view/modify specific entity attributes. For example, a user can view documents, but cannot create, update, or delete them, and can view all document attributes except amount.
+
+        Row-level access control restricts access to individual entity instances. For example, users can view documents that have been created in their department only.
+
+    Integration with UI.
+
+        Permissions to open UI views and see main menu items.
+
+        If a visual component like Text Field is bound to an entity attribute, it automatically becomes read-only or hidden depending on the current user rights to the attribute. Table actions are disabled if the corresponding CRUD operations are denied for the user.
+
+    Declarative definition of roles and permissions using annotated Java interfaces.
+
+    Ability to define roles and permissions at runtime and store them in the database.
+
+    User interface for viewing roles and permissions, assigning roles to users, and for creating runtime roles.
+
+
+
+Roles and Policies
+Below is a diagram that shows relationship between users, roles and policies.
+
+![image](https://github.com/user-attachments/assets/b55af6f8-d44e-41c1-a8d6-adeaf6724867)
+
+
+A user can have multiple roles of two distinct types: resource and row-level.
+
+Resource roles - give users permissions to specific objects and operations, that are denied by default. A user without resource roles has no permissions and cannot access the system.
+
+Row-level roles - in contrast, restrict access to particular entity instances. A user without row-level roles has access to all instances of an entity (if it is permitted by resource roles).
+
+Each role can define policies of different types. Policies specify a target object (a resource for resource permissions, an entity instance or group of instances for row-level policies) and a permission or restriction to apply to this object.
+
+![image](https://github.com/user-attachments/assets/7d2d3250-2a1f-4bfd-89cf-4fa3f136d1a0)
+
+
 
 
 
@@ -90,6 +128,8 @@ https://us06web.zoom.us/rec/share/D1TQx_XlPYAdG5cqC6sPY88Xvd0p3_MENZsUWAbcIdn395
 ## 2.4 Row level role
 
 Row-level roles allow you to restrict access to particular rows of data, in other words to entity instances.
+
+
 
 
 # 3.0 Background job
