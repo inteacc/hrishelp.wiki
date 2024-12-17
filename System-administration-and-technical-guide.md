@@ -134,6 +134,8 @@ Row-level roles allow you to restrict access to particular rows of data, in othe
 
 For example, when you use criteria Company code "RTM" and apply to any role, the user of the role will have access to only the company code defined.
 
+After you write the rule, click on the Check button to ensure, the syntax is correct.
+
 
 # 3.0 Background job
 You can schedule a background job to run a program to update the approval status of different documents e.g. When the workflow is fully approved/declined, the approval status of the original document e.g. Leave application, hiring request etc. to be updated automatically.
