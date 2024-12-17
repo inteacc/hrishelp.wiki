@@ -130,6 +130,9 @@ https://us06web.zoom.us/rec/share/D1TQx_XlPYAdG5cqC6sPY88Xvd0p3_MENZsUWAbcIdn395
 Row-level roles allow you to restrict access to particular rows of data, in other words to entity instances.
 
 
+<img width="1736" alt="image" src="https://github.com/user-attachments/assets/d6d158e7-5f69-4261-a037-1dd3b3be3c19" />
+
+For example, when you use criteria Company code "RTM" and apply to any role, the user of the role will have access to only the company code defined.
 
 
 # 3.0 Background job
