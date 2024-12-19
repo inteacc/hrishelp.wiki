@@ -2,7 +2,6 @@
 # 1 - Security
 
 
-
 The security subsystem provides an easily configurable access control mechanism for your application. It is based on Spring Security and adds the following features:
 
     Integration with your data model.
@@ -22,6 +21,11 @@ The security subsystem provides an easily configurable access control mechanism 
     Ability to define roles and permissions at runtime and store them in the database.
 
     User interface for viewing roles and permissions, assigning roles to users, and for creating runtime roles.
+
+
+A short demo video:
+
+GMT20241219-023237_Recording_2048x1152_Security role.mp4
 
 
 
