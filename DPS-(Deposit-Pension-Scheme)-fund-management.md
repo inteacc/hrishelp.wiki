@@ -63,7 +63,7 @@ This final settlement amount will be the payable to the employee which is settle
 
 # 6.0 Interest provision
 
-WHich clicked on the calculate button, this screen helps calculate interest provision automatically for all the individual DPS accounts.
+From interest provision screen, click on the calculate button, this will calculate the interest provision automatically for all the individual DPS accounts.
 
 <img width="2021" alt="image" src="https://github.com/user-attachments/assets/6dfa726c-b455-4145-95bd-cfc444480593">
 
