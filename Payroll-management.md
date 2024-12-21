@@ -56,26 +56,27 @@ A bonus order can be created for one or multiple companies and the "Selected" co
 
 If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
 
-## 1.3 Include arrear salary
-This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrear salary.
+## 1.3 Include arrears salary
+This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrears salary.
 
-The arrear details will be available to see in the menu Payroll > Salary incr arrear [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
+The arrears details will be available to see in the menu Payroll > Salary incr arrears [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
 
 
-### Arrear salary calculation
-The arrear salary will be calculated automatically by your Inteacc payroll system. 
-| When             | The arrear salary is calculated when the salary increment/promotion is posted to an employee's profile. |
+### Arrears salary calculation
+The arrears salary will be calculated automatically by your Inteacc payroll system. 
+| When             | The arrears salary is calculated when the salary increment/promotion is posted to an employee's profile. |
 |------------------|-------------------------------------------------------------------------------------------------------------|
-| What and How     | 1) Arrear salary monthly salary / 30 x days between the effective date and the start date of last salary set ready for payment |
-|                  | 2) Fund contribution: The contribution to all fund membership of the employee is also calculated and included in the arrear calculation |
+| What and How     | 1) Arrears salary monthly salary / 30 x days between the effective date and the start date of last salary set ready for payment |
+|                  | 2) Fund contribution: The contribution to all fund membership of the employee is also calculated and included in the arrears calculation |
 
 
-The arrear salary can be paid in any month's salary as per the arrear salary payment decision/rule of the company.
+The arrears salary can be paid in any month's salary as per the arrears salary payment decision/rule of the company.
 
 # 2.0 ALLOWANCES
-
+In Inteacc HCM payroll, allowances are completely configurable and entitlements can be defined as per company compensation structure and rules.
 
 # 3.0 DEDUCTIONS
+Like allowance, deductions are also driven fully automatic that follows the company rules as configured.
 
 ### 3.1 PF Deduction
 Deduction of provident fund contribution is done automatically based on the membership status, effective date of the employee and fund rules. The system supports membership effective from any date of the month, even fraction of months and the PF contribution is calculated on that basis.
