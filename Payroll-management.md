@@ -73,6 +73,18 @@ The arrear salary will be calculated automatically by your Inteacc payroll syste
 The arrear salary can be paid in any month's salary as per the arrear salary payment decision/rule of the company.
 
 
+## 1.4 DEDUCTIONS
+
+### 1.4.1 PF Deduction
+Deduction of provident fund contribution is done automatically based on the membership status, effective date of the employee and fund rules. The system supports membership effective from any date of the month, even fraction of months and the PF contribution is calculated on that basis.
+
+<img width="1734" alt="image" src="https://github.com/user-attachments/assets/02bd5871-b1b4-45b3-9c87-d2122c4b78de" />
+
+### 1.4.2 Loan instalment deduction
+Loan instalment deduction is also done automatically based on the status of loan account of the employee e.g. loan instalment schedule.
+
+
+
 # 2.0 PROCESS SALARY
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
 
