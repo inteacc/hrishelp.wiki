@@ -83,6 +83,11 @@ Deduction of provident fund contribution is done automatically based on the memb
 ### 1.4.2 Loan instalment deduction
 Loan instalment deduction is also done automatically based on the status of loan account of the employee e.g. loan instalment schedule.
 
+### 1.4.3 Late deduction
+Late deduction is processed automatically as per the company policy configured in the system. It can be combination or alone leave deduction and/or salary deduction following the "late deduction rule".
+
+### 1.4.4 Absent deduction
+Absent deduction is processed automatically as per the company policy configured in the system. It can be combination or alone leave deduction and/or salary deduction following the "late deduction rule".
 
 
 # 2.0 PROCESS SALARY
