@@ -144,7 +144,7 @@ Subject to user authorization, you can create, edit and maintain different filte
 
 
 
-# 5.0 SALARY PAYMENT
+# 6.0 SALARY PAYMENT
 After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
 
 
@@ -162,21 +162,21 @@ Select the company, respective Bank account, or Mobile bank account (from where 
 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
-## 5.1 Payment method config
+## 6.1 Payment method config
 You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
 <img width="685" alt="image" src="https://github.com/user-attachments/assets/b195697d-6f35-47fc-9272-682cc0e55685">
 
-### 5.1.1 Payroll Payment method
+### 6.1.1 Payroll Payment method
 From Master data > Payroll 
 <img width="1713" alt="image" src="https://github.com/user-attachments/assets/4b23b0cd-64d5-4e8a-94ba-5848cb8d40c8">
 
-### 5.1.2 Allowance payment method map
+### 6.1.2 Allowance payment method map
 From Payroll >
 When the default payment method is selected at the Allowance level, maintain this table to assign the payment method per Allowance.
 <img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
 
 
-### 5.1.3 Employee - allowance - payment method map
+### 6.1.3 Employee - allowance - payment method map
 
 From payroll
 This option is used only for exceptions to the Allowance-Payment method map.
@@ -184,12 +184,12 @@ This option is used only for exceptions to the Allowance-Payment method map.
 <img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
 
 
-## 5.2 
+## 6.2 
 
 
 
 
-# 6.0 PAYROLL COST ALLOCATION
+# 7.0 PAYROLL COST ALLOCATION
 The payroll cost can be allocated to different cost centers/projects based on the associated section/project of the individual employees.
 
 The steps are:
@@ -199,12 +199,12 @@ The steps are:
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/1db90088-c602-4c5a-9770-a7cf6169c850">
 
-## 6.1 Assign cost centre to section
+## 7.1 Assign cost centre to section
 
 <img width="1268" alt="image" src="https://github.com/user-attachments/assets/5898eeab-58b8-406d-8bd5-663d38302880">
 
 
-## 6.2 Reallocation of employee cost to other cost centres
+## 7.2 Reallocation of employee cost to other cost centres
 
 Since every employee profile has section / project assigned, the system automatically assigned the respective employee's payroll cost 100% to the default cost centre.
 
@@ -214,17 +214,17 @@ However, in some cases, one employee's payroll cost requires to be allocated to 
 
 After you set the reallocation %, the system will automatically update the remaining % to the default cost centre. Thus the payroll cost is directly allocated to different cost centres for each and every employees.
 
-## 6.3 Allocation of payroll cost
+## 7.3 Allocation of payroll cost
 
 
-# 7.0 CONFIGURATION AND MASTER DATA
+# 8.0 CONFIGURATION AND MASTER DATA
 Payroll is calculated through four different routes:
 - Salary pay scale/pay structure
 - Allowance rates
 - Allowance Empl
 - Manual entry
 
-## 7.1 Salary pay scale/payscale structure
+## 8.1 Salary pay scale/payscale structure
 Salary structure is defined to have a standard breakdown of total salary into components. 
 
 The salary payscale or payscale structure is selected in the employee profile to have the breakdown of gross salary into allowances -
@@ -232,6 +232,27 @@ The salary payscale or payscale structure is selected in the employee profile to
 
 Depending on the configuration of the payscale the total salary amount may be broken down into allowances automatically-
 <img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
+
+
+# 9.0 ALLOWANCE CONFIGURATION
+Allowances may have one of the following strategies:
+1. Managed in payscale
+1. Calculated on dynamic attributes
+1. Calc with allowance rates
+1. Manual entry
+1. Employee specific special
+1. Arrears sub-total
+
+## 9.1 Managed in payscale
+Define this when the allowance is managed in payscale.
+
+<img width="1738" alt="image" src="https://github.com/user-attachments/assets/8bea67a1-ec70-4adc-9af5-f0bba0950d4d" />
+
+Example of such allowances are: Basic salary, house rent, conveyance, medical etc.
+When you create payscal structure, allowances with this strategy will be available for selection.
+
+<img width="1738" alt="image" src="https://github.com/user-attachments/assets/7301dd72-c178-47fd-9af2-686385c43ce7" />
+
 
 
 ## 7.2 ALLOWANCE RATES
