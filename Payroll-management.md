@@ -92,35 +92,9 @@ Late deduction is processed automatically as per the company policy configured i
 ### 3.4 Absent deduction
 Absent deduction is processed automatically as per the company policy configured in the system. It can be combination or alone leave deduction and/or salary deduction following the "late deduction rule".
 
+# 4.0 SALARY ON-HOLD AND RELEASE
 
-# 4.0 PROCESS SALARY
-After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
-
-<img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
-
-Select the "Salary payscale" by clicking on the checkbox on the left column, you will find all available option buttons are activated.
- 
-<img width="170" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/befdb8d8-9fe4-4c53-a58c-ce0940c68a29">
-
-Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
-
-## 4.1 VIEW SALARY
-Once the salary is processed (calc payroll as above), you can select the salary payscale and click on "Edit" button to open the "salary payscale" where you will find a 2nd tab on top named "Salary details" and one table in the bottom of the screen showing the Journal.
-
-When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
-<img width="1360" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/0f22dda7-65f7-4ebc-81a2-07c5d70c9099">
-
-The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by clicking, then the salary breakdown of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
-
-### Filtering
-In general, you may have hundreds or thousands of employees in one company + operating location, therefore, you will often need to filter employees. In this screen you will find filter options as follows:
-
-<img width="521" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/290f8b8b-b485-487b-9199-04c99ca001ff">
-
-Subject to user authorization, you can create, edit and maintain different filtering options and use when you/any user needs. This is fully user-definable and flexible.
-
-
-### Salary on-hold
+## 4.1 Salary on-hold
 The salary of an employee can be on hold in the event of the following:
 * When the [employee separation](https://github.com/inteacc/erphelp/wiki/Organization-and-compensation#05-employee-separation) is initiated
 * Manually putting the salary of any employee on hold
@@ -131,8 +105,37 @@ The on-hold salary can be released anytime before the salary payment is created 
 
 If the payment has been created from the salary payscale, you can not release the on-hold salary to include it in the salary and payment anymore to keep consistency and control. In such cases, you will always have the option to create a Salary payment from salary on hold. 
 
-### Salary on hold for final settlement
+## 4.2 Salary on hold for final settlement
 In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
+
+
+# 5.0 PROCESS SALARY
+After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
+
+<img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
+
+Select the "Salary payscale" by clicking on the checkbox on the left column, you will find all available option buttons are activated.
+ 
+<img width="170" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/befdb8d8-9fe4-4c53-a58c-ce0940c68a29">
+
+Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
+
+## 5.1 VIEW SALARY
+Once the salary is processed (calc payroll as above), you can select the salary payscale and click on "Edit" button to open the "salary payscale" where you will find a 2nd tab on top named "Salary details" and one table in the bottom of the screen showing the Journal.
+
+When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
+<img width="1360" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/0f22dda7-65f7-4ebc-81a2-07c5d70c9099">
+
+The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by clicking, then the salary breakdown of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
+
+## 5.2 Filtering
+In general, you may have hundreds or thousands of employees in one company + operating location, therefore, you will often need to filter employees. In this screen you will find filter options as follows:
+
+<img width="521" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/290f8b8b-b485-487b-9199-04c99ca001ff">
+
+Subject to user authorization, you can create, edit and maintain different filtering options and use when you/any user needs. This is fully user-definable and flexible.
+
+
 
 
 # 5.0 SALARY PAYMENT
