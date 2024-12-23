@@ -134,6 +134,10 @@ The accounts payable module makes bridge between different transactions and paym
 
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/9fb95e01-b364-45f9-b5d8-921f4893de6b">
 
+The fund balance be considered either a) independent of loan and b) net of loan amount for profit distribution. Check the appropriate option in fund rules as indicated below.
+
+<img width="1740" alt="image" src="https://github.com/user-attachments/assets/8aa00d33-5555-46ee-989b-17920cc12e8f" />
+
 
 # 5.1 Bank-cash transactions
 
