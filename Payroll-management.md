@@ -254,9 +254,20 @@ When you create payscal structure, allowances with this strategy will be availab
 <img width="1738" alt="image" src="https://github.com/user-attachments/assets/7301dd72-c178-47fd-9af2-686385c43ce7" />
 
 
+## 9.2 Calculated on dynamic attributes
 
-## 7.2 ALLOWANCE RATES
+The allowances or deductions which are not part of the salary structure but calculated on specific attributes are configured as follows:
+
+<img width="1740" alt="image" src="https://github.com/user-attachments/assets/47e53f98-547b-40a3-b523-03a086a56981" />
+
+Examples: PF contribution, DPS Contribution, Payroll tax deduction, Festival bonus etc.
+
+
+## 9.3 Calculated with allowance rate
+
 Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
+
+<img width="1639" alt="image" src="https://github.com/user-attachments/assets/bfbda4b5-a6d6-42ad-9772-05bcb927580a" />
 
 For example, overtime pay is dependent on number of hours the employee worked over the standard working hours. This type of salary component can be defined by you as a user with appropriate access rights. Some examples are:
 
@@ -299,42 +310,42 @@ Allowance: The selected allowance is used by the payroll system reflecting the s
 
 Calc on: Select the pre-defined [calculation methods](https://github.com/inteacc/hrishelp/wiki/Payroll-management#calc-method) of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
 
-### 7.2.2 Special allowance
+### 9.3.2 Special allowance
 
-#### 7.2.2.1 Allowance
+#### 9.3.2.1 Allowance
 Special allowance based on loan or specific approval e.g. Motorcycle allowance where the rate per month is dependent on the levels or some other criteria as definable.
 
 <img width="1482" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c3ba5885-524a-4af8-9207-1fcd0cad0817">
 
-#### 7.2.2.2 Levels
+#### 9.3.2.2 Levels
 Levels, which are user definable can be used to set different rates per level. e.g. Usage level of motorcycles for official purposes may give the option to set different amounts of allowance.
 
 <img width="779" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d233b3e6-7a7c-43aa-9251-9dda0cef4d59">
 
-#### 7.2.2.3 Special allowance rule
+#### 9.3.2.3 Special allowance rule
 
 Define allowance amount based on the levels
 <img width="1359" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c8c98f7d-e729-439b-9b55-5a8d13b0c4c5">
 
 
-#### 7.2.2.4 Loan type and special allowance
+#### 9.3.2.4 Loan type and special allowance
 If there is any special loan type that lets employees claim specific allowance then the loan type to be defined will indicate this.
 
 <img width="1553" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/081494e6-5412-462c-97f2-bca64e9753d7">
 
-#### 7.2.2.5 Loan and related special allowance
+#### 9.3.2.5 Loan and related special allowance
 When any specific loan has a direct link to a specific allowance, the application for that particular loan type will require the level of usage to assign appropriate allowance for the respective employee e.g. Motorcycle loan by which an employee may be entitled to an allowance and the amount may vary based on usage level. This level is selected at the time of application for the loan type.
 
 <img width="1205" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a0c782ca-ea9b-4acc-addb-38cf337a1c13">
 
-#### 7.2.2.6 Application for Special Allowance Entitlement
+#### 9.3.2.6 Application for Special Allowance Entitlement
 If the employee doesn't have any loan associated with the special allowance, the applicant may qualify for a special allowance with a different rate, for which the employee may apply using this option. 
  
 <img width="1468" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/fc0b06b9-6a31-442b-a1f1-59ea3184379a">
 
 If there is any loan active related to this special allowance (e.g. Motorcycle loan) this application process will automatically check and prevent from applying.
 
-#### 7.2.2.7 Special allowance and loan with subsidy defined by rule
+#### 9.3.2.7 Special allowance and loan with subsidy defined by rule
 When the Allowance is not related to usage level but directly linked to the amount defined e.g. per Employee grade or employee group etc. then the configuration will be very similar to the above except the "Spl Allowance Cat" in "Spl Allow rule". e.g. mobile device loan, car loan etc. where loan installment subsidy is paid by the company at the rate defined by employee grade or so.
 
 Please see below how is it configured in a few simple steps:
@@ -365,7 +376,23 @@ Create the corresponding "Allowance rate" in the Payroll module.
 Now you are all set. The system will start adding the device subsidy according to the employee's respective grade or group as defined automatically. If the employee's grade is changed, the system will automatically start calculating the allowance as per the new grade of the employee, no manual action is needed.
 
 
-#### 7.2.2.8 AllowanceRate - special
+## 9.4 Manual entry
+In your Inteacc payroll system, most of the allowances are configured to work dynamically without any manual steps. However, as exceptional cases, you may need to use manual way of managing some allowance for which you can use this option.
+
+When the allowance is calculated with this Manual entry strategy, the allowance will be available to use in manual entry.
+
+<img width="1522" alt="image" src="https://github.com/user-attachments/assets/38778383-401c-4f1c-80c1-f84c87d02885" />
+
+For example: Donation, Distance allowance, Transportation deduction, Day care charge, performance bonus etc.
+
+## 9.5 Employee specific special (AllowanceEmpl)
+
+<img width="1282" alt="image" src="https://github.com/user-attachments/assets/f7de3ca5-1dee-4715-a78a-696c86ff2a45" />
+
+The employee-specific allowances and deductions are processed in this option. Enter info per employee. 
+<img width="1505" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/14838d09-3461-4130-af66-27ad90081f94">
+
+#### 9.5.1 AllowanceRate - special
 
 <img width="1356" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4df069d9-e62c-4364-b060-0fb02148de4c">
 
@@ -383,10 +410,6 @@ You can define any exception for any specific employees from the above configura
 
 Use cases: When one or more employees are entitled to get specific allowances/deductions but they do not fall under the employee category entitled to. In such cases, include them. Another example of inclusion could be, that one or more employees are entitled to have the allowance/deductions calculated differently, then include them here with the specific calculation method. On the contrary, you can exclude one or more employees who fall under the employee category/payroll group who are entitled to have an allowance/deductions.
 
-## 7.3 AllowanceEmpl
-The employee-specific allowances and deductions are processed in this option. Enter info per employee. 
-<img width="1505" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/14838d09-3461-4130-af66-27ad90081f94">
-
 There are different criteria can be used as follows:
 
 <img width="803" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/70963e22-fa2c-4754-b0b0-13dc7fe5e710">
@@ -400,14 +423,9 @@ When the rate type "Allowance" is selected, you will have the option to select t
 When the rate type "Ceiling rate" is selected, you will have the option to select the rate table which is considered to be the ceiling amount to be deducted from the actual expense incurred. Thus, if the actual expense is more than the ceiling rate, the additional amount is to be deducted from the salary.  
 
 
-## 7.4 Salary manual entry
-The allowance defined to be paid manually is available for selection in this screen and update the amount manually.
-
-<img width="1513" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f5511a17-9d58-4ff8-b326-c1fb320af7f5">
- 
 
 
-## 8.0 Payroll rules
+## 10.0 Payroll rules
 
 Create and maintain one payroll rule for every company. The menu option is located in **Master data > Payroll**.
 
@@ -497,7 +515,7 @@ A payroll rule configuration is used to steer different calculations and busines
                                                                                                |
 
 
-## 9.0 Payscale structure
+## 11.0 Payscale structure
 
 The pay scale structure defines how the total salary of an employee is structured and calculations are made. 
 <br/>
@@ -510,9 +528,9 @@ The pay scale structure defines how the total salary of an employee is structure
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
-## 9.1 Pay scales and Pay structure
+## 11.1 Pay scales and Pay structure
 
-### 9.1.1 Payscale structure
+### 11.1.1 Payscale structure
 Payscale structure can defined with different options like 
 1) Secondary payment i.e. a portion of salary is paid through cash
 2) With or without a salary band. Salary bands can be of two different types i.e. min-max or fixed salary per slab.
@@ -521,52 +539,52 @@ Payscale structure can defined with different options like
 
 The allowances, as components of the salary can be defined to be % of Basic, % of gross salary etc. It can also be defined as fixed. Both allowance and deductions can be defined at the salary structure level.
 
-### 9.1.2 Payscale
+### 11.1.2 Payscale
 Salay payscale can be defined using the payscale structure if needed.
 
-## 10.0 Bonus rules and entitlements
+## 12.0 Bonus rules and entitlements
 
-### 10.1 Bonus list
+### 12.1 Bonus list
 
 You may create as many bonus events as you may have in the company. 
 
 <img width="471" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ca95ae9a-37b1-4b17-bcd6-bcd873383c7a">
 
 
-### 10.2 Empl Bonus Entitlement - default rules
+### 12.2 Empl Bonus Entitlement - default rules
 When a company disburses bonuses during religious vacation time, it needs to link the bonus pay plan with the respective employees religion. This table is used to map. When an employee has only one religious event or holiday and bonus while the employee is entitled to get more than one bonus, the 1st bonus is paid during the employee's respective religious vacation and the 2nd one is paid in another event.
 
 
-### 10.3 Bonus entitlements
+### 12.3 Bonus entitlements
 Like salary, bonus is also defined per employee. In order to make it easy, you can use the refresh button on the list screen of Empl Bonus entitlement of employees as below. This will automatically load active employees who are new and not defined yet. The calculation base is automatically filled in which you can change if needed. The number of bonuses (per year) is set to 0 for newly loaded employees. Based on the terms of employment HR user will update the number of bonuses.
 
 <img width="1756" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d1dd205d-38c4-4a84-8180-8b88af6de115">
 
 When the bonus order is created to process the bonus, this bonus entitlement file will be used in combination with the Bonus religion map.
 
-### 10.4 Bonus entitlement exception
+### 12.4 Bonus entitlement exception
 For any exception to the above rules, the bonus option and list of bonuses have to be selected in the Employee profile
 
 <img width="1972" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/96099a30-fa13-41fd-bd00-0295985b52bc">
 
 
-# 11.0 PROVISIONS
-## 11.1 Insurance Provisions
+# 13.0 PROVISIONS
+## 13.1 Insurance Provisions
 Monthly calculation of the provision for insurance per employee
 
-### 11.1.1 Provision rate and criteria
+### 13.1.1 Provision rate and criteria
 
 Update employee category-wise monthly provision amount
 <img width="1069" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/5a1c1bb2-c576-44de-b123-2f5ca9c5210a">
 
 
-### 11.2 Healthcare insurance provision
+### 13.2 Healthcare insurance provision
 In Employee Provision Insurance, click "Refresh", and you will prompted to select the type of provision and date (that indicates the month).
 
 <img width="1677" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2bf3f292-d025-4430-a968-7dca3419a371">
 
 
-### 11.3 Life insurance provision
+### 13.3 Life insurance provision
 
 For the life-insurance provision like the Healthcare insurance provision, select the respective EmplProvision from the pop-up after clicking the "Refresh" button, it will automatically calculate the provision per employee @ provision per employee per month.
 
