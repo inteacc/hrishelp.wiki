@@ -75,6 +75,12 @@ The arrears salary can be paid in any month's salary as per the arrears salary p
 # 2.0 ALLOWANCES
 In Inteacc HCM payroll, allowances are completely configurable and entitlements can be defined as per company compensation structure and rules.
 
+Allowances can be managed in few different ways depending on the needs based on the company's compensation policy. The allowance management strategies are as follows:
+
+<img width="591" alt="image" src="https://github.com/user-attachments/assets/0a577d4f-b391-496f-bc59-7d8d7c16a9d6" />
+
+This has been explained in the configuration section of this document.
+
 # 3.0 DEDUCTIONS
 Like allowance, deductions are also driven fully automatic that follows the company rules as configured.
 
