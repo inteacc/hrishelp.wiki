@@ -209,6 +209,8 @@ Select the edit screen as indicated above to update the payment accounts.
 
 Process this to post the payment. Once this process is executed, the payment by the method of the related salary payment is locked and no further changes can be done.
 
+Menu: Payroll > Salary payment by method
+
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/2497190f-d5a6-4dd3-81d7-c3f4c6e65cde" />
 
 Once this process is done, the respective payroll payment is ready for processing the accounting journals.
