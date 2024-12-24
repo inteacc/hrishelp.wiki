@@ -110,6 +110,7 @@ The salary of an employee can be on hold in the event of the following:
 
 
 Salary on-hold:
+
 <img width="1586" alt="image" src="https://github.com/user-attachments/assets/a1d178b1-2b17-4f43-a317-8401803184c8" />
 
 
