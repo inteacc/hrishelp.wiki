@@ -197,7 +197,8 @@ As you see there are two fields in the above screen empty, the "Bank cash accoun
 
 Based on the payment method, the selection option will be filtered automatically, e.g. Bank, Cash, Mobile banking, Bikash etc. Select the respective account for disbursement of salary.
 
-<img width="1790" alt="image" src="https://github.com/user-attachments/assets/bdf71fba-cd74-4262-a77d-04657ad7336a" />
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/33a88d63-447c-4110-aa32-5c312578a644" />
+
 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
