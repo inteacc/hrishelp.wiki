@@ -119,6 +119,8 @@ If the payment has been created from the salary payscale, you can not release th
 
 <img width="1579" alt="image" src="https://github.com/user-attachments/assets/f5a23049-0ddf-4ed5-88bc-f9979f6664d5" />
 
+When the salary of any employees put on hold, if the payroll for the month is processed but the payment is not created, then the payroll is automatically turned out to be "Calc pending" in order to ensure that the payroll is recalculated before the payment is created. This no employees' salary will pass-through while it is actually on-hold status.
+
 
 ## 4.2 Salary on hold for final settlement
 In case of final settlement, the process will automatically include the unpaid salary (on-hold) in the final settlement calculation.
