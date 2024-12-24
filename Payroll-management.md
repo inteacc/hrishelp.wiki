@@ -181,6 +181,7 @@ After the salary is processed, the next step is Salary payment. Before you can c
 
 ### A Salary payment can be consisting of one or more Salary pay scales.
 
+Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
 <img width="1551" alt="image" src="https://github.com/user-attachments/assets/741a4fd9-65fb-49b4-8b69-e2e595aea7c1" />
 
@@ -193,14 +194,15 @@ When the selection screen is popped-up after clicking the "Select payscale payro
 
 As you see there are two fields in the above screen empty, the "Bank cash account" and "Payment posting date" will be populated only when you go to the next step and select the respective account for payment execution as below.
 
-## 6.3 Payment
+## 6.3 Payment method and account
 
-Based on the payment method, the selection option will be filtered automatically, e.g. Bank, Cash, Mobile banking, Bikash etc. Select the respective account for disbursement of salary.
+When a salary payment is created the system automatically summarizes the payment amount by payment method applicable automatically according to the configuration.
 
-<img width="1766" alt="image" src="https://github.com/user-attachments/assets/33a88d63-447c-4110-aa32-5c312578a644" />
+The next step would be to select the payment account which will be filtered automatically based on the respective payment method, e.g. Bank, Cash, Mobile banking, Bikash etc. Select the respective account for disbursement of salary.
 
+<img width="1769" alt="image" src="https://github.com/user-attachments/assets/cd34a202-79c2-40ab-9a51-9621c3bc5dc8" />
 
-Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
+Select the edit screen as indicated above to update the payment accounts.
 
 
 ## 6.4 Post payment
