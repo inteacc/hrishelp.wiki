@@ -163,6 +163,8 @@ Subject to user authorization, you can create, edit and maintain different filte
 
 
 # 6.0 SALARY PAYMENT
+
+## 6.1 Ready for payment
 After the salary is processed, the next step is Salary payment. Before you can create a "salary payment" entry, the salary payscale has to be ready for payment by clicking the button "".
 
 
@@ -170,39 +172,43 @@ After the salary is processed, the next step is Salary payment. Before you can c
 
 <br/>
 <br/>
-A Salary payment can be consisting of one or more Salary pay scales.
 
 
-<img width="1799" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/f1bbd8cc-2fcf-472b-9108-aa126551441e">
+## 6.2 Salary payment creation
+
+<img width="2044" alt="image" src="https://github.com/user-attachments/assets/794f5bae-c5a6-499e-8f60-dcc6c03006f7" />
 
 
-Select the company, respective Bank account, or Mobile bank account (from where the amounts are to be paid) will be selected automatically. But you can reselect it when the company may have multiple accounts to choose from and also the Contact person, etc.
+### A Salary payment can be consisting of one or more Salary pay scales.
+
+
+<img width="1551" alt="image" src="https://github.com/user-attachments/assets/741a4fd9-65fb-49b4-8b69-e2e595aea7c1" />
+
+When the selection screen is popped-up after clicking the "Select payscale payroll" button, you will see only those salary payscale that is ready for payment and payment is not created yet. Select the relevant Salary payscale item from the list that will populate the following:
+
+* Show the selected salary payscale
+* Load the payment methods and respective total amount per method
+
+<img width="1543" alt="image" src="https://github.com/user-attachments/assets/8b53cadc-3bd8-457f-a04a-b87a94fb892b" />
+
+As you see there are two fields in the above screen empty, the "Bank cash account" and "Payment posting date" will be populated only when you go to the next step and select the respective account for payment execution as below.
+
+## 6.3 Payment
+
+Based on the payment method, the selection option will be filtered automatically, e.g. Bank, Cash, Mobile banking, Bikash etc. Select the respective account for disbursement of salary.
+
+<img width="1790" alt="image" src="https://github.com/user-attachments/assets/bdf71fba-cd74-4262-a77d-04657ad7336a" />
 
 Once you have selected the above info, you can select the Salary payscale to be paid. You can select one or more salary payscale. When Salary payment is processed, the salary on-hold employees are excluded from payment. In such cases, when you want to make payment to the employees on hold, you can include one or multiple on-hold salaries in one payment.
 
-## 6.1 Payment method config
-You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
-<img width="685" alt="image" src="https://github.com/user-attachments/assets/b195697d-6f35-47fc-9272-682cc0e55685">
 
-### 6.1.1 Payroll Payment method
-From Master data > Payroll 
-<img width="1713" alt="image" src="https://github.com/user-attachments/assets/4b23b0cd-64d5-4e8a-94ba-5848cb8d40c8">
+## 6.4 Post payment
 
-### 6.1.2 Allowance payment method map
-From Payroll >
-When the default payment method is selected at the Allowance level, maintain this table to assign the payment method per Allowance.
-<img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
+Process this to post the payment. Once this process is executed, the payment by the method of the related salary payment is locked and no further changes can be done.
 
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/2497190f-d5a6-4dd3-81d7-c3f4c6e65cde" />
 
-### 6.1.3 Employee - allowance - payment method map
-
-From payroll
-This option is used only for exceptions to the Allowance-Payment method map.
-
-<img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
-
-
-## 6.2 
+Once this process is done, the respective payroll payment is ready for processing the accounting journals.
 
 
 
@@ -236,13 +242,14 @@ After you set the reallocation %, the system will automatically update the remai
 
 
 # 8.0 CONFIGURATION AND MASTER DATA
-Payroll is calculated through four different routes:
+
+## 8.1 Payroll is calculated through four different routes:
 - Salary pay scale/pay structure
 - Allowance rates
 - Allowance Empl
 - Manual entry
 
-## 8.1 Salary pay scale/payscale structure
+### 8.1.1 Salary pay scale/payscale structure
 Salary structure is defined to have a standard breakdown of total salary into components. 
 
 The salary payscale or payscale structure is selected in the employee profile to have the breakdown of gross salary into allowances -
@@ -250,6 +257,29 @@ The salary payscale or payscale structure is selected in the employee profile to
 
 Depending on the configuration of the payscale the total salary amount may be broken down into allowances automatically-
 <img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
+
+
+## 8.2 Payment method configuration
+You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
+<img width="685" alt="image" src="https://github.com/user-attachments/assets/b195697d-6f35-47fc-9272-682cc0e55685">
+
+### 8.2.1 Payroll Payment method
+From Master data > Payroll 
+<img width="1713" alt="image" src="https://github.com/user-attachments/assets/4b23b0cd-64d5-4e8a-94ba-5848cb8d40c8">
+
+### 8.2.2 Allowance payment method map
+From Payroll >
+When the default payment method is selected at the Allowance level, maintain this table to assign the payment method per Allowance.
+<img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
+
+
+### 8.2.3 Employee - allowance - payment method map
+
+From payroll
+This option is used only for exceptions to the Allowance-Payment method map.
+
+<img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
+
 
 
 # 9.0 ALLOWANCE CONFIGURATION
