@@ -108,6 +108,8 @@ The salary of an employee can be on hold in the event of the following:
 ### Employee separation process automatically put on hold the salary
 <img width="1575" alt="image" src="https://github.com/user-attachments/assets/3e4871d2-0a6b-4a29-b481-6bdc86d22ef3" />
 
+
+Salary on-hold:
 <img width="1586" alt="image" src="https://github.com/user-attachments/assets/a1d178b1-2b17-4f43-a317-8401803184c8" />
 
 
