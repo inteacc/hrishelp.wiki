@@ -259,6 +259,29 @@ This process will allocate employment cost (CTC - Cost to company) into differen
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/1a277dd0-2bfb-4ee9-8e5f-f4f01d3ced0e" />
 
+# 8.0 PAYROLL RECONCILIATION
+
+## 8.1 Create reconciliation
+
+Create Payroll reconciliation by selecting the base and the salary payscale to be reconciled.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/9010e01a-2fa7-485e-ad47-4d20bae9c8a9" />
+
+## 8.2 Calculate the reconciliation
+
+Click the refresh button to calculate/recalculate the reconcialiation - 
+
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/f9f23591-bf8f-4e96-b0c9-7fbdf15dc8ae" />
+
+## 8.3 Display reconciliation
+
+<img width="1764" alt="image" src="https://github.com/user-attachments/assets/ecf8f518-ca75-4dbe-ba38-b318975eedbf" />
+
+
+Display changes by employees and change type - 
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/06ee853d-8a88-4ef6-8647-98a6e8be3584" />
+
 
 # 8.0 CONFIGURATION AND MASTER DATA
 
