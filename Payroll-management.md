@@ -255,6 +255,10 @@ After you set the reallocation %, the system will automatically update the remai
 
 ## 7.3 Allocation of payroll cost
 
+This process will allocate employment cost (CTC - Cost to company) into different sections/projects. The process will also generate journals for posting to the general ledger.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/1a277dd0-2bfb-4ee9-8e5f-f4f01d3ced0e" />
+
 
 # 8.0 CONFIGURATION AND MASTER DATA
 
