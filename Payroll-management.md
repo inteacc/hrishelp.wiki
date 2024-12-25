@@ -283,7 +283,7 @@ Display changes by employees and change type -
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/06ee853d-8a88-4ef6-8647-98a6e8be3584" />
 
 
-# 8.0 CONFIGURATION AND MASTER DATA
+# 20.0 CONFIGURATION AND MASTER DATA
 
 ## 8.1 Payroll is calculated through four different routes:
 - Salary pay scale/pay structure
@@ -291,7 +291,7 @@ Display changes by employees and change type -
 - Allowance Empl
 - Manual entry
 
-### 8.1.1 Salary pay scale/payscale structure
+### 20.1.1 Salary pay scale/payscale structure
 Salary structure is defined to have a standard breakdown of total salary into components. 
 
 The salary payscale or payscale structure is selected in the employee profile to have the breakdown of gross salary into allowances -
@@ -301,21 +301,21 @@ Depending on the configuration of the payscale the total salary amount may be br
 <img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
 
 
-## 8.2 Payment method configuration
+## 20.2 Payment method configuration
 You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
 <img width="685" alt="image" src="https://github.com/user-attachments/assets/b195697d-6f35-47fc-9272-682cc0e55685">
 
-### 8.2.1 Payroll Payment method
+### 20.2.1 Payroll Payment method
 From Master data > Payroll 
 <img width="1713" alt="image" src="https://github.com/user-attachments/assets/4b23b0cd-64d5-4e8a-94ba-5848cb8d40c8">
 
-### 8.2.2 Allowance payment method map
+### 20.2.2 Allowance payment method map
 From Payroll >
 When the default payment method is selected at the Allowance level, maintain this table to assign the payment method per Allowance.
 <img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
 
 
-### 8.2.3 Employee - allowance - payment method map
+### 20.2.3 Employee - allowance - payment method map
 
 From payroll
 This option is used only for exceptions to the Allowance-Payment method map.
@@ -324,7 +324,7 @@ This option is used only for exceptions to the Allowance-Payment method map.
 
 
 
-# 9.0 ALLOWANCE CONFIGURATION
+# 21.0 ALLOWANCE CONFIGURATION
 Allowances may have one of the following strategies:
 1. Managed in payscale
 1. Calculated on dynamic attributes
@@ -333,7 +333,7 @@ Allowances may have one of the following strategies:
 1. Employee specific special
 1. Arrears sub-total
 
-## 9.1 Managed in payscale
+## 21.1 Managed in payscale
 Define this when the allowance is managed in payscale.
 
 <img width="1738" alt="image" src="https://github.com/user-attachments/assets/8bea67a1-ec70-4adc-9af5-f0bba0950d4d" />
@@ -344,7 +344,7 @@ When you create payscal structure, allowances with this strategy will be availab
 <img width="1738" alt="image" src="https://github.com/user-attachments/assets/7301dd72-c178-47fd-9af2-686385c43ce7" />
 
 
-## 9.2 Calculated on dynamic attributes
+## 21.2 Calculated on dynamic attributes
 
 The allowances or deductions which are not part of the salary structure but calculated on specific attributes are configured as follows:
 
@@ -353,7 +353,7 @@ The allowances or deductions which are not part of the salary structure but calc
 Examples: PF contribution, DPS Contribution, Payroll tax deduction, Festival bonus etc.
 
 
-## 9.3 Calculated with allowance rate
+## 21.3 Calculated with allowance rate
 
 Generally, the main salary is defined in the pay scale of the employees or a lump-sum amount in a smaller number of cases while the pay scale can be fixed or dynamic. Apart from such payscale-defined salary, if your organization has some other allowances or deductions which is calculated on specific variables then you can use the process defined in this section.
 
@@ -400,42 +400,42 @@ Allowance: The selected allowance is used by the payroll system reflecting the s
 
 Calc on: Select the pre-defined [calculation methods](https://github.com/inteacc/hrishelp/wiki/Payroll-management#calc-method) of the allowance. For example, overtime is calculated on "Hours of overtime work", night allowance is calculated on the number of nights the employee worked, etc.
 
-### 9.3.2 Special allowance
+### 21.3.2 Special allowance
 
-#### 9.3.2.1 Allowance
+#### 21.3.2.1 Allowance
 Special allowance based on loan or specific approval e.g. Motorcycle allowance where the rate per month is dependent on the levels or some other criteria as definable.
 
 <img width="1482" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c3ba5885-524a-4af8-9207-1fcd0cad0817">
 
-#### 9.3.2.2 Levels
+#### 21.3.2.2 Levels
 Levels, which are user definable can be used to set different rates per level. e.g. Usage level of motorcycles for official purposes may give the option to set different amounts of allowance.
 
 <img width="779" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d233b3e6-7a7c-43aa-9251-9dda0cef4d59">
 
-#### 9.3.2.3 Special allowance rule
+#### 21.3.2.3 Special allowance rule
 
 Define allowance amount based on the levels
 <img width="1359" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/c8c98f7d-e729-439b-9b55-5a8d13b0c4c5">
 
 
-#### 9.3.2.4 Loan type and special allowance
+#### 21.3.2.4 Loan type and special allowance
 If there is any special loan type that lets employees claim specific allowance then the loan type to be defined will indicate this.
 
 <img width="1553" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/081494e6-5412-462c-97f2-bca64e9753d7">
 
-#### 9.3.2.5 Loan and related special allowance
+#### 21.3.2.5 Loan and related special allowance
 When any specific loan has a direct link to a specific allowance, the application for that particular loan type will require the level of usage to assign appropriate allowance for the respective employee e.g. Motorcycle loan by which an employee may be entitled to an allowance and the amount may vary based on usage level. This level is selected at the time of application for the loan type.
 
 <img width="1205" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a0c782ca-ea9b-4acc-addb-38cf337a1c13">
 
-#### 9.3.2.6 Application for Special Allowance Entitlement
+#### 21.3.2.6 Application for Special Allowance Entitlement
 If the employee doesn't have any loan associated with the special allowance, the applicant may qualify for a special allowance with a different rate, for which the employee may apply using this option. 
  
 <img width="1468" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/fc0b06b9-6a31-442b-a1f1-59ea3184379a">
 
 If there is any loan active related to this special allowance (e.g. Motorcycle loan) this application process will automatically check and prevent from applying.
 
-#### 9.3.2.7 Special allowance and loan with subsidy defined by rule
+#### 21.3.2.7 Special allowance and loan with subsidy defined by rule
 When the Allowance is not related to usage level but directly linked to the amount defined e.g. per Employee grade or employee group etc. then the configuration will be very similar to the above except the "Spl Allowance Cat" in "Spl Allow rule". e.g. mobile device loan, car loan etc. where loan installment subsidy is paid by the company at the rate defined by employee grade or so.
 
 Please see below how is it configured in a few simple steps:
@@ -466,7 +466,7 @@ Create the corresponding "Allowance rate" in the Payroll module.
 Now you are all set. The system will start adding the device subsidy according to the employee's respective grade or group as defined automatically. If the employee's grade is changed, the system will automatically start calculating the allowance as per the new grade of the employee, no manual action is needed.
 
 
-## 9.4 Manual entry
+## 21.4 Manual entry
 In your Inteacc payroll system, most of the allowances are configured to work dynamically without any manual steps. However, as exceptional cases, you may need to use manual way of managing some allowance for which you can use this option.
 
 When the allowance is calculated with this Manual entry strategy, the allowance will be available to use in manual entry.
@@ -475,14 +475,14 @@ When the allowance is calculated with this Manual entry strategy, the allowance 
 
 For example: Donation, Distance allowance, Transportation deduction, Day care charge, performance bonus etc.
 
-## 9.5 Employee specific special (AllowanceEmpl)
+## 21.5 Employee specific special (AllowanceEmpl)
 
 <img width="1282" alt="image" src="https://github.com/user-attachments/assets/f7de3ca5-1dee-4715-a78a-696c86ff2a45" />
 
 The employee-specific allowances and deductions are processed in this option. Enter info per employee. 
 <img width="1505" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/14838d09-3461-4130-af66-27ad90081f94">
 
-#### 9.5.1 AllowanceRate - special
+#### 21.5.1 AllowanceRate - special
 
 <img width="1356" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/4df069d9-e62c-4364-b060-0fb02148de4c">
 
@@ -514,8 +514,7 @@ When the rate type "Ceiling rate" is selected, you will have the option to selec
 
 
 
-
-## 10.0 Payroll rules
+## 22.0 Payroll rules
 
 Create and maintain one payroll rule for every company. The menu option is located in **Master data > Payroll**.
 
@@ -605,7 +604,7 @@ A payroll rule configuration is used to steer different calculations and busines
                                                                                                |
 
 
-## 11.0 Payscale structure
+## 23.0 Payscale structure
 
 The pay scale structure defines how the total salary of an employee is structured and calculations are made. 
 <br/>
@@ -618,9 +617,9 @@ The pay scale structure defines how the total salary of an employee is structure
 
 After defining the rest of the attributes, click on the "Load allowance" button, allowances will be automatically loaded.
 
-## 11.1 Pay scales and Pay structure
+## 23.1 Pay scales and Pay structure
 
-### 11.1.1 Payscale structure
+### 23.1.1 Payscale structure
 Payscale structure can defined with different options like 
 1) Secondary payment i.e. a portion of salary is paid through cash
 2) With or without a salary band. Salary bands can be of two different types i.e. min-max or fixed salary per slab.
@@ -629,58 +628,58 @@ Payscale structure can defined with different options like
 
 The allowances, as components of the salary can be defined to be % of Basic, % of gross salary etc. It can also be defined as fixed. Both allowance and deductions can be defined at the salary structure level.
 
-### 11.1.2 Payscale
+### 23.1.2 Payscale
 Salay payscale can be defined using the payscale structure if needed.
 
-## 12.0 Bonus rules and entitlements
+## 24.0 Bonus rules and entitlements
 
-### 12.1 Bonus list
+### 24.1 Bonus list
 
 You may create as many bonus events as you may have in the company. 
 
 <img width="471" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ca95ae9a-37b1-4b17-bcd6-bcd873383c7a">
 
 
-### 12.2 Empl Bonus Entitlement - default rules
+### 24.2 Empl Bonus Entitlement - default rules
 When a company disburses bonuses during religious vacation time, it needs to link the bonus pay plan with the respective employees religion. This table is used to map. When an employee has only one religious event or holiday and bonus while the employee is entitled to get more than one bonus, the 1st bonus is paid during the employee's respective religious vacation and the 2nd one is paid in another event.
 
 
-### 12.3 Bonus entitlements
+### 24.3 Bonus entitlements
 Like salary, bonus is also defined per employee. In order to make it easy, you can use the refresh button on the list screen of Empl Bonus entitlement of employees as below. This will automatically load active employees who are new and not defined yet. The calculation base is automatically filled in which you can change if needed. The number of bonuses (per year) is set to 0 for newly loaded employees. Based on the terms of employment HR user will update the number of bonuses.
 
 <img width="1756" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/d1dd205d-38c4-4a84-8180-8b88af6de115">
 
 When the bonus order is created to process the bonus, this bonus entitlement file will be used in combination with the Bonus religion map.
 
-### 12.4 Bonus entitlement exception
+### 24.4 Bonus entitlement exception
 For any exception to the above rules, the bonus option and list of bonuses have to be selected in the Employee profile
 
 <img width="1972" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/96099a30-fa13-41fd-bd00-0295985b52bc">
 
 
-# 13.0 PROVISIONS
+# 25.0 PROVISIONS
 ## 13.1 Insurance Provisions
 Monthly calculation of the provision for insurance per employee
 
-### 13.1.1 Provision rate and criteria
+### 25.1.1 Provision rate and criteria
 
 Update employee category-wise monthly provision amount
 <img width="1069" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/5a1c1bb2-c576-44de-b123-2f5ca9c5210a">
 
 
-### 13.2 Healthcare insurance provision
+### 25.2 Healthcare insurance provision
 In Employee Provision Insurance, click "Refresh", and you will prompted to select the type of provision and date (that indicates the month).
 
 <img width="1677" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2bf3f292-d025-4430-a968-7dca3419a371">
 
 
-### 13.3 Life insurance provision
+### 25.3 Life insurance provision
 
 For the life-insurance provision like the Healthcare insurance provision, select the respective EmplProvision from the pop-up after clicking the "Refresh" button, it will automatically calculate the provision per employee @ provision per employee per month.
 
-## 20.0 Master data
+## 26.0 Master data
 
-### 20.1 Allowance
+### 26.1 Allowance
 
 Allowances are defined as master data with some important attributes that drive how the respective allowances are used and amount is calculated.
 
@@ -702,14 +701,14 @@ When you create any new Allowance, do not forget to map it with the GL Account i
 
 
 
-### 20.2 Control account Pr
+### 26.2 Control account Pr
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
 
 
-### 20.3 OT rounding rules
+### 26.3 OT rounding rules
 Defines how the overtime hours are rounded to the nearest decimal places.
 
-### 20.4 Calc method
+### 26.4 Calc method
 The calculation method is user-definable and can configure the system. A calculation method can be used in one or multiple calculation process in payroll systems e.g. overtime allowance, earned leave allowances etc.
 
 Here is a snapshot of typical calculation methods.
