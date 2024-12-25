@@ -1,6 +1,10 @@
 # 1.0 Payroll processing
 
 ## OVERVIEW of Inteacc payroll systems
+
+<img width="1331" alt="image" src="https://github.com/user-attachments/assets/bcac3567-a39a-401e-9a5a-47a0e6e1967d" />
+
+
 The payroll is based on the following key processes:
 | Sl | Key steps/processes |
 |----|------------------------------------------------------------------------|
