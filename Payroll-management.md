@@ -204,8 +204,14 @@ The next step would be to select the payment account which will be filtered auto
 
 Select the edit screen as indicated above to update the payment accounts.
 
+## 6.4 Payment done
+After the payment of one or all payment methods are processed e.g. payment advice sent to the Bank, update this status to keep the salary advice and status exact same. After you update the payment as done, the Salary payment will be locked to revert.
 
-## 6.4 Post payment
+<img width="1757" alt="image" src="https://github.com/user-attachments/assets/73209e2c-25dd-4674-9790-51c51799b55f" />
+
+If the "payment done" is updated, the Salary payment is ready for posting.
+
+## 6.5 Post payment
 
 Process this to post the payment. Once this process is executed, the payment by the method of the related salary payment is locked and no further changes can be done.
 
