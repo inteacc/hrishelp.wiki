@@ -133,7 +133,7 @@ When the separation is approved, the following activities will be initiated auto
 
 The detail entitlement and calculation is explained in the respective module's documentation.
 
-This has been explained in the [fund module](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management#40-final-settlement).
+This has been explained in section 6.8 and the [fund module](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management#40-final-settlement).
 
 ### 6.5.1 Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
@@ -152,6 +152,23 @@ Net amount payment is calculated across funds and salary payable.
 | 3   | When final settlement is Approved.                         | a) **Employee profile**: Status becomes "Separated" <br> b) **Job Position status**: "Separated" | The Job position becomes vacant. Manager's manager becomes the manager of direct report employees | Job position is now officially open for hiring |
 | 4   | If the separation process is initiated with FS clearance.  | Both the employee profile status and job status become "Separated". | The Job position becomes vacant. Manager's manager becomes the manager of direct report employees | Job position is open for hiring |
 | 5   | When the separated position is filled in  | Both the employee profile status and job status become "Active".  | The employees manager is restored from manager's manager for those positions reported directly to manager's manager during vacancy  | - |
+
+
+## 6.8 Final settlement
+When an employee's separation with the company is approved, final settlement is initiated automatically.
+
+<img width="1760" alt="image" src="https://github.com/user-attachments/assets/3b05c693-4678-453e-9c72-ec2a9b5935d9" />
+
+In final settlement, a number of different account is taken into consideration within the final settlement process as below: 
+
+* Notice pay days and amount calculation, with option to waive the notice pay penalty, if any
+* Earned leave days and amount calculation
+* Unpaid salaries and bonus
+* Loan balance (Company and provident fund), if any
+* Provident fund balance
+* Gratuity fund balance
+* DPS fund balance (if any)
+
 
 # 7.0 Suspension
 
