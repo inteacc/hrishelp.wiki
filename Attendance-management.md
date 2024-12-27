@@ -418,7 +418,16 @@ When you have done the above config and plan, the system will automatically gath
 
 <img width="1794" alt="image" src="https://github.com/user-attachments/assets/c52102fb-c7be-468e-9fb1-375afe112e88">
 
-## 25.6 Overtime in Payroll
+## 25.6 Overtime Rounding rule
+
+OT rounding rule help managing different rules for rounding up/down of overtime hours. When creating the OT rounding rule, make sure it starts from 0 60 minutes.
+
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/0bbeec7f-cc9e-40ae-bbd7-750cfae91379" />
+
+The OT rounding rule is selected from Workshifts to be effective and of course overtime is only calculated when the employee is entitled to get overtime which is defined at the employee profile level.
+
+
+## 25.7 Overtime in Payroll
 If you manage the overtime schedule, employees and overtime hours will be controlled through the overtime schedule i.e. only those employees who are included in the overtime schedule will be allowed to get overtime for the maximum hours scheduled for that date.
 
 # 26.0 Late notification config.
