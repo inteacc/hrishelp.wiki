@@ -29,6 +29,8 @@ Generally, the monthly installments are deducted from salary automatically every
 <img width="966" alt="image" src="https://github.com/user-attachments/assets/e375f3e8-8ac1-46e2-8eca-edcd92bbfc60" />
 
 
+Instalment payment transaction:
+
 <img width="2022" alt="image" src="https://github.com/user-attachments/assets/c9d6c4b7-993b-42f0-98c8-596ee1476caa">
 
 ## 3.1 Penalty collection due to delay 
