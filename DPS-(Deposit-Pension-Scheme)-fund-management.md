@@ -13,6 +13,9 @@ In case of self-service, when you submit, approval workflow will be initiated fo
 Same process above, in this case, the admin user will have option to select employee. Upload manual application, if applicable, in PDF.
 In case of application submitted by the admin user, the presumption is that it is a manual application which has been approved already, therefore, it will have approved status automatically.
 
+<img width="1225" alt="image" src="https://github.com/user-attachments/assets/e2330caa-a3c1-4c79-bcaf-2fe318ad0522" />
+
+
 # 2.0 DPS Account
 The next step is, the employee deposit's the first month's amount direct into respective fund's bank account or cash to accounts who then creates the entry and DPS account is opened accordingly.
 
@@ -22,6 +25,9 @@ The nominee in the DPS application will automatically loaded into the DPS accoun
 
 # 3.0 Instalment payment
 Generally, the monthly installments are deducted from salary automatically every month. However, sometimes, employees may need to deposit outside the payroll process e.g. long leave without pay. In such events, the accounts team will receive the payment.
+
+<img width="966" alt="image" src="https://github.com/user-attachments/assets/e375f3e8-8ac1-46e2-8eca-edcd92bbfc60" />
+
 
 <img width="2022" alt="image" src="https://github.com/user-attachments/assets/c9d6c4b7-993b-42f0-98c8-596ee1476caa">
 
