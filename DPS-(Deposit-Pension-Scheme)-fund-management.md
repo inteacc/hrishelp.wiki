@@ -124,7 +124,7 @@ Menu: Master data > Employee fund > Fund rules
 
 
 
-## 10.1 Eligibility
+## 10.2 Eligibility
 
 Menu path: DPS Fund > DPS Schemes
 
@@ -133,14 +133,14 @@ You may select the Employee category criteria for the employees to be qualified 
 <img width="1443" alt="image" src="https://github.com/user-attachments/assets/02f5881a-91bf-4607-9d0e-67ee9a08b284" />
 
 
-## 10.2 Scheme and maturity amounts
+## 10.3 Scheme and maturity amounts
 
 Define different monthly instalment amounts, years of terms and the final payment amount.
 
 <img width="1452" alt="image" src="https://github.com/user-attachments/assets/4abc3a1a-2f38-48b4-968c-e28ede00ff3a" />
 
 
-## 10.3 DPS Early close rules
+## 10.4 DPS Early close rules
 
 Predefined interest rate for different ages of DPS account for calculation of interest.
 
