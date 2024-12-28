@@ -86,3 +86,25 @@ From interest provision screen, click on the calculate button, this will calcula
 
 <img width="2021" alt="image" src="https://github.com/user-attachments/assets/6dfa726c-b455-4145-95bd-cfc444480593">
 
+# 10.0 Configuration and master data
+
+## 10.1 Eligibility
+You may select the Employee category criteria for the employees to be qualified for an application. 
+
+<img width="1443" alt="image" src="https://github.com/user-attachments/assets/02f5881a-91bf-4607-9d0e-67ee9a08b284" />
+
+
+## 10.2 Scheme and maturity amounts
+
+Define different monthly instalment amounts, years of terms and the final payment amount.
+
+<img width="1452" alt="image" src="https://github.com/user-attachments/assets/4abc3a1a-2f38-48b4-968c-e28ede00ff3a" />
+
+
+## 10.3 DPS Early close rules
+
+Predefined interest rate for different ages of DPS account for calculation of interest.
+
+<img width="1448" alt="image" src="https://github.com/user-attachments/assets/c094e9d8-b5e8-478f-a3e0-75baf2e24089" />
+
+
