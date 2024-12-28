@@ -58,6 +58,9 @@ this will be available for final settlement/refund.
 # 5.0 Final settlement
 A DPS final settlement can be originated from different routes that you can select from the drop-down menu in the final settlement screen.
 
+<img width="1366" alt="image" src="https://github.com/user-attachments/assets/ee194ad5-c845-48a4-abe5-18af90adebf2" />
+
+
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/dc599c9c-c21e-4ace-8377-eb79a8bdfa21">
 
 
