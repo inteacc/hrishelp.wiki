@@ -90,6 +90,7 @@ From interest provision screen, click on the calculate button, this will calcula
 
 ## 10.1 Fund rule
 
+Menu: Master data > Employee fund > Fund rules
 
 <img width="1450" alt="image" src="https://github.com/user-attachments/assets/0ecae9ed-afcb-4f4d-9305-4f71ce27fc9d" />
 
@@ -124,6 +125,9 @@ From interest provision screen, click on the calculate button, this will calcula
 
 
 ## 10.1 Eligibility
+
+Menu path: DPS Fund > DPS Schemes
+
 You may select the Employee category criteria for the employees to be qualified for an application. 
 
 <img width="1443" alt="image" src="https://github.com/user-attachments/assets/02f5881a-91bf-4607-9d0e-67ee9a08b284" />
