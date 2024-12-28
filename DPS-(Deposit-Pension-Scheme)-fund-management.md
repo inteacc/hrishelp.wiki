@@ -88,6 +88,42 @@ From interest provision screen, click on the calculate button, this will calcula
 
 # 10.0 Configuration and master data
 
+## 10.1 Fund rule
+
+
+<img width="1450" alt="image" src="https://github.com/user-attachments/assets/0ecae9ed-afcb-4f4d-9305-4f71ce27fc9d" />
+
+# Fund Rule Details
+
+## Form Fields
+- **Employee fund profile**: DPS DPS Fund
+- **Rounding rule**: No rounding
+- **Max DPS acct no**: 5
+- **Allowance final settle**: (Linked allowance)
+- **Allowance prov**: 5656 DPS Provision
+- **Apply retire date criteria**: ✅
+- **Retirement age**: 60
+- **DPS installment criteria**: DPS contribution and loan inst max 50% of gross salary
+
+---
+
+## Fund Final Settlement Rule Table
+
+| Separation Type | Job Len Month From | Job Len Month Less Than | End of Term Benefit Except | Profit Percent | Description |
+|------------------|--------------------|--------------------------|----------------------------|----------------|-------------|
+| Retirement       | 0                  | 12                       | False                      | 0              |             |
+| Retirement       | 12                 | 60                       | False                      | 7              |             |
+| Retirement       | 60                 | 120                      | False                      | 9              |             |
+| Redundancy       | 0                  | 12                       | False                      | 0              |             |
+| Redundancy       | 12                 | 60                       | False                      | 7              |             |
+| Redundancy       | 60                 | 120                      | True                       | 7              |             |
+| Resignation      | 0                  | 12                       | False                      | 0              |             |
+| Resignation      | 12                 | 60                       | False                      | 7              |             |
+| Termination      | 0                  | 12                       | False                      | 0              |             |
+| Termination      | 60                 | 120                      | False                      | 9              |             |
+
+
+
 ## 10.1 Eligibility
 You may select the Employee category criteria for the employees to be qualified for an application. 
 
