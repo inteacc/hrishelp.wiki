@@ -93,9 +93,8 @@ From interest provision screen, click on the calculate button, this will calcula
 
 <img width="1450" alt="image" src="https://github.com/user-attachments/assets/0ecae9ed-afcb-4f4d-9305-4f71ce27fc9d" />
 
-# Fund Rule Details
 
-## Form Fields
+## Fund rule field details
 - **Employee fund profile**: DPS DPS Fund
 - **Rounding rule**: No rounding
 - **Max DPS acct no**: 5
