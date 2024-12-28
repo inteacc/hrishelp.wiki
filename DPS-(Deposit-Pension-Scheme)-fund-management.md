@@ -56,6 +56,9 @@ When DPS is cancelled, a cancellation document will be created automatically as 
 this will be available for final settlement/refund.
 
 # 5.0 Final settlement
+
+## 5.1 Final settlement document
+
 A DPS final settlement can be originated from different routes that you can select from the drop-down menu in the final settlement screen.
 
 <img width="1366" alt="image" src="https://github.com/user-attachments/assets/ee194ad5-c845-48a4-abe5-18af90adebf2" />
@@ -65,6 +68,9 @@ A DPS final settlement can be originated from different routes that you can sele
 
 
 Depending on the route of the final settlement and age of the DPS account, the final settlement will be calculated automatically following the roles defined.
+
+## 5.2 Payment
+While the payment of DPS account remains the functionality of accounting system, there is an option to update the payment information of the final settlement of the DPS account.
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/a46ad3d9-1e84-4c7e-b847-ecc78078e2cf">
 
