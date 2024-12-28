@@ -1,6 +1,9 @@
 # 1.0 DPS account application
 Employees can submit application through self-service menu only themselves or through DPS admin user.
 
+<img width="1225" alt="image" src="https://github.com/user-attachments/assets/e2330caa-a3c1-4c79-bcaf-2fe318ad0522" />
+
+
 ## 1.1 Self-service
 When applying through self-service, the automatic selected employee name will be the user's own name.
 Update related fields e.g. DPS fund, scheme, monthly deposit, nominee(s) etc.
@@ -13,7 +16,6 @@ In case of self-service, when you submit, approval workflow will be initiated fo
 Same process above, in this case, the admin user will have option to select employee. Upload manual application, if applicable, in PDF.
 In case of application submitted by the admin user, the presumption is that it is a manual application which has been approved already, therefore, it will have approved status automatically.
 
-<img width="1225" alt="image" src="https://github.com/user-attachments/assets/e2330caa-a3c1-4c79-bcaf-2fe318ad0522" />
 
 
 # 2.0 DPS Account
