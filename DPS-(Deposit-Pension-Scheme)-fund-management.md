@@ -50,21 +50,27 @@ This option provides -
 * Visibility of the DPS accounts where the monthly installments are unpaid (> max missed payments), if any
 * Option to put on hold the DPS account for cancellation process, or revert it even.
 
+<img width="2048" alt="image" src="https://github.com/user-attachments/assets/ba133dbc-072f-424b-b9fb-54d857763c5f">
+
 
 ## 4.1 Hold DPS
 Any DPS having number of installments unpaid > max missed payments, can be put on hold for installment deductions by the DPS admin user.
 
-<img width="2048" alt="image" src="https://github.com/user-attachments/assets/ba133dbc-072f-424b-b9fb-54d857763c5f">
+<img width="1658" alt="image" src="https://github.com/user-attachments/assets/bf1547ae-7e30-42eb-97bb-7250d69aa8bb" />
 
 
 ## 4.2 Unhold DPS
 Any on-hold DPS can be unhold by the DPS admin user.
 
+<img width="1659" alt="image" src="https://github.com/user-attachments/assets/d3b05d28-03c3-42a0-8a60-7821617e09ca" />
+
 
 ## 4.3 Cancellation
 After the DPS account is put on hold, you will have option to cancel as appropriate. Select the radio button "on-hold" to display all the on-hold DPS accounts, select the DPS account when the "Cancel" button will be activated as shown in the screen-shot below. 
 
-<img width="1795" alt="image" src="https://github.com/user-attachments/assets/b9dd024e-6c7d-4274-a5c2-59056896efdb">
+<img width="1659" alt="image" src="https://github.com/user-attachments/assets/7939f956-f544-44e6-b0d5-4957ec3a867e" />
+
+
 
 When DPS is cancelled, a cancellation document will be created automatically as below:
 
