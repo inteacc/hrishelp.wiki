@@ -68,6 +68,8 @@ When the membership needs to be resumed to be active, somply select the on-hold 
 # 3.0 Contribution of the funds
 The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. 
 
+<img width="1686" alt="image" src="https://github.com/user-attachments/assets/6ae3ee38-8abe-4148-9567-edafdd17f3b6" />
+
 ### Payroll interface journals
 The deduction and fund loan recovery data is interfaced with members' accounts of the fund electronically with a "One-click" process that updates 
 - Members' Account detail
