@@ -50,10 +50,12 @@ This option provides -
 * Visibility of the DPS accounts where the monthly installments are unpaid (> max missed payments), if any
 * Option to put on hold the DPS account for cancellation process, or revert it even.
 
-<img width="2048" alt="image" src="https://github.com/user-attachments/assets/ba133dbc-072f-424b-b9fb-54d857763c5f">
 
 ## 4.1 Hold DPS
 Any DPS having number of installments unpaid > max missed payments, can be put on hold for installment deductions by the DPS admin user.
+
+<img width="2048" alt="image" src="https://github.com/user-attachments/assets/ba133dbc-072f-424b-b9fb-54d857763c5f">
+
 
 ## 4.2 Unhold DPS
 Any on-hold DPS can be unhold by the DPS admin user.
