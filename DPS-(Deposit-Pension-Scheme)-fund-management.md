@@ -40,13 +40,26 @@ The Installment payment outside the payroll process described above will automat
 
 # 4.0 DPS Unpaid and on-hold
 
+There is an option in the system to show the list of DPS of which instalments are unpaid more than the months defined (max missed payment) in the DPS fund profile:
+
+<img width="1791" alt="image" src="https://github.com/user-attachments/assets/30f42882-c566-4ab9-aa94-b9437862a13a" />
+
+The max missed payment is calculated from number of installments falling under any date before the current date and unpaid.
+
 This option provides -
-* Visibility of the DPS accounts where the monthly installments are unpaid, if any
+* Visibility of the DPS accounts where the monthly installments are unpaid (> max missed payments), if any
 * Option to put on hold the DPS account for cancellation process, or revert it even.
 
 <img width="2048" alt="image" src="https://github.com/user-attachments/assets/ba133dbc-072f-424b-b9fb-54d857763c5f">
 
-## 4.1 Cancellation
+## 4.1 Hold DPS
+Any DPS having number of installments unpaid > max missed payments, can be put on hold for installment deductions by the DPS admin user.
+
+## 4.2 Unhold DPS
+Any on-hold DPS can be unhold by the DPS admin user.
+
+
+## 4.3 Cancellation
 After the DPS account is put on hold, you will have option to cancel as appropriate. Select the radio button "on-hold" to display all the on-hold DPS accounts, select the DPS account when the "Cancel" button will be activated as shown in the screen-shot below. 
 
 <img width="1795" alt="image" src="https://github.com/user-attachments/assets/b9dd024e-6c7d-4274-a5c2-59056896efdb">
