@@ -39,7 +39,7 @@ This can be advance payment or payment with a fees defined in the configuration.
 ## 3.2 Penalty collection due to delay 
 The Installment payment outside the payroll process described above will automatically deduct the late payment penalty, if applicable.
 
-# 4.0 DPS Unpaid and on-hold
+# 4.0 DPS Unpaid, on-hold and cancellation
 
 There is an option in the system to show the list of DPS of which instalments are unpaid more than the months defined (max missed payment) in the DPS fund profile:
 
