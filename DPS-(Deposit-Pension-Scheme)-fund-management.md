@@ -30,12 +30,13 @@ Generally, the monthly installments are deducted from salary automatically every
 
 <img width="966" alt="image" src="https://github.com/user-attachments/assets/e375f3e8-8ac1-46e2-8eca-edcd92bbfc60" />
 
+This can be advance payment or payment with a fees defined in the configuration.
 
-Instalment payment transaction:
+## 3.1 Instalment payment transaction:
 
 <img width="2022" alt="image" src="https://github.com/user-attachments/assets/c9d6c4b7-993b-42f0-98c8-596ee1476caa">
 
-## 3.1 Penalty collection due to delay 
+## 3.2 Penalty collection due to delay 
 The Installment payment outside the payroll process described above will automatically deduct the late payment penalty, if applicable.
 
 # 4.0 DPS Unpaid and on-hold
