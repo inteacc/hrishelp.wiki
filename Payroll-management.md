@@ -202,7 +202,9 @@ As you see there are two fields in the above screen empty, the "Bank cash accoun
 
 When a salary payment is created the system automatically summarizes the payment amount by payment method applicable automatically according to the configuration.
 
-The next step would be to select the payment account which will be filtered automatically based on the respective payment method, e.g. Bank, Cash, Mobile banking, Bikash etc. Select the respective account for disbursement of salary.
+This step will be unnecessary if the manual selection of account option is not selected as [configured for the payment method and account setup.](https://github.com/inteacc/hrishelp/wiki/Payroll-management#203-payment-account-configuration).
+
+IN this step, select the payment account which will be filtered automatically based on the respective payment method, e.g. Bank, Cash, Mobile banking, Bikash etc. Select the respective account for disbursement of salary.
 
 <img width="1769" alt="image" src="https://github.com/user-attachments/assets/cd34a202-79c2-40ab-9a51-9621c3bc5dc8" />
 
