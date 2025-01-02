@@ -301,9 +301,14 @@ Depending on the configuration of the payscale the total salary amount may be br
 <img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
 
 
-## 20.2 Payment method configuration
+## 20.2 Payment method and Account configuration
+
+### 20.2.1 Payment method rule
 You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
-<img width="685" alt="image" src="https://github.com/user-attachments/assets/b195697d-6f35-47fc-9272-682cc0e55685">
+
+<img width="1076" alt="image" src="https://github.com/user-attachments/assets/7a9bd9d3-aeca-4d15-9f84-469ee82e415e" />
+
+
 
 ### 20.2.1 Payroll Payment method
 From Master data > Payroll 
@@ -321,6 +326,15 @@ From payroll
 This option is used only for exceptions to the Allowance-Payment method map.
 
 <img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
+
+
+## 20.3 Payment account configuration
+
+### 20.3.1 Payment setup in Payroll rules
+
+
+
+
 
 
 
