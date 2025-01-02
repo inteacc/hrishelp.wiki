@@ -285,7 +285,7 @@ Display changes by employees and change type -
 
 # 20.0 CONFIGURATION AND MASTER DATA
 
-## 8.1 Payroll is calculated through four different routes:
+## 20.1 Payroll is calculated through four different routes:
 - Salary pay scale/pay structure
 - Allowance rates
 - Allowance Empl
@@ -301,26 +301,25 @@ Depending on the configuration of the payscale the total salary amount may be br
 <img width="1493" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8c4fa901-1f26-4555-9b6f-f99c143e773f">
 
 
-## 20.2 Payment method and Account configuration
+## 20.2 Payment method
 
 ### 20.2.1 Payment method rule
 You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
 
-<img width="1076" alt="image" src="https://github.com/user-attachments/assets/7a9bd9d3-aeca-4d15-9f84-469ee82e415e" />
+<img width="1272" alt="image" src="https://github.com/user-attachments/assets/b34f8949-3380-4559-86bc-ea73ef2d20cb" />
 
 
-
-### 20.2.1 Payroll Payment method
+### 20.2.2 Payroll Payment method
 From Master data > Payroll 
 <img width="1713" alt="image" src="https://github.com/user-attachments/assets/4b23b0cd-64d5-4e8a-94ba-5848cb8d40c8">
 
-### 20.2.2 Allowance payment method map
+### 20.2.3 Allowance payment method map
 From Payroll >
 When the default payment method is selected at the Allowance level, maintain this table to assign the payment method per Allowance.
 <img width="1721" alt="image" src="https://github.com/user-attachments/assets/6b43cfd8-61a2-40f8-9f42-35fa404824f0">
 
 
-### 20.2.3 Employee - allowance - payment method map
+### 20.2.4 Employee - allowance - payment method map
 
 From payroll
 This option is used only for exceptions to the Allowance-Payment method map.
@@ -329,12 +328,42 @@ This option is used only for exceptions to the Allowance-Payment method map.
 
 
 ## 20.3 Payment account configuration
+Payment account selection can have one of many available options. You first set the rule in Payroll rules as follows:
 
-### 20.3.1 Payment setup in Payroll rules
+### 20.3.1 Payment account selection Rule
+ 
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/d7e71a3a-e3fd-4b28-b468-235fc9c66100" />
+
+Options:
+
+| **Pr Pmt Acct Selection**           | **Description**                                                       | **Usage**                                                                                                                                                     |
+|-------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Select in salary payment            | No additional mapping is required for payment accounts.                | Use when accounts are determined directly during salary payments without employee, department, or company-specific mappings.                                   |
+| Map with employee                   | Payment accounts are mapped for individual employees.                  | Use when you need to configure specific payment accounts for each employee based on their profile or specific requirements.                                    |
+| Map with department                 | Payment accounts are mapped to departments.                            | Use when the mapping is based on the department level, such as when all employees in a department share the same payment account configuration.               |
+| Map with company                    | Payment accounts are mapped to the entire company.                     | Use when there is a single payment account mapping that applies across the entire company, without variations by employee or department.                      |
+| Map with department and operating location | Payment accounts are mapped to both departments and operating locations. | Use when payment account mapping depends on a combination of department and the operating location, providing a more granular level of control and flexibility. |
 
 
 
+### 20.3.1 Mapping Payment accounts
 
+Menu path: Payroll > Pr Pmt Method Account map
+
+This screen will load the required fields automatically based on the Option configured in Payroll rule.
+
+Select the Company followed, it will automatically load all existing mapping of the company. If you want to refresh, click on the refresh button to load the mapping not done yet e.g. New employees joined, new department created, as the case may be.
+
+<img width="1547" alt="image" src="https://github.com/user-attachments/assets/f5bcd691-310e-4a7e-ab3f-7463b166dc1c" />
+
+If you want to update account of multiple rows, just (1) Select company (2) select the rows and (3) Click update account button (4) Select the account to be mapped with. 
+
+
+## 20.4 Payment selection in Payment
+
+When Payment is created these mapping is used (automatically, except you have selected the manual option to select during payment creation. 
+
+<img width="1199" alt="image" src="https://github.com/user-attachments/assets/ef864b58-2c49-42da-9df8-2b9367e6ab15" />
 
 
 
