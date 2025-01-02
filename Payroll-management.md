@@ -356,7 +356,7 @@ This screen will load the required fields automatically based on the Option conf
 
 Select the Company followed, it will automatically load all existing mapping of the company. If you want to refresh, click on the refresh button to load the mapping not done yet e.g. New employees joined, new department created, as the case may be.
 
-<img width="1547" alt="image" src="https://github.com/user-attachments/assets/f5bcd691-310e-4a7e-ab3f-7463b166dc1c" />
+<img width="1546" alt="image" src="https://github.com/user-attachments/assets/876dae55-89a1-4ffc-ae24-9a4ad89f7011" />
 
 If you want to update account of multiple rows, just (1) Select company (2) select the rows and (3) Click update account button (4) Select the account to be mapped with. 
 
