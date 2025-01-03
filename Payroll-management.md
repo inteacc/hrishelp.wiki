@@ -2,7 +2,7 @@
 
 ## OVERVIEW of Inteacc payroll systems
 
-<img width="909" alt="image" src="https://github.com/user-attachments/assets/99975882-325e-4dd0-a387-2af07bf95fba" />
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/6320e856-f2a1-47e9-a036-2246fe688ec7" />
 
 
 The payroll is based on the following key processes:
