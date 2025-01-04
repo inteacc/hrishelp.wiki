@@ -105,6 +105,11 @@ A Resource role may have child roles as well as have it's own access definition 
 
 <img width="1791" alt="image" src="https://github.com/user-attachments/assets/ee281726-6932-4ccc-9abc-f2fa6742887e" />
 
+In order to automatically assign the default resource role to any new users, create a default user resource role with role code "EMPLOYEE_USER_DEFAULT_ROLE_CODE" -
+
+<img width="1754" alt="image" src="https://github.com/user-attachments/assets/2c856a88-4bb7-4102-9739-3c67b501ba8b" />
+
+
 ### 2.2.1 Menu policy 
 
 Select the "Menu policy" from the Create button, the menu selection option will be popped up as below from where select the menu from context sensitive pull-down menu.
