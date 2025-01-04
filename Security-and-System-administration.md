@@ -67,7 +67,55 @@ The resource roles may contain one or more child resource roles. This is done ma
 Roles and users
 <img width="988" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/6e28595a-a94d-413a-8cd3-8ca21686c23f">
 
+## 2.2 Resource role
 
+<img width="1788" alt="image" src="https://github.com/user-attachments/assets/f6306632-2e63-40af-92fa-c4e35f758841" />
+
+A Resource role may have child roles as well as have it's own access definition to different elements of access like Menu, View, Entity (Table), Attributes (Fields) etc.
+
+<img width="1791" alt="image" src="https://github.com/user-attachments/assets/ee281726-6932-4ccc-9abc-f2fa6742887e" />
+
+### 2.2.1 Menu policy 
+
+Select the "Menu policy" from the Create button, the menu selection option will be popped up as below from where select the menu from context sensitive pull-down menu.
+
+<img width="1792" alt="image" src="https://github.com/user-attachments/assets/af7659f3-7797-4be2-aac3-5cb5602c58c8" />
+
+When you select menu policy, apart from selecting the menu itself, check "Grant access to the view". 
+
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/a4d254ad-9b7a-461d-aab5-5f91a951d33e" />
+
+This will also include the respective list screen that is called by the menu.
+
+### 2.2.2 View policy
+Use this option to authorize, mostly the detail; but of course any other view (screen) can be authorized.
+
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/75493968-e15a-483d-ad91-6e9e3a55bebb" />
+
+In case you select the view, the checkbox "Grant access to the menu item" is not relevant.
+
+### 2.2.3 Entity policy
+
+Each view (screen) may have one or many Entities (e.g. database tables) associated. Therefore, when you give access to the view, we need to given access to the Entities too.
+
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/4a16909a-64a4-45a5-9eae-7dbf59ac46e8" />
+
+In this example of Leave application detail screen, there are several Entities (tables) access needed e.g. hr_LeaveApplication, hr_LeaveApplicationLine, hr_LeaveAppliType, hr_LeaveApplicationLine, etc.
+
+Based on how you want the role accesses to the Entities, select CRUD (Create, Read, Update, Delete) options.
+
+### 2.2.4 Entity attribute policy
+This defines how access to different fields of entities (table fields) to be controlled.
+
+<img width="642" alt="image" src="https://github.com/user-attachments/assets/32a3c481-4e6d-4ff6-a217-92f046f4b0d2" />
+
+You may define the rule field by field for View, Modify or no-view to the role.
+
+If you want to hide any fields, you select the "check box" individually instead of "All attributes(*)". The field you will not select will be hidden from the role.
+
+
+
+## 2.3 Codification of roles
 The resource roles name is a text field, therefore the system will accept any type of name you may consider. However, in order to organize it properly, we would recommend the following coding principle:
 
 
