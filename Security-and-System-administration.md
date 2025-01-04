@@ -46,7 +46,37 @@ Each role can define policies of different types. Policies specify a target obje
 ![image](https://github.com/user-attachments/assets/7d2d3250-2a1f-4bfd-89cf-4fa3f136d1a0)
 
 
+## 1.1 User creation
 
+Menu path: System admin > User admin > User list
+
+The screen shows list of employee (left) for which user is not yet created while the list on the right shows the existing users.
+
+<img width="1756" alt="image" src="https://github.com/user-attachments/assets/dc8b2f7e-9ba7-4631-994f-c3dbbe110231" />
+
+### User creation from Employees
+
+User creation is made very simple - Select the employee(s) for which you want to create user and click the "Create user" button. 
+This will do the following:
+* Create the user with all related user info
+* The default info will be employee code as user ID, last name as password
+* This creation process will also assign the default Role of users that has role code "EMPLOYEE_USER_DEFAULT_ROLE_CODE"
+
+### User creation without employee selection
+You can also create users one by one from the "Create" button above the user list (right-hand side).
+
+<img width="1757" alt="image" src="https://github.com/user-attachments/assets/4fe125b3-c96b-49c1-ba23-e4de82702253" />
+
+## 1.2 User role assignment
+After the user is created, you can assign one or multiple roles to the user. You can assign roles from Resource role to multiple users or Users to multiple roles as you may prefer.
+
+<img width="1758" alt="image" src="https://github.com/user-attachments/assets/76504c1e-d056-4869-9d2e-0cc75e1152bf" />
+
+Select the employee and click "Role assignment".
+
+This will show the role assignment screen from where you click on "Add" button for "Resource role" or "Row level role" and select from there.
+
+<img width="1755" alt="image" src="https://github.com/user-attachments/assets/48804cf0-5388-4fcb-a32d-874a25c95349" />
 
 
 # 2 - Security and user access management
