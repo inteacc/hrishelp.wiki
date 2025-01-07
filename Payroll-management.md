@@ -292,6 +292,30 @@ Display changes by employees and change type -
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/06ee853d-8a88-4ef6-8647-98a6e8be3584" />
 
 
+## 9.0 Leave encashment
+
+<img width="252" alt="image" src="https://github.com/user-attachments/assets/10ddc18a-b9b0-4292-9e42-a8f4c4933e02" />
+
+### 9.1 Leave encashment rule
+
+<img width="1480" alt="image" src="https://github.com/user-attachments/assets/5d826d75-006a-4d55-a9f4-ce723d1734a5" />
+
+Create the rule for each employee category as it may vary even further e.g. Employee group as below.
+
+<img width="1479" alt="image" src="https://github.com/user-attachments/assets/04cfe56e-e532-44c6-84b7-114b28edbf02" />
+
+
+### 9.2 Leave encashment order
+
+Create encashment order to process the payment.
+
+<img width="1484" alt="image" src="https://github.com/user-attachments/assets/d73a4126-829e-46a4-ad30-4dbae394c00e" />
+
+### 9.3 Leave encashment calc
+
+<img width="1480" alt="image" src="https://github.com/user-attachments/assets/d442f42d-99b5-4e09-b447-c112a8acc157" />
+
+
 # 20.0 CONFIGURATION AND MASTER DATA
 
 ## 20.1 Payroll is calculated through four different routes:
