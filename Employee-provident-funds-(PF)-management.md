@@ -204,3 +204,9 @@ Menu: Master data > Accounts > Control account
 <img width="1083" alt="image" src="https://github.com/user-attachments/assets/e52880d1-9198-4cad-bdd1-c6606cb4416e" />
 
 Create the control account for each fund before starting transactions without which the interface journals will not be processed.
+
+Note that, in order to have it functioning, you have to also maintain related control accounts in Payroll module - 
+
+a) [Control account](https://github.com/inteacc/hrishelp/wiki/Payroll-management#262-control-account) 
+b) [Control account PR](https://github.com/inteacc/hrishelp/wiki/Payroll-management#263-control-account-pr)
+
