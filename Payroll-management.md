@@ -316,6 +316,24 @@ Create encashment order to process the payment.
 <img width="1480" alt="image" src="https://github.com/user-attachments/assets/d442f42d-99b5-4e09-b447-c112a8acc157" />
 
 
+### 9.4 Leave encashment payment
+After the leave encashment calculation is done and approved, it is ready for creation of payment by the authorized user(s).
+
+<img width="1494" alt="image" src="https://github.com/user-attachments/assets/78c917d0-20eb-45bc-ba08-fbc3687c88f4" />
+
+
+### 9.5 Configuration of Leave encash rule
+
+Maintain the rules in "Payroll rule" of the company.
+
+<img width="1483" alt="image" src="https://github.com/user-attachments/assets/6b4557cf-cad1-451d-b24a-b831bf13e3c6" />
+
+The payment can be integrated with the regular payroll process that automatically includes the approved leave encashment order during salary calculation.
+
+If the separate payment option is selected in the payroll rule, it will not be included in the payroll calculation, will be ready for payment outside the payroll.
+
+
+
 # 20.0 CONFIGURATION AND MASTER DATA
 
 ## 20.1 Payroll is calculated through four different routes:
