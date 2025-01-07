@@ -753,14 +753,36 @@ When you create any new Allowance, do not forget to map it with the GL Account i
 
 
 
-### 26.2 Control account Pr
+### 26.2 Control account
+
+The control account is used to process journals for Accounting module as well as for fund accounts e.g. Provident fund.
+
+<img width="1485" alt="image" src="https://github.com/user-attachments/assets/72fd88c6-bad8-4bcd-861a-b935252881ae" />
+
+#### 26.2.1 GL Account
+Before you can manage the control account, create GL account first, especially those Account heads used in the control account.
+
+Menu: Master data > Accounts > Account
+<img width="1478" alt="image" src="https://github.com/user-attachments/assets/66bf7f53-ba9f-4c26-bb08-e0e44a535eb0" />
+
+You will also create the Account group before the Account creation.
+
+<img width="1505" alt="image" src="https://github.com/user-attachments/assets/27f53233-62a5-4ef6-b9c9-64835de4b6dd" />
+
+
+### 26.3 Control account PR
+
 The "control account pr" is used to map different allowances with the GL Accounts which is used to generate journals from payroll to general ledger. The control account pr is mapped with employee profiles through [Section ](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#section) that the employee works under.
 
 
-### 26.3 OT rounding rules
+<img width="1734" alt="image" src="https://github.com/user-attachments/assets/9a51be9d-db9f-40cd-845c-c8494240c789" />
+
+
+
+### 26.4 OT rounding rules
 Defines how the overtime hours are rounded to the nearest decimal places.
 
-### 26.4 Calc method
+### 26.5 Calc method
 The calculation method is user-definable and can configure the system. A calculation method can be used in one or multiple calculation process in payroll systems e.g. overtime allowance, earned leave allowances etc.
 
 Here is a snapshot of typical calculation methods.
