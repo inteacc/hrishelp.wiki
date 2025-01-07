@@ -171,3 +171,36 @@ Journals can be created manually for accounting closing apart from payroll inter
 ## Income/expense and Profit distribution
 
 ## Financial statement
+
+# 20 Master data
+## 20.1 Chart of account
+### 20.1.1 GL Account
+
+#### Create Account group
+Menu: Master data > Accounts > Accounts Group
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/8319697b-7564-4a48-bdc3-d17b23e5deaa" />
+
+#### Create GL Account
+Menu: Master data > Accounts > Accounts
+
+<img width="1276" alt="image" src="https://github.com/user-attachments/assets/7b61bcbb-c69b-4f3f-9df6-119108ca92de" />
+
+### 20.1.2 Chart of account
+
+Create chart of account of the fund
+
+Menu: Provident fund > Accounts > Chart of account
+
+<img width="1089" alt="image" src="https://github.com/user-attachments/assets/c0d73874-87f0-4aa9-84c8-01262910bcf0" />
+
+Create Chart of account
+
+<img width="1088" alt="image" src="https://github.com/user-attachments/assets/0f5a0d1f-0274-4a33-966e-dcaa11f3c357" />
+
+## 20.2 Control account
+Menu: Master data > Accounts > Control account
+
+<img width="1083" alt="image" src="https://github.com/user-attachments/assets/e52880d1-9198-4cad-bdd1-c6606cb4416e" />
+
+Create the control account for each fund before starting transactions without which the interface journals will not be processed.
