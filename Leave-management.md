@@ -174,6 +174,7 @@ Each employee is assigned a leave profile in the employee profile.
 ### 10.2.1 Auto-select leave wop (without pay)
 When you check this option in the Leave profile, this will open up the following option for the respective employees with this leave profile:
 
+
 ### 10.2.2 Default earned leave
 This field is used to define the "earned leave" type that will be used to deduct leave days when relevant without asking a leave type in the leave application process where the option "Auto-select leave wop" is activated.
 
@@ -183,6 +184,10 @@ This field is used to define the "leave without pay" type that will be used to d
 
 * When the number of days selected in the leave application, if it exceeds the respective leave type's number of days balance (e.g. Sick leave) then the system will automatically create a new line in the leave app Lines with the available days balance of the Annual leave.
 * If the available annual leave balance is not sufficient to the leave date range selected, then after exhausting the annual leave, the remaining days are then turned into leave without pay by automatically adding a 3rd row in the leave app type table. 
+
+#### Notice: 
+When you create new Leave profile, un-select auto-select leave wop irrespective of your policy and do not update the "Default earn leave" and "default leave without pay". You save the leave profile and come back (edit) to update those fields. 
+
 
 ### 10.2.4 Leave profile lines
 As you may have noticed in the screenshot above, one leave profile generally holds many leave types and you can configure each leave type for the leave profile. If the leave policy varies from one group of employees to a different group, you may consider more than one leave profile to fit different requirements.
