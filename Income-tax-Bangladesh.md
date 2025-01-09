@@ -16,7 +16,7 @@ Different rules are explained below:
 * Gender diversified
 * Freedom fighter
 
-<img width="1111" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/69d59e4a-5266-4b9b-b39e-7da18ea3a697">
+<img width="1132" alt="image" src="https://github.com/user-attachments/assets/8c8cffb2-b4a2-41f8-86ae-187dc3c36ed3" />
 
 ### Tax residency
 The options are Bangladeshi resident, Bangladeshi non-resident, Foreigner resident and Foreigner non-resident
