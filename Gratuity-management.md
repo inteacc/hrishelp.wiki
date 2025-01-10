@@ -1,0 +1,40 @@
+# 1.0 Gratuity provision
+
+# 2.0 Gratuity valuation and distribution
+When gratuity valuation is done (generally by actuary), the provisions per employee is adjusted to match the valuation. As a result a comparison between current provision vs. valuation per employee is necessary and adjust accordingly.
+
+## 2.1 Upload valuation
+You may upload the valuation per employee from excel as follows:
+
+### Step 1: 
+Download the template or use the excel template with the following order.
+
+<img width="863" alt="image" src="https://github.com/user-attachments/assets/6a6818a1-a0bc-49fe-9521-491fb6b683b9" />
+
+Make sure the Employee codes are correctly populated in column A of the excel file.
+
+### Step 2:
+Create gratuity distribution
+
+Menu: Gratuity > Fund valuation.
+
+<img width="1211" alt="image" src="https://github.com/user-attachments/assets/7e60ac91-3610-4c32-bdf4-e56bffdc77b0" />
+
+
+### Step 3
+Upload to the system:
+
+1) Select the gratuity valuation:
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/d639cb5c-5aae-4ef0-9ea1-37ae245a0519" />
+
+2) Click "Upload" button and select the filled in template and upload
+
+By selecting the file, the system will upload the data. It may take time depending on the size/number of employees. You may upload multiple files by group of employees.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/1cccaf3d-2a88-4811-bf3e-e6acb849dc31" />
+
+
+## 2.1 Gratuity account adjustment
+
+
+# 3.0 
