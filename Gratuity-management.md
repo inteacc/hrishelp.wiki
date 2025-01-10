@@ -62,7 +62,10 @@ By selecting the file, the system will upload the data. It may take time dependi
 ## 2.1 Gratuity account adjustment
 
 
-# 3.0 
+# 3.0 Final settlement
+
+Final settlement of gratuity is automatically triggered by Employee's separation process. When the employee separation is approved, this document is created automatically. The final settlement amount is calculated automatically from the rules defined in the "Fund rule" 
+
 
 
 # 10.0 Master data
