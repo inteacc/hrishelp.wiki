@@ -8,12 +8,18 @@ Menu: Gratuity fund > Fund provision
 <img width="1624" alt="image" src="https://github.com/user-attachments/assets/5e342ee9-5621-4c23-af95-0b7055210030" />
 
 ### Step 2
-Calculate
-Menu: Gratuity fund > Fund provision empl
+Calculate.
 
 Simply select the provision line and click Calculate button, the gratuity provision will be calculated per entitled employees.
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/58b906f9-2575-45a5-b2c5-06e4f1b7ba4c" />
+
+Go to Fund provision employees
+
+Menu: Gratuity fund > Fund provision empl
+This screen will display the calculated provision per employee -
+
+<img width="1764" alt="image" src="https://github.com/user-attachments/assets/0ae65c6a-2161-424b-bac0-ffd9153cecc5" />
 
 
 
