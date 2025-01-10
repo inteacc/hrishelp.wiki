@@ -64,8 +64,17 @@ By selecting the file, the system will upload the data. It may take time dependi
 
 # 3.0 Final settlement
 
-Final settlement of gratuity is automatically triggered by Employee's separation process. When the employee separation is approved, this document is created automatically. The final settlement amount is calculated automatically from the rules defined in the "Fund rule" 
+Final settlement of gratuity is automatically triggered by Employee's separation process. When the employee separation is approved, this document is created automatically. The final settlement amount is calculated automatically from the rules defined in the "[Fund rule](https://github.com/inteacc/hrishelp/wiki/Gratuity-management#102-rules)" 
 
+You may recalculate the selected final settlements by clicking the "Calculate" button.
+
+<img width="1768" alt="image" src="https://github.com/user-attachments/assets/83cd0356-9731-4df0-bb4b-96df0569b665" />
+
+## 3.1 The final settlement calculation
+
+The calculation is done as per the rules configured in the systems with regards to length of service and basic salary multiplier with some exception as defined in the rules.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/6b7aaa02-0d09-49e0-95be-0334541801a0" />
 
 
 # 10.0 Master data
