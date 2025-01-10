@@ -17,6 +17,7 @@ Simply select the provision line and click Calculate button, the gratuity provis
 Go to Fund provision employees
 
 Menu: Gratuity fund > Fund provision empl
+
 This screen will display the calculated provision per employee -
 
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/0ae65c6a-2161-424b-bac0-ffd9153cecc5" />
@@ -24,6 +25,7 @@ This screen will display the calculated provision per employee -
 
 
 # 2.0 Gratuity valuation and distribution
+
 When gratuity valuation is done (generally by actuary), the provisions per employee is adjusted to match the valuation. As a result a comparison between current provision vs. valuation per employee is necessary and adjust accordingly.
 
 ## 2.1 Upload valuation
