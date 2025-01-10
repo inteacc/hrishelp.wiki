@@ -72,7 +72,7 @@ You may recalculate the selected final settlements by clicking the "Calculate" b
 
 ## 3.1 The final settlement calculation
 
-The calculation is done as per the rules configured in the systems with regards to length of service and basic salary multiplier with some exception as defined in the rules.
+The calculation is done as per the rules configured in the systems with regards to length of service and basic salary multiplier with some exception as defined in the [Fund rule](https://github.com/inteacc/hrishelp/wiki/Gratuity-management#102-rules).
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/6b7aaa02-0d09-49e0-95be-0334541801a0" />
 
