@@ -1,5 +1,22 @@
 # 1.0 Gratuity provision
 
+### Step 1
+Create Provision for the financial year and date
+
+Menu: Gratuity fund > Fund provision
+
+<img width="1624" alt="image" src="https://github.com/user-attachments/assets/5e342ee9-5621-4c23-af95-0b7055210030" />
+
+### Step 2
+Calculate
+Menu: Gratuity fund > Fund provision empl
+
+Simply select the provision line and click Calculate button, the gratuity provision will be calculated per entitled employees.
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/58b906f9-2575-45a5-b2c5-06e4f1b7ba4c" />
+
+
+
 # 2.0 Gratuity valuation and distribution
 When gratuity valuation is done (generally by actuary), the provisions per employee is adjusted to match the valuation. As a result a comparison between current provision vs. valuation per employee is necessary and adjust accordingly.
 
