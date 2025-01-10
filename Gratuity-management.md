@@ -63,3 +63,17 @@ By selecting the file, the system will upload the data. It may take time dependi
 
 
 # 3.0 
+
+
+# 10.0 Master data
+
+## 10.1 Gratuity fund profile
+
+<img width="1766" alt="image" src="https://github.com/user-attachments/assets/84365268-4cf1-4f76-9061-031cabd31f99" />
+
+## 10.2 Rules
+
+<img width="1767" alt="image" src="https://github.com/user-attachments/assets/7bc6cca7-5e85-4b2e-a6db-2e27ca5f6890" />
+
+<img width="1761" alt="image" src="https://github.com/user-attachments/assets/19ff16be-8dcd-4b83-801b-fb02ecc8aa6a" />
+
