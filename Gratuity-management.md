@@ -69,9 +69,13 @@ By selecting the file, the system will upload the data. It may take time dependi
 
 ## 10.1 Gratuity fund profile
 
+Menu: Master data > Employee fund > Fund profile
+
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/84365268-4cf1-4f76-9061-031cabd31f99" />
 
 ## 10.2 Rules
+
+Menu: Master data > Employee fund > Fund Rules
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/7bc6cca7-5e85-4b2e-a6db-2e27ca5f6890" />
 
