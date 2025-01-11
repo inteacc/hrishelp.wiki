@@ -28,7 +28,14 @@ This screen will display the calculated provision per employee -
 
 When gratuity valuation is done (generally by actuary), the provisions per employee is adjusted to match the valuation. As a result a comparison between current provision vs. valuation per employee is necessary and adjust accordingly.
 
-## 2.1 Upload valuation
+## 2.1 Use template
+Since this valuation is done by external parties, it is expected that the valuation per employee will be available in excel. From the excel data, populate it in the required format (template).
+
+This template can be downloaded from the systems as follows:
+
+
+
+## 2.2 Upload valuation
 You may upload the valuation per employee from excel as follows:
 
 ### Step 1: 
@@ -59,7 +66,21 @@ By selecting the file, the system will upload the data. It may take time dependi
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/1cccaf3d-2a88-4811-bf3e-e6acb849dc31" />
 
 
-## 2.1 Gratuity account adjustment
+## 2.3 Gratuity account adjustment
+
+Any deficit from the valuation through provision has to be adjusted by the company. This adjustment is to be done by journal which is generated automatically within the system.
+
+### 2.3.1 Journal within the Valuation
+
+Journal is automatically created when valuation process is executed.
+
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/bfcd8e7f-6b98-437e-8120-f7d5fb4e7f3a" />
+
+
+### 2.3.2 Journal in general ledger of the Gratuity fund
+
+This Journal interface is used for the gratuity accounting where the generated journal from Gratuity valuation will be visible after posting from Valuation screen.
+ 
 
 
 # 3.0 Final settlement
