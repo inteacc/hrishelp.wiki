@@ -16,6 +16,7 @@ Menu path: Master data > Workflow > Workflow > Create
 - Limit amount field - This field is mandatory when you check the "use delegation of authority". You will find one or more fields (numeric field) in the combo box to select from. The field you select, this option will be used by the application dynamically to apply the delegation of authority defined in the workflow approval steps.
 - List of approval steps and approvers with rules as defined below:
 
+
 ## 1.2 Approver group
 This option is used when there is more than one user who can approve. The required number of approvers can also be defined. Typically, this can be assigned to a committee where for example any 2 out of 5 approvers may complete the approval.
 
@@ -29,6 +30,18 @@ When the employee for which the approval is required holds the same grade or eve
 <img width="1759" alt="image" src="https://github.com/user-attachments/assets/8aedf774-6691-4a0d-8917-b120e305b454">
 
 When the employee himself holds the same level of an approver or higher, the user is selected based on the grade-level field (as marked above) which is senior to the employee.
+
+## 1.4 Delegation of authority
+When you want to use the delegation of authority that varies from number of days or amount of approval this use this option e.g. an approver can approve max 7 days of leave.
+
+<img width="1688" alt="image" src="https://github.com/user-attachments/assets/21443065-5a64-4ba1-b3c4-d5f52c0a6a16" />
+
+There are three (3) related fields needs to be updated as circled in the above screen-shot:
+
+1) Use delegation of authority
+2) Limit amount field name
+3) Limit amount (in the table) in the line items.
+
 
 # 2.0 Workflow steps
 
