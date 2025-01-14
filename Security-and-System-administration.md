@@ -224,6 +224,18 @@ For example, when you use criteria Company code "RTM" and apply to any role, the
 After you write the rule, click on the Check button to ensure, the syntax is correct.
 
 
+## 2.5 User substitution
+
+User substitution option can be used when you want to substitute an user during his/her vacation for example. 
+
+<img width="1231" alt="image" src="https://github.com/user-attachments/assets/0f6b422b-fc03-44a1-af42-325a41208747" />
+
+
+<img width="1390" alt="image" src="https://github.com/user-attachments/assets/db4c5c8c-a52a-4ff0-9eef-73bcf698155d" />
+
+As you may have noticed that there is start and end date to specify the effective date. 
+ 
+
 # 3.0 Background job
 You can schedule a background job to run a program to update the approval status of different documents e.g. When the workflow is fully approved/declined, the approval status of the original document e.g. Leave application, hiring request etc. to be updated automatically.
 
