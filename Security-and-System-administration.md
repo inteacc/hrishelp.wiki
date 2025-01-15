@@ -52,7 +52,10 @@ Menu path: System admin > User admin > User list
 
 The screen shows list of employee (left) for which user is not yet created while the list on the right shows the existing users.
 
-<img width="1756" alt="image" src="https://github.com/user-attachments/assets/dc8b2f7e-9ba7-4631-994f-c3dbbe110231" />
+<img width="1630" alt="image" src="https://github.com/user-attachments/assets/37527253-0c51-4f83-a555-e88c894155d0" />
+
+If you want to select more than 50 employees to create the users, change the page size as appropriate and select to create.
+
 
 ### User creation from Employees
 
