@@ -97,6 +97,8 @@ The calculation is done as per the rules configured in the systems with regards 
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/6b7aaa02-0d09-49e0-95be-0334541801a0" />
 
+At the time of calculating the length of service, the month's of seniority loss, if any, is deducted from the total length of service before calculating the final settlement amount. 
+
 
 # 10.0 Master data
 
