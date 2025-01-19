@@ -53,9 +53,14 @@ When any membership is in "on-hold" status, PF contribution will be stopped and 
 
 <img width="1325" alt="image" src="https://github.com/user-attachments/assets/c924f405-f346-4ab9-964a-d6682961ab10">
 
+<img width="1009" alt="image" src="https://github.com/user-attachments/assets/521a7950-407e-4b21-ba29-4469d9994a52" />
+
 When Posted, the membership hold becomes effective and the member status becomes "on-hold".
 
 <img width="1072" alt="image" src="https://github.com/user-attachments/assets/59cf18df-c1b9-4383-85e1-333ecfb385b9">
+
+If you select the on-hold as secondment, the employer's contribution will continue even the membership is on-hold.
+
 
 ### 1.4.1 Unhold
 When the membership needs to be resumed to be active, somply select the on-hold member(s) and click "Post unhold". This will unhold the member and the status of the member will become "Active".
