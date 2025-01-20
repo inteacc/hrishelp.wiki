@@ -49,11 +49,25 @@ If any employee misses logging into the machine for attendance this option can b
 * When workflow is activated, individual employee has to submit for approval i.e. click on the submit button so that the application is routed to the approvers as defined for this type of applications.
   
 # 5.0 Attendance log - exceptions only
-As an individual employee can be configured to be Exception-only log especially where this is no attendance machine installed, in order to reduce the manual update of atteance workload, this option helps only updating the exceptions i.e. late, absent etc.
+As an individual employee can be configured to be Exception-only log especially where this is no attendance machine installed, in order to reduce the manual update of attendance workload, this option helps only updating the exceptions i.e. late, absent only.
 
-<img width="1425" alt="image" src="https://github.com/user-attachments/assets/d39493a2-60fa-40bd-b4ba-0c2aeba8e9e7">
+There are two tabs in the screen:
 
-However, note that, employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
+Tab 1: Employee attendance
+When you select the attendance date, company, and operating location, the details of employee attendance with default “present” data is loaded automatically. The employees loaded are having “AttenTrackType” = "Exception only”.
+
+Select one of multiple employees by clicking the check box and click appropriate button to update as absent, revert from absent to present or update attendance time. Before you select any, those action buttons are inactive.
+
+<img width="1790" alt="image" src="https://github.com/user-attachments/assets/fff8e28e-0241-432c-9237-75f4edcc574a" />
+
+Tab 2: Changes 
+
+This tab shows all changes made for the date and location which is logged automatically when you make any changes in Tab 1.
+
+<img width="1794" alt="image" src="https://github.com/user-attachments/assets/5223082a-2439-49a2-928b-6447efc868ef" />
+
+
+Note that, employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
 
 
 # 6.0 Attend log -Manual entry
