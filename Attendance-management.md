@@ -69,7 +69,9 @@ This tab shows all changes made for the date and location which is logged automa
 <img width="1794" alt="image" src="https://github.com/user-attachments/assets/5223082a-2439-49a2-928b-6447efc868ef" />
 
 
-Note that, employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
+### Note that:
+1. Create only one document for specific operating location, company and date.
+1. employees who are entitled for the overtime, those employees' should have either machine driven attendance log or entry is done manually by any designated user in order to calculate the overtime hours automatically.
 
 
 # 6.0 Attend log -Manual entry
