@@ -53,7 +53,7 @@ As an individual employee can be configured to be Exception-only log especially 
 
 There are two tabs in the screen:
 
-Tab 1: Employee attendance
+### Tab 1: Employee attendance
 
 When you select the attendance date, company, and operating location, the details of employee attendance with default “present” data is loaded automatically. The employees loaded are having “AttenTrackType” = "Exception only”.
 
@@ -61,7 +61,7 @@ Select one of multiple employees by clicking the check box and click appropriate
 
 <img width="1790" alt="image" src="https://github.com/user-attachments/assets/fff8e28e-0241-432c-9237-75f4edcc574a" />
 
-Tab 2: Attendance exceptions (Changes only) display
+### Tab 2: Attendance exceptions (Changes only) display
  
 
 This tab shows all changes made for the date and location which is logged automatically when you make any changes in Tab 1.
