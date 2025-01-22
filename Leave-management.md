@@ -5,6 +5,15 @@ The employees can submit their own leave application through the self-service me
 
 <img width="1634" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/51e0fa19-2791-461a-aff8-21272d0c527b">
 
+When the leave application is created, the current leave balance of the employee is displayed. As there are two major category of leave types in terms of entitlement calculation method, the balance of leave type that depends on event is displayed based on the entilements and the event date selected.
+
+<img width="1601" alt="image" src="https://github.com/user-attachments/assets/26a8125e-0af7-4027-a755-f9c3057843af" />
+
+If the application is first time for the specific event date, the full entitlement of the leave type (leave profile line) is displayed. On the other hand if the application is created as additional application of the same event date of the leave type, then it will show the remaining balance after deducting the previously applied leave days for the same event date as follows:
+
+<img width="1606" alt="image" src="https://github.com/user-attachments/assets/bf339605-ee48-4172-ac6e-f495ed348443" />
+ 
+
 ## 1.1 Leave entitlement adjustments
 
 Leave days can be adjusted through this transaction for very exceptional cases. 
