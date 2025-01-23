@@ -110,6 +110,10 @@ Select the workflow and then click on the button "Show workflow task".
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/6f0af297-b982-43f9-b5bf-6f814aaf9e6c">
 
 
+## 4.2 Read-only
+Once any document is in approval i.e. the status is APPROVAL_IN_PROGRESS the document will be always be read-only mode in order to keep consistency of the content when it was put in approval.
+
+
 # 5. APPROVAL STATUS
 
 Each detail screen has current status of the workflow with the persons approved, currently under whose approval and if there is any more approvers existing.
