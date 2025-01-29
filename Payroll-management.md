@@ -354,10 +354,15 @@ Depending on the configuration of the payscale the total salary amount may be br
 
 ## 20.2 Payment method
 
-### 20.2.1 Payment method rule
-You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
+Select salary Payment method and payment account mapping rules.
 
 <img width="1272" alt="image" src="https://github.com/user-attachments/assets/b34f8949-3380-4559-86bc-ea73ef2d20cb" />
+
+When you select the payment account mapping option as to select during payment, you will have option to select only one account per payment method per Salary payscale but this gives you freedom of choice from any account (Bank, Cash, ...) you want to select by payment method. For other options, selection is done automatically when you may map with multiple payment accounts within the same payment method that will come through the mapping option you select.
+
+
+### 20.2.1 Payment method rule
+You select primarily in the Payroll rule to define whether the payment is made based on the default payment set by allowance or by employee.
 
 
 ### 20.2.2 Payroll Payment method
