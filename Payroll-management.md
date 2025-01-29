@@ -425,7 +425,11 @@ You just need to select the Salary payment by method and generate payment advice
 
 ## 20.4 Payment selection in Payment
 
-When Payment is created these mapping is used (automatically, except you have selected the manual option to select during payment creation. 
+When you select the following payment account mapping option (selection in salary payment, manually) - 
+
+<img width="714" alt="image" src="https://github.com/user-attachments/assets/d6ef5bed-2f86-4113-89b6-4853b95d7be8" />
+
+At the time of Salary payment creation the payment method and amount is summarized automatically but you will have to select the Payment account (Bank account, Cash account, Mobile pay...) manually for the Salary payscale. 
 
 <img width="1199" alt="image" src="https://github.com/user-attachments/assets/ef864b58-2c49-42da-9df8-2b9367e6ab15" />
 
