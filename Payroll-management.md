@@ -409,6 +409,14 @@ Select the Company followed, it will automatically load all existing mapping of 
 
 If you want to update account of multiple rows, just (1) Select company (2) select the rows and (3) Click update account button (4) Select the account to be mapped with. 
 
+### 20.3.2 Payment selection automatic
+
+When you select mapping of Payment account (Bank, Cash..) through either of company, department, operating location, employee etc.) in this configuration process explained, the selection of the payment account will be fully automatic when you select process the salary and create the Salary payment. 
+
+<img width="1999" alt="image" src="https://github.com/user-attachments/assets/6907644d-4bbe-43ff-ab55-ac7fbe57abd4" />
+
+You just need to select the Salary payment by method and generate payment advice.
+
 
 ## 20.4 Payment selection in Payment
 
