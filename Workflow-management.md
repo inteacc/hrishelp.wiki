@@ -165,5 +165,31 @@ Same to Loans, it can be selected by loan type.
 <img width="1782" alt="image" src="https://github.com/user-attachments/assets/01924d5c-4e02-474f-acc4-d4f13026db5e">
 
 
+# 7.0 Email notifications
+You can activate email notification option in your Inteacc HCM systems with a very simple step:
+
+## 7.1 Notification to applicants 
+You may automatically send email notifications to applicants (employees) during the following events of each application when:
+
+* Approved
+* Returned for correction
+* Declined
+
+In order to activate, turn on the option in respective workflow as circled in the screenshot below
+
+<img width="1247" alt="image" src="https://github.com/user-attachments/assets/fa80e9e2-c4e5-4aa2-abab-a77e7eca20be" />
+
+The system will automatically start notifying.
+
+## 7.3 Email history
+You may check the email sending history and status below
+
+System admin > Email > Email history
+
+<img width="1253" alt="image" src="https://github.com/user-attachments/assets/500f6bc3-20d4-42a3-b220-dcf8abba50bf" />
+
+
+
+
 
 
