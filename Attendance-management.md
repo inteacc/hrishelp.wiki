@@ -279,15 +279,6 @@ Once this is approved, it it is ready to update the attendance summary in your a
 # 14 Declare Working day and Swap Weekend
 This option can be used when the company declares specific weekend as working day in order to carry that day forward and use specific date as holiday. This is done by HR centrally and applicable to all employees.
 
-### Whole Company or selected Operating location:
-By default this will be applicable to all employees of the company selected.
-
-<img width="1207" alt="image" src="https://github.com/user-attachments/assets/b735187a-4030-43c3-9bda-fb4f1eb0f128" />
-
-However, if it is applicable to any particular operating location, select the option accordingly:
-
-<img width="1216" alt="image" src="https://github.com/user-attachments/assets/12e30c2d-ef00-4d65-afef-1ad3d65dbf8b" />
-
 ### Working day declared
 This date is going to be the declared working day when approved.
 
@@ -303,6 +294,14 @@ However, you also have option not to declare the corresponding working day as we
 
 <img width="1207" alt="image" src="https://github.com/user-attachments/assets/e993abc9-a391-4da9-8b50-36ec84df482c" />
 
+### Whole Company or selected Operating location:
+By default this will be applicable to all employees of the company selected.
+
+<img width="1207" alt="image" src="https://github.com/user-attachments/assets/b735187a-4030-43c3-9bda-fb4f1eb0f128" />
+
+However, if it is applicable to any particular operating location, select the option accordingly:
+
+<img width="1216" alt="image" src="https://github.com/user-attachments/assets/12e30c2d-ef00-4d65-afef-1ad3d65dbf8b" />
 
 
 When this is approved, it is automatically posted to:
