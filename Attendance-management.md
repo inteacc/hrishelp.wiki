@@ -293,6 +293,7 @@ When this is approved, it is automatically posted to:
 If the attendance summary is processed later that is covering the respective date, the system will automatically include it for necessary reflection as working day and weekend.
 
 
+
 # CONFIGURATION AND MASTER DATA
 
 # 20 Holiday and Holiday calendar
