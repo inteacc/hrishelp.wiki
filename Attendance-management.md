@@ -311,7 +311,7 @@ When this is approved, it is automatically posted to:
 If the attendance summary is processed later that is covering the respective date, the system will automatically include it for necessary reflection as working day and weekend.
 
 ### Precaution
-If any employee has any leave application (approved) on the declared weekend which was previously a working day, the employee has to change (withdraw) the day through current process.
+If any employee has any leave application (approved) on the declared weekend which was previously a working day, the employee has to change (withdraw) the day from leave through current process.
   
 
 # CONFIGURATION AND MASTER DATA
