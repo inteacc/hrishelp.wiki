@@ -276,6 +276,15 @@ Once this is approved, it it is ready to update the attendance summary in your a
 <img width="1765" alt="image" src="https://github.com/user-attachments/assets/0c28be0e-2f10-4e11-9ac7-477face832d2">
 
 
+# 14 Working day - Weekend swap
+This option can be used when the company declares specific weekend as working day in order to carry that day forward and use specific date as holiday. This is done by HR centrally and applicable to all employees.
+
+<img width="1220" alt="image" src="https://github.com/user-attachments/assets/6d5b4fd6-111c-4802-a16f-a051287be87b" />
+
+
+When this is processed, it is automatically posted to:
+1. Empl work calendar - where the employee has work schedule activated followed by attendance summary
+2. Daily attendance summary - for all other employees
 
 
 # CONFIGURATION AND MASTER DATA
