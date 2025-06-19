@@ -282,7 +282,7 @@ This option can be used when the company declares specific weekend as working da
 ### Working day declared
 This date is going to be the declared working day when approved.
 
-<img width="838" alt="image" src="https://github.com/user-attachments/assets/a5d9714c-c524-40f9-8630-8d83a3e7dbad" />
+<img width="1331" alt="image" src="https://github.com/user-attachments/assets/4d4881fc-7cfb-49fd-9efe-7f7667004b92" />
 
 
 ### Weekend "in-lieu-of":
