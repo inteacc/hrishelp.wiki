@@ -288,20 +288,24 @@ This date is going to be the declared working day when approved.
 ### Weekend "in-lieu-of":
 By default it is checked to be "in-lieu-of" i.e. a working day is declared by replacing it with a corresponding day off on any other working day as below:
 
-<img width="1210" alt="image" src="https://github.com/user-attachments/assets/37b35add-f583-4a69-b9d9-84593fcd07ce" />
+<img width="1209" alt="image" src="https://github.com/user-attachments/assets/43e5e03f-c730-4ffd-a091-fd4c1ddf86b2" />
+
 
 However, you also have option not to declare the corresponding working day as week-end to compensate if you do not select the option (uncheck: in-lieu-of):
 
-<img width="1207" alt="image" src="https://github.com/user-attachments/assets/e993abc9-a391-4da9-8b50-36ec84df482c" />
+<img width="1210" alt="image" src="https://github.com/user-attachments/assets/706b11f8-98f7-4a9a-9c9e-1d35b5561ea7" />
+
 
 ### Whole Company or selected Operating location:
 By default this will be applicable to all employees of the company selected.
 
-<img width="1207" alt="image" src="https://github.com/user-attachments/assets/b735187a-4030-43c3-9bda-fb4f1eb0f128" />
+<img width="1208" alt="image" src="https://github.com/user-attachments/assets/f86f82a5-3b51-40ea-8b51-2573b4aae0b0" />
+
 
 However, if it is applicable to any particular operating location, select the option accordingly:
 
-<img width="1216" alt="image" src="https://github.com/user-attachments/assets/12e30c2d-ef00-4d65-afef-1ad3d65dbf8b" />
+<img width="1211" alt="image" src="https://github.com/user-attachments/assets/8fc4bde9-c5ad-4c70-a4d4-ef912c33a5b3" />
+
 
 ### Reflection:
 When this is approved, it is automatically posted to:
