@@ -281,13 +281,22 @@ This option can be used when the company declares specific weekend as working da
 
 ### Whole Company or selected Operating location:
 By default this will be applicable to all employees of the company selected.
+
 <img width="1207" alt="image" src="https://github.com/user-attachments/assets/b735187a-4030-43c3-9bda-fb4f1eb0f128" />
 
 However, if it is applicable to any particular operating location, select the option accordingly:
+
 <img width="1216" alt="image" src="https://github.com/user-attachments/assets/12e30c2d-ef00-4d65-afef-1ad3d65dbf8b" />
+
+### Working day declared
+This date is going to be the declared working day when approved.
+
+<img width="838" alt="image" src="https://github.com/user-attachments/assets/a5d9714c-c524-40f9-8630-8d83a3e7dbad" />
+
 
 ### Weekend "in-lieu-of":
 By default it is checked to be "in-lieu-of" i.e. a working day is declared by replacing it with a corresponding day off on any other working day as below:
+
 <img width="1210" alt="image" src="https://github.com/user-attachments/assets/37b35add-f583-4a69-b9d9-84593fcd07ce" />
 
 However, you also have option not to declare the corresponding working day as week-end to compensate if you do not select the option (uncheck: in-lieu-of):
