@@ -303,14 +303,16 @@ However, if it is applicable to any particular operating location, select the op
 
 <img width="1216" alt="image" src="https://github.com/user-attachments/assets/12e30c2d-ef00-4d65-afef-1ad3d65dbf8b" />
 
-
+### Reflection:
 When this is approved, it is automatically posted to:
 1. Empl work calendar - where the employee has work schedule activated followed by attendance summary
 2. Daily attendance summary - for all other employees
 
 If the attendance summary is processed later that is covering the respective date, the system will automatically include it for necessary reflection as working day and weekend.
 
-
+### Precaution
+If any employee has any leave application (approved) on the declared weekend which was previously a working day, the employee has to change (withdraw) the day through current process.
+  
 
 # CONFIGURATION AND MASTER DATA
 
