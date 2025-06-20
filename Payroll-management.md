@@ -66,12 +66,20 @@ This option will appear active or inactive automatically depending on how you ha
 The arrears details will be available to see in the menu Payroll > Salary incr arrears [here.](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#salary-increase-effective-from-past-date)
 
 
-### Arrears salary calculation
+### 1.3.1 Arrears salary calculation
 The arrears salary will be calculated automatically by your Inteacc payroll system. 
 | When             | The arrears salary is calculated when the salary increment/promotion is posted to an employee's profile. |
 |------------------|-------------------------------------------------------------------------------------------------------------|
 | What and How     | 1) Arrears salary monthly salary / 30 x days between the effective date and the start date of last salary set ready for payment |
 |                  | 2) Fund contribution: The contribution to all fund membership of the employee is also calculated and included in the arrears calculation |
+
+### 1.3.2 Bonus arrears
+If there is any bonus paid during the arrears effective period (effective from to effective to), the system calculates the Bonus arrears as follows:
+1 Calculate bonus based on the current salary (salary after increment). The same rule is applied when the bonus was calculated during the previous payroll process.
+2 Calculate arrears which is difference between the newly calculated bonus (step 1) and the amount of bonus paid based on previous salary
+
+e.g. Previous Basic salary 1000, new basic salary 1200. The arrear period 1 Jan to 31 Mar 2025. The Bonus rule is 100% if basic salary. The arrear amount would be () BTD 200 x 3 = BDT 600
+
 
 
 The arrears salary can be paid in any month's salary as per the arrears salary payment decision/rule of the company.
