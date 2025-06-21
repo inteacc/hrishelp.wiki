@@ -63,7 +63,7 @@ If the "Selected" column is not checked (as above), no bonus for the company emp
 ## 1.3 Include arrears salary
 This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrears salary.
 
-### 1.3.1 
+### 1.3.1 Salary Increment arrears
 When any salary increment is posted to employee, the system checks automatically the effective date and last date when the salary payment has been created for. In such case when the effective date is in the past, the system will create arrears document for each employee as a placeholder to calculate the salary arrears later when the subsequent period's salary is processed.
 
 Example:
