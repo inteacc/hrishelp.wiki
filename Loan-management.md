@@ -107,7 +107,8 @@ When a new loan is applied for or a new loan account is created, there is an opt
 
 When you select an approved loan application for loan disbursement and creation of a loan account, the proposed loan account for merging/offsetting will be loaded automatically and the total loan amount will be the sum of the applied loan amount and the principal balance of the loan account being merged.
 
-<img width="1794" alt="image" src="https://github.com/user-attachments/assets/7c102eaf-adeb-4092-af93-5615a7cfb107">
+
+<img width="1442" height="755" alt="image" src="https://github.com/user-attachments/assets/2176bf5d-9e5d-4a41-942a-842d1e85e10e" />
 
 
 This can be selected at the time of submitting the loan application or when the loan admin/accounts team creates the loan account by making the disbursement.
