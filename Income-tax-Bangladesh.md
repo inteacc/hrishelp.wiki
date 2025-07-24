@@ -91,6 +91,21 @@ Use this option to select the following two options:
 
 # 2.0 INCOME AND TAXABLE INCOME CALCULATION
 
+Tax estimate configuration helps managing different allowances to keep in / outside the payroll tax calculation.
+
+<img width="1205" height="778" alt="image" src="https://github.com/user-attachments/assets/1feb99bf-507c-4430-804e-7c6fc0ddf4eb" />
+
+You have complete control over the allowances being created in payroll module while your tax expert is managing the tax strategies for employees within the income tax module.
+
+When you calculate Tax, systems first checks if there are pending configuration related to new allowances as follows:
+- Checks if there is any new Allowances created but not included in Tax estimate configuration or
+- Allowances automatically included but it has not yet been validated by the tax admin.
+
+The system shows such records in highlighted colour indicating those allowances require validation.
+
+<img width="1212" height="252" alt="image" src="https://github.com/user-attachments/assets/311b344e-73c3-47db-b11e-3bc5356b1605" />
+
+
 ## 2.1 Total income calculation
 Total income comprises Salary, Bonus, and other allowances as may be selected for tax purposes as below:
 
