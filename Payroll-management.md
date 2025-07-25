@@ -731,6 +731,12 @@ A payroll rule configuration is used to steer different calculations and busines
 | **First Payroll Month**                 | Defines the first payroll month for each operating location.                                                                                                 |
                                                                                                |
 
+### Payroll Report map
+This helps using different format for different companies within the group for the same report. For example, the salary sheet may contain different allowances or even the layout. This is a mandatory table to be maintained in order to have the report format selected by the system automatically at runtime.
+
+<img width="1315" height="821" alt="image" src="https://github.com/user-attachments/assets/ba6f4089-d440-4b59-bb41-341602a71e11" />
+
+
 
 ## 23.0 Payscale structure
 
