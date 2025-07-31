@@ -128,6 +128,11 @@ The first installment due date is automatically calculated by the system based o
 - First installment due parameter defined in respective loan type
 <img width="1155" height="404" alt="image" src="https://github.com/user-attachments/assets/0c2056c9-63fd-4687-86a8-165cff2cd1e9" />
 
+In this example, when the payment date is 31 July which is falling withing August payroll month (In this example the payroll month is from 21 Jun to 20 July). Since the parameter for first installment due is = 1, the first installement due month would be September as below:
+
+<img width="896" height="218" alt="image" src="https://github.com/user-attachments/assets/c5fb1243-1e37-448f-a6a9-f6e84cef1651" />
+
+
 ### 5.2 Payment schedule
 Payment schedule is automatically generated when the payment is made or the loan Account is created from approved loan application paid.
 
