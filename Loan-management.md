@@ -12,30 +12,59 @@ Loan type is user-definable including different attributes of the loan e.g. char
 
 Each loan may optionally have criteria for entitlements which is also user-definable.
 
-<img width="422" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/9efd4219-3190-46b8-b7d8-64b31409ce36">
+<img width="1443" height="621" alt="image" src="https://github.com/user-attachments/assets/7193ae7f-3853-4142-90db-c9c7956d99c9" />
+
 
 There are the following built-in criteria that user can consider while configuring the loan type criteria:
 
-1. Minimum length of service. The value to be entered in months
-1. Month's gross salary. The value represents the multiplier to the actual monthly gross salary in order to calculate the maximum loan amount. The actual gross salary is automatically retrieved by the system from the database.
-1. Month's basic salary. The value represents the multiplier to the actual monthly basic salary in order to calculate the maximum loan amount. The actual basic salary is automatically retrieved by the system from the database.
-1. Permanent employee
-1. Max percent of fund balance. This should be used in fund loans only. Enter the value without the % mark i.e. 80 represents 80%
-1. Monthly installment as a maximum percentage of house rent.
+### Loan Type Configuration Field Documentation
 
-#### Monthly installment as a maximum percentage of house rent
-When using this criteria, make sure to update of house rent allowance in the Payroll rule.
+| No. | Field Label                          | Data Type        | Description |
+|-----|--------------------------------------|------------------|-------------|
+| 1   | Loan type code                       | Text             | Unique short code to identify the loan type (e.g., SPL for Special Loan). |
+| 2   | Loan type name                       | Dropdown/Text    | Descriptive name for the loan type (e.g., Housing Loan). |
+| 3   | Loan category                        | Dropdown         | Loan classification. <br>**Enum: `LoanCategory`** — `PF loan(10)`, `Payroll loan(20)` |
+| 4   | Allowance loan deduct                | Dropdown (LOV)   | Allowance used to deduct loan installments from salary. |
+| 5   | Control account                      | Dropdown (LOV)   | GL account used for accounting the loan. |
+| 6   | Charge interest                      | Checkbox         | Indicates if the loan accrues interest. |
+| 7   | Rate of interest                     | Numeric (Decimal)| Interest rate (%) to be charged if interest is enabled. |
+| 8   | Restrict multiple loan same type     | Checkbox         | Prevents taking another loan of the same type concurrently. |
+| 9   | Restrict new loan after early close  | Numeric          | Months to wait before new loan after early closure. |
+| 10  | Restrict new loan after months regular payment | Numeric | Minimum months of regular payment before reapplying. |
+| 11  | Loan amount rule                     | Dropdown         | Rule for calculating loan amount. <br>**Enum: `LoanAmountRule`** — `No limit(10)`, `Max amount(20)`, `Fixed amount(30)`, `Max sum of gross salary and job length fund balance criteria(40)`, `Max of PF own cont or gross salary whichever is higher(50)` |
+| 12  | Installment no rule                  | Dropdown         | Rule to determine allowed number of installments. <br>**Enum: `InstallmentNoRule`** — `No limit(10)`, `Fixed installment no(20)`, `Max installment no(30)` |
+| 13  | Maximum no. of installments          | Numeric          | The maximum number of installments allowed. |
+| 14  | Installment amt rule                 | Dropdown         | Rule to determine installment amount. <br>**Enum: `InstallmentAmtRule`** — `No limit(10)`, `Fixed installment amount(20)`, `Max installment amt percent of gross salary(30)`, `Max installment amt percent of gross salary all loan exposure(40)`, `Max installment amt percent of gross salary all loan and dps exposure(50)` |
+| 15  | Tot. instal. amt. % on gross salary  | Numeric          | Total allowable installment % on gross salary. |
+| 16  | Loan appr validity days              | Numeric          | Number of days loan approval remains valid. |
+| 17  | First install due mon                | Numeric (1–12)   | Month number for first installment due. |
+| 18  | Spl allow rule                       | Dropdown (LOV)   | Rule defining special allowances applicable to this loan. |
+| 19  | Limit in job tenure                  | Checkbox         | Restricts eligibility based on employee's job tenure. |
+| 20  | Include total loan exposure          | Checkbox         | Considers employee’s overall outstanding loan balance when applying this loan rule. |
+| 21  | Loan agr template code               | Text             | Code referencing the document template for agreement. |
+| 22  | Workflow                             | Dropdown (LOV)   | Workflow process for approval and disbursement. |
+| 23  | Doc attachment mandatory             | Checkbox         | Indicates if document attachment is compulsory. |
+| 24  | Inactive                             | Checkbox         | Marks loan type as inactive/unavailable. |
+| 25  | Loan info                            | Text Area        | Additional notes or remarks about the loan type. |
+| 26  | Show previous app info               | Checkbox         | Allows users to view previous loan application details. |
+| 27  | Valid from                           | Date Picker      | Start date of loan type availability. |
+| 28  | Valid to                             | Date Picker      | End date after which the loan type will expire. |
 
-<img width="1767" alt="image" src="https://github.com/user-attachments/assets/f5d21197-21da-46f0-af40-4e6ce387a05b">
 
-After you have updated the payroll rule, you may use this criteria in the loan types that use the house rent amount as a criterion for the maximum monthly installment of any loan.
+Additional options in Loan Type for configuration:
 
-<img width="1525" alt="image" src="https://github.com/user-attachments/assets/94bf7260-f922-43cb-b0f6-94a7d4b6cdeb">
+<img width="1403" height="318" alt="image" src="https://github.com/user-attachments/assets/1b5d4370-5ea9-41dc-8be3-020adb1df066" />
 
 
-The admin user can select criteria applicable to the loan type and its value for assessment when the loan application is submitted.
+<img width="988" height="367" alt="image" src="https://github.com/user-attachments/assets/a34a47c7-9c17-4102-a75b-b1500341fc89" />
 
-<img width="1107" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22ca88ef-fdff-4cc8-bd5a-d68fdb2f4dc5">
+
+<img width="1303" height="362" alt="image" src="https://github.com/user-attachments/assets/c54f79e3-b00e-4626-a3cf-e46b6df564a9" />
+
+
+<img width="1322" height="588" alt="image" src="https://github.com/user-attachments/assets/b14b2471-0d95-4894-9c65-a8a49c6c2cdb" />
+
+
 
 
 ### First Installment due date
