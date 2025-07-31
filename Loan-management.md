@@ -86,11 +86,25 @@ However, the process is very simple and you only need two fields to be updated t
  
 * For the fund loans, the Loan account is created as well and this payment info is updated completely automatically when the payment is made (and posted).
 
-The loan account has its repayment (installment) schedule.
 
 When any loan account is created (automatic for fund long and manual for a company loan) and approved, the entries are posted into the loanAcct table.
 
 On the other hand, when a salary is processed, the installment deducted from the salary is posted automatically to the loan acct.
+
+<img width="1433" height="729" alt="image" src="https://github.com/user-attachments/assets/e512e5bc-fde6-47c5-9b4a-b0c44e6d6e75" />
+
+### 5.1 First installment due date
+The first installment due date is automatically calculated by the system based on the following variables:
+- Date Paid
+- First installment due parameter defined in respective loan type
+<img width="1155" height="404" alt="image" src="https://github.com/user-attachments/assets/0c2056c9-63fd-4687-86a8-165cff2cd1e9" />
+
+### 5.2 Payment schedule
+Payment schedule is automatically generated when the payment is made or the loan Account is created from approved loan application paid.
+
+### 5.3 Subsidy in payment schedule
+Depending on the loan type configuration, subsidy amount is automatically captured by the system when the payment schedule is created. 
+
 
 ## 6.0 Loan account offset
 When a new loan is applied for or a new loan account is created, there is an option to merge an existing loan with the new one.
@@ -305,3 +319,7 @@ When your organization needs a more granular level of assigning approvers by loa
 <img width="2029" alt="image" src="https://github.com/user-attachments/assets/ac361c4e-6120-44fc-8d55-9901601f2c5f">
 
 This field is optional. When you select, the respective leave type will use the selected workflow. If kept empty, the system will automatically use the leave workflow available.
+
+
+## Loan type
+Loan type is user definable where you have options to design different loan products and manage the life-cycle.
