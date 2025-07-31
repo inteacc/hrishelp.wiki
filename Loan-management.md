@@ -8,7 +8,7 @@ Loan management overview
 
  
 ## 1.0 Loan type
-Loan type is user-definable including different attributes of the loan e.g. charging interest.
+Loan type is user definable where you have options to design different loan products and manage the life-cycle e.g. charging interest, number of installments, amount of loan, eligibility etc.
 
 Each loan may optionally have criteria for entitlements which is also user-definable.
 
@@ -348,7 +348,3 @@ When your organization needs a more granular level of assigning approvers by loa
 <img width="2029" alt="image" src="https://github.com/user-attachments/assets/ac361c4e-6120-44fc-8d55-9901601f2c5f">
 
 This field is optional. When you select, the respective leave type will use the selected workflow. If kept empty, the system will automatically use the leave workflow available.
-
-
-## Loan type
-Loan type is user definable where you have options to design different loan products and manage the life-cycle.
