@@ -155,8 +155,32 @@ When the early settlement application is updated with the received amount (If th
 The Bank-cash transaction is processed by the accounting department and automatically updates the following:
 * Early settlement app
 * Loan account and installment payment schedule
+
+Early settlement can be -
+* Full settlement
+* Partial - Lump sum payment
+
+When you enter the amount, the system is intelligent enough to determine whether it is a partial or full payment.
+
+<img width="1447" height="389" alt="image" src="https://github.com/user-attachments/assets/b5805678-9986-49ea-b301-645be85640de" />
+
+For example, in the image above, the settlement is a full payment. On the other hand, if the payment amount proposed is smaller than teh balance amount then system will automatically change the settlement type to "Lump Sum Payment" as you can see in the image below:
+
+<img width="1442" height="497" alt="image" src="https://github.com/user-attachments/assets/6f89fc3c-d5c2-4bbc-ab26-bb23df6c23dd" />
+
+In case of lump-sum payment, the system will give you option to select the number of installments, if you want to reduce, new instalment amount and next deduction date i.e. next payroll end date.
+
+<img width="1436" height="487" alt="image" src="https://github.com/user-attachments/assets/81e20bfd-bc5d-43d2-953f-b2794560649f" />
  
 If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
+
+### 9.1 Full payment
+All unpaid installments will be included. In case of any salary on-hold existing for the employee, the amount locked in the respective salary will be included in the final settlement amount and the on-hold salary will be flagged as "Recalc required" with a colour code.
+
+When the on-hold salary is recalculated, the installment amount will be removed from salary deduction. Same to the DPS installements.
+
+### 9.2 Partial payment
+If the payment is made after the installment due date, the installment prior to the last payroll end date will remain unchanged and only installments afterwards will be changed according to the new EMI
 
 ## 10.0 Employee transfer and Transfer of loan
 When an employee is transferred from one company to another within the group, corresponding fund membership and loans are also transferred. This transfer of funds and loans happens automatically when the transfer is approved and posted to the employee profile. The following actions are executed:
