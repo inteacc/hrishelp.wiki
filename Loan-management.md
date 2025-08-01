@@ -57,21 +57,21 @@ Additional options in Loan Type for configuration:
 
 <img width="988" height="367" alt="image" src="https://github.com/user-attachments/assets/a34a47c7-9c17-4102-a75b-b1500341fc89" />
 
-<html><head></head><body>
-Loan Criteria Name | Value | Description
--- | -- | --
-Job confirmed | 1 | Employment must be confirmed.
-Minimum length of service | N | Employee must complete the minimum number of months in service.
-Permanent employee | 1 | Employee must have permanent status.
-Retirement date as max period | N | Loan period must not exceed the number of months left until retirement.
-PF member | 1 | Must be a member of the Provident Fund.
-Months gross salary amount | N | Monthly gross salary must meet or exceed the defined value.
-Months basic salary amount | N | Monthly basic salary must meet or exceed the defined value.
-Monthly instal max percent house rent | N | Maximum allowed installment must be under given percentage of house rent.
-Not suspended | 1 | Employee must not be currently suspended.
-Not on leave without pay | 1 | Employee must not be on leave without pay.
+List of options that can be used as rule:
 
-</body></html>
+| No. | Loan Criteria Name                     | Value | Description |
+|-----|----------------------------------------|--------|-------------|
+| 1   | Job confirmed                          | 1      | Employment must be confirmed. |
+| 2   | Minimum length of service              | N      | Employee must complete the minimum number of months in service. |
+| 3   | Permanent employee                     | 1      | Employee must have permanent status. |
+| 4   | Retirement date as max period          | N      | Loan period must not exceed the number of months left until retirement. |
+| 5   | PF member                              | 1      | Must be a member of the Provident Fund. |
+| 6   | Months gross salary amount             | N      | Monthly gross salary must meet or exceed the defined value. |
+| 7   | Months basic salary amount             | N      | Monthly basic salary must meet or exceed the defined value. |
+| 8   | Monthly instal max percent house rent  | N      | Maximum allowed installment must be under the given percentage of house rent. |
+| 9   | Not suspended                          | 1      | Employee must not be currently suspended. |
+| 10  | Not on leave without pay               | 1      | Employee must not be on leave without pay. |
+
 
 <img width="1303" height="362" alt="image" src="https://github.com/user-attachments/assets/c54f79e3-b00e-4626-a3cf-e46b6df564a9" />
 
