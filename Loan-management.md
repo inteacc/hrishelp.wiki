@@ -1,10 +1,9 @@
 # LOAN MANAGEMENT
 The loan management process here is applicable to both loans related to loans and advances from the company by an employee as well as loans from employee funds (Provident fund, Gratuity fund, DPS fund..) by a member of the fund.
 
-Loan management overview
+Loan Application and Account overview
 
-![image](https://github.com/inteacc/hrishelp/assets/96451852/2d1c9d22-51f3-46e6-9524-fa7271d288d0)
-
+<img width="1084" height="566" alt="image" src="https://github.com/user-attachments/assets/716b79aa-9b67-48f0-a4db-d4256b3cf4d9" />
 
  
 ## 1.0 Loan type
