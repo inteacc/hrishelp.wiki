@@ -75,6 +75,8 @@ List of options that can be used as rule:
 
 <img width="1303" height="362" alt="image" src="https://github.com/user-attachments/assets/c54f79e3-b00e-4626-a3cf-e46b6df564a9" />
 
+In order to control which leave types can be off-set with the loan-type being configured, maintain the list here. Beyond the list, the system, will not allow merging any other loan type.
+
 
 <img width="1322" height="588" alt="image" src="https://github.com/user-attachments/assets/b14b2471-0d95-4894-9c65-a8a49c6c2cdb" />
 
