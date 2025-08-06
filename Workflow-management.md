@@ -36,6 +36,9 @@ In this model, the hierarchy of Operating locations upto "Head Office" has "Auth
 
 <img width="1230" height="778" alt="image" src="https://github.com/user-attachments/assets/31fc7894-ee02-46ab-8be2-fc79cd958fca" />
 
+The Oper Loc Authority is used in the workflow:
+
+<img width="1436" height="648" alt="image" src="https://github.com/user-attachments/assets/e46c860a-aabc-42fc-a0b9-b79aaa4d8dfd" />
 
 
 ## 1.5 Delegation of authority
