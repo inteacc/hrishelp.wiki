@@ -31,7 +31,14 @@ When the employee for which the approval is required holds the same grade or eve
 
 When the employee himself holds the same level of an approver or higher, the user is selected based on the grade-level field (as marked above) which is senior to the employee.
 
-## 1.4 Delegation of authority
+## 1.4 Operating Location Authority as approver
+In this model, the hierarchy of Operating locations upto "Head Office" has "Authority Category" mapped to have HR, Accounts Employee to act as the approvers.
+
+<img width="1230" height="778" alt="image" src="https://github.com/user-attachments/assets/31fc7894-ee02-46ab-8be2-fc79cd958fca" />
+
+
+
+## 1.5 Delegation of authority
 When you want to use the delegation of authority that varies from number of days or amount of approval this use this option e.g. an approver can approve max 7 days of leave.
 
 <img width="1688" alt="image" src="https://github.com/user-attachments/assets/21443065-5a64-4ba1-b3c4-d5f52c0a6a16" />
@@ -41,6 +48,8 @@ There are three (3) related fields needs to be updated as circled in the above s
 1) Use delegation of authority
 2) Limit amount field name
 3) Limit amount (in the table) in the line items.
+
+
 
 
 # 2.0 Workflow steps
