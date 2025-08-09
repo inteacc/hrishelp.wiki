@@ -23,6 +23,14 @@ Job Positions and it's vacancy is the starting point of hiring. The position can
 Once the Job Position is approved, it is ready for filling in (Hiring).
 
 
+# 2.0 Hiring Request
+If there is any position's status is vacant, hiring request can be submitted.
+
+<img width="1468" height="777" alt="image" src="https://github.com/user-attachments/assets/16418b10-0b9c-488d-9a85-f4ea9d2232c5" />
+
+On the left-side table, the list shows all the positions vacant. Select a Job position and click "Hiring Request" to populate the hiring request automatically.
+
+
 ## Hiring plan
 Inteacc HCM Hiring system has a planning engine to automatically generate the hiring plan with pre-defined rules and standards of the company. 
 
