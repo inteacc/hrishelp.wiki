@@ -108,6 +108,8 @@ Create assessment criteria under different assessment criteria categories.
 
 <img width="1260" height="297" alt="image" src="https://github.com/user-attachments/assets/3e19eea6-0b2e-4aff-a45a-39e24b5a000a" />
 
+Find below some examples of Assessment criteria. Note that, not necessarily all of them has to be included in a hiring process. It will depend on the target group of the job position(s) for which the hiring process is designed.
+
 
 | Category                       | Assessment Criteria          | Description / Examples                                                                 |
 |--------------------------------|------------------------------|----------------------------------------------------------------------------------------|
