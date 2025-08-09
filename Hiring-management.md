@@ -142,11 +142,13 @@ Find below some examples of Assessment criteria. Note that, not necessarily all 
 
 
 ### 20.1.3 Competency
-
+Define different competency under different competency categories and define respective skill levels.
 
 ### 20.1.4 Interview profile
 
 Create different interview profile in order to guide the interviewers structurally.
+
+<img width="1268" height="613" alt="image" src="https://github.com/user-attachments/assets/a1138f62-cc2b-468f-89a9-d962b18a5a56" />
 
 
 ### 20.1.2 
