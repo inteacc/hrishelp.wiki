@@ -3,6 +3,25 @@
 <img width="1709" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8ce1b543-42c9-4dab-8174-60efa6bfdb62">
 
 
+# 1.0 Job Position
+
+## 1.1 Job Position Budget
+The budgeting approval process for manpower of budgeted year(s). In this process the positions are budgeted by Job profile with budget amount.
+
+The application can be submitted by the respective department or it can be submitted by HR on their behalf. In both cases, workflow for approval will be triggered for approval.
+
+<img width="1232" height="359" alt="image" src="https://github.com/user-attachments/assets/3240f433-4f52-418a-a78c-f8f75907c624" />
+
+Create related workflow before the workflow option is automatically activated.
+
+
+## 1.2 Job Position
+Job Positions and it's vacancy is the starting point of hiring. The position can be a new position or vacant. After the Position budget is approved, you can create the Job Position from Organization menu.
+
+<img width="1268" height="780" alt="image" src="https://github.com/user-attachments/assets/a8e87d44-847a-4c6a-856b-313528a7a867" />
+
+Once the Job Position is approved, it is ready for filling in (Hiring).
+
 
 ## Hiring plan
 Inteacc HCM Hiring system has a planning engine to automatically generate the hiring plan with pre-defined rules and standards of the company. 
