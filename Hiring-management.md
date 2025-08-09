@@ -141,8 +141,10 @@ Find below some examples of Assessment criteria. Note that, not necessarily all 
 
 
 
+### 20.1.3 Competency
 
-### 20.1.3 Interview profile
+
+### 20.1.4 Interview profile
 
 Create different interview profile in order to guide the interviewers structurally.
 
