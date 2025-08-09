@@ -10,7 +10,7 @@ The budgeting approval process for manpower of budgeted year(s). In this process
 
 The application can be submitted by the respective department or it can be submitted by HR on their behalf. In both cases, workflow for approval will be triggered for approval.
 
-<img width="1232" height="359" alt="image" src="https://github.com/user-attachments/assets/3240f433-4f52-418a-a78c-f8f75907c624" />
+<img width="1232" alt="image" src="https://github.com/user-attachments/assets/3240f433-4f52-418a-a78c-f8f75907c624" />
 
 Create related workflow before the workflow option is automatically activated.
 
@@ -18,7 +18,7 @@ Create related workflow before the workflow option is automatically activated.
 ## 1.2 Job Position
 Job Positions and it's vacancy is the starting point of hiring. The position can be a new position or vacant. After the Position budget is approved, you can create the Job Position from Organization menu.
 
-<img width="1268" height="780" alt="image" src="https://github.com/user-attachments/assets/a8e87d44-847a-4c6a-856b-313528a7a867" />
+<img width="1268" alt="image" src="https://github.com/user-attachments/assets/a8e87d44-847a-4c6a-856b-313528a7a867" />
 
 Once the Job Position is approved, it is ready for filling in (Hiring).
 
@@ -26,7 +26,7 @@ Once the Job Position is approved, it is ready for filling in (Hiring).
 # 2.0 Hiring Request
 If there is any position's status is vacant, hiring request can be submitted.
 
-<img width="1468" height="777" alt="image" src="https://github.com/user-attachments/assets/16418b10-0b9c-488d-9a85-f4ea9d2232c5" />
+<img width="1468" alt="image" src="https://github.com/user-attachments/assets/16418b10-0b9c-488d-9a85-f4ea9d2232c5" />
 
 On the left-side table, the list shows all the positions vacant. Select a Job position and click "Hiring Request" to populate the hiring request automatically.
 
