@@ -109,36 +109,34 @@ Create assessment criteria under different assessment criteria categories.
 <img width="1260" height="297" alt="image" src="https://github.com/user-attachments/assets/3e19eea6-0b2e-4aff-a45a-39e24b5a000a" />
 
 
-<html><head></head><body>
-Category | Assessment Criteria | Description / Examples
--- | -- | --
-Skills & Competency | Technical Skills | Proficiency in tools, programming languages, machinery, or systems relevant to the role.
-  | Job-Specific Knowledge | Understanding of industry standards, regulations, or subject matter expertise.
-  | Problem-Solving Ability | Capability to analyze situations and provide effective solutions.
-  | Analytical Skills | Ability to interpret data, identify trends, and make data-driven decisions.
-  | Creativity & Innovation | Generating new ideas or approaches to improve processes or products.
-Experience & Qualification | Educational Background | Degree level, certifications, or specialized training.
-  | Years of Relevant Experience | Direct experience in similar roles or industries.
-  | Project Portfolio | Demonstrated track record through past projects or case studies.
-  | Achievements & Awards | Recognitions, publications, or patents in the field.
-Behavioral & Personality | Communication Skills | Verbal, written, and presentation abilities.
-  | Teamwork & Collaboration | Ability to work effectively with others.
-  | Leadership Potential | Experience in managing teams or projects.
-  | Adaptability | Flexibility in handling change or unexpected challenges.
-  | Work Ethic & Reliability | Consistency, punctuality, and dependability.
-Cultural & Organizational Fit | Alignment with Company Values | Shared beliefs, ethics, and alignment with organizational mission.
-  | Customer Orientation | Commitment to client satisfaction.
-  | Workplace Behavior | Professional conduct, inclusivity, and respect for diversity.
-Assessment & Test-Based | Aptitude Test Score | Cognitive ability, logical reasoning, or numerical analysis.
-  | Personality Assessment Results | MBTI, DISC, Big Five, or similar profiling tools.
-  | Technical Test Performance | Coding challenge, simulation, or hands-on task performance.
-  | Case Study / Role Play | Evaluation through real-world or hypothetical scenarios.
-  | Language Proficiency | TOEFL, IELTS, or internal communication skill tests.
-Compliance & Eligibility | Legal Work Eligibility | Work permits, visa status, and compliance with employment laws.
-  | Background Verification | Education, employment, and criminal record checks.
-  | Health & Safety Compliance | Medical fitness, safety certifications, and job-specific safety requirements.
+| Category                       | Assessment Criteria          | Description / Examples                                                                 |
+|--------------------------------|------------------------------|----------------------------------------------------------------------------------------|
+| **Skills & Competency**        | Technical Skills             | Proficiency in tools, programming languages, machinery, or systems relevant to the role. |
+|                                | Job-Specific Knowledge       | Understanding of industry standards, regulations, or subject matter expertise.         |
+|                                | Problem-Solving Ability      | Capability to analyze situations and provide effective solutions.                      |
+|                                | Analytical Skills            | Ability to interpret data, identify trends, and make data-driven decisions.            |
+|                                | Creativity & Innovation      | Generating new ideas or approaches to improve processes or products.                   |
+| **Experience & Qualification** | Educational Background       | Degree level, certifications, or specialized training.                                 |
+|                                | Years of Relevant Experience | Direct experience in similar roles or industries.                                      |
+|                                | Project Portfolio            | Demonstrated track record through past projects or case studies.                        |
+|                                | Achievements & Awards        | Recognitions, publications, or patents in the field.                                   |
+| **Behavioral & Personality**   | Communication Skills         | Verbal, written, and presentation abilities.                                           |
+|                                | Teamwork & Collaboration     | Ability to work effectively with others.                                               |
+|                                | Leadership Potential         | Experience in managing teams or projects.                                              |
+|                                | Adaptability                 | Flexibility in handling change or unexpected challenges.                               |
+|                                | Work Ethic & Reliability     | Consistency, punctuality, and dependability.                                           |
+| **Cultural & Organizational Fit** | Alignment with Company Values | Shared beliefs, ethics, and alignment with organizational mission.                     |
+|                                | Customer Orientation         | Commitment to client satisfaction.                                                     |
+|                                | Workplace Behavior           | Professional conduct, inclusivity, and respect for diversity.                          |
+| **Assessment & Test-Based**    | Aptitude Test Score          | Cognitive ability, logical reasoning, or numerical analysis.                           |
+|                                | Personality Assessment       | MBTI, DISC, Big Five, or similar profiling tools.                                      |
+|                                | Technical Test Performance   | Coding challenge, simulation, or hands-on task performance.                            |
+|                                | Case Study / Role Play       | Evaluation through real-world or hypothetical scenarios.                               |
+|                                | Language Proficiency         | TOEFL, IELTS, or internal communication skill tests.                                   |
+| **Compliance & Eligibility**   | Legal Work Eligibility       | Work permits, visa status, and compliance with employment laws.                        |
+|                                | Background Verification      | Education, employment, and criminal record checks.                                     |
+|                                | Health & Safety Compliance   | Medical fitness, safety certifications, and job-specific safety requirements.          |
 
-</body></html>
 
 
 
