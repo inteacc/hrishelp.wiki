@@ -85,3 +85,66 @@ For selection, you will find an Edit button to select the candidate and update t
 
 The candidates will be selected or put in pipelines (waiting list) from the next best candidates so that in case the selected candidate refuses to accept the job offer, the management can select from the pipelines.
 
+
+# 20.0 Master Data and Systems Configuration
+
+## 20.1 Hiring Process Design
+
+### 20.1.1 Hiring Step
+Different steps of any hiring processes are defined as first step. These hiring steps can be used in one or multiple "Hiring Processes" you may have to suite the process needs of different employee categories in your organization.
+
+<img width="1265" alt="image" src="https://github.com/user-attachments/assets/575c48c5-7ab0-49f8-bdda-bf713bcd9da5" />
+
+Check if the process step is an interview/test step where the system will automatically activate necessary options. On the other hand, check if the process is an approval step.
+
+### 20.1.2 Assessment Criteria
+Create assessment criteria under different assessment criteria categories.
+
+#### Assessment Criteria Category - examples
+
+<img width="861" height="312" alt="image" src="https://github.com/user-attachments/assets/d7af3525-c3a3-43fc-ab02-c4cf25571fcc" />
+
+#### Assessment Criteria - examples
+
+<img width="1260" height="297" alt="image" src="https://github.com/user-attachments/assets/3e19eea6-0b2e-4aff-a45a-39e24b5a000a" />
+
+
+<html><head></head><body>
+Category | Assessment Criteria | Description / Examples
+-- | -- | --
+Skills & Competency | Technical Skills | Proficiency in tools, programming languages, machinery, or systems relevant to the role.
+  | Job-Specific Knowledge | Understanding of industry standards, regulations, or subject matter expertise.
+  | Problem-Solving Ability | Capability to analyze situations and provide effective solutions.
+  | Analytical Skills | Ability to interpret data, identify trends, and make data-driven decisions.
+  | Creativity & Innovation | Generating new ideas or approaches to improve processes or products.
+Experience & Qualification | Educational Background | Degree level, certifications, or specialized training.
+  | Years of Relevant Experience | Direct experience in similar roles or industries.
+  | Project Portfolio | Demonstrated track record through past projects or case studies.
+  | Achievements & Awards | Recognitions, publications, or patents in the field.
+Behavioral & Personality | Communication Skills | Verbal, written, and presentation abilities.
+  | Teamwork & Collaboration | Ability to work effectively with others.
+  | Leadership Potential | Experience in managing teams or projects.
+  | Adaptability | Flexibility in handling change or unexpected challenges.
+  | Work Ethic & Reliability | Consistency, punctuality, and dependability.
+Cultural & Organizational Fit | Alignment with Company Values | Shared beliefs, ethics, and alignment with organizational mission.
+  | Customer Orientation | Commitment to client satisfaction.
+  | Workplace Behavior | Professional conduct, inclusivity, and respect for diversity.
+Assessment & Test-Based | Aptitude Test Score | Cognitive ability, logical reasoning, or numerical analysis.
+  | Personality Assessment Results | MBTI, DISC, Big Five, or similar profiling tools.
+  | Technical Test Performance | Coding challenge, simulation, or hands-on task performance.
+  | Case Study / Role Play | Evaluation through real-world or hypothetical scenarios.
+  | Language Proficiency | TOEFL, IELTS, or internal communication skill tests.
+Compliance & Eligibility | Legal Work Eligibility | Work permits, visa status, and compliance with employment laws.
+  | Background Verification | Education, employment, and criminal record checks.
+  | Health & Safety Compliance | Medical fitness, safety certifications, and job-specific safety requirements.
+
+</body></html>
+
+
+
+### 20.1.3 Interview profile
+
+Create different interview profile in order to guide the interviewers structurally.
+
+
+### 20.1.2 
