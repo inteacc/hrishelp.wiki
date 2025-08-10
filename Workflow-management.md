@@ -35,7 +35,7 @@ When the employee himself holds the same level of an approver or higher, the use
 
 The Operating locations are defined by hierarcy of Operating locations having parent Operating location defined as well as Oper Loc Type (Operating Location type).
 
-<img width="1251" alt="image" src="https://github.com/user-attachments/assets/c834f4b7-5e6c-4d6e-969f-6a7f14e6c029" />
+<img width="1237" alt="image" src="https://github.com/user-attachments/assets/8841c4b4-4fb7-4ee2-bbf0-b95fd2cb3a03" />
 
 In this model, the hierarchy of Operating locations upto "Head Office" has "Authority Category" mapped to have HR, Accounts Employee to act as the approvers.
 
