@@ -32,9 +32,15 @@ When the employee for which the approval is required holds the same grade or eve
 When the employee himself holds the same level of an approver or higher, the user is selected based on the grade-level field (as marked above) which is senior to the employee.
 
 ## 1.4 Operating Location Authority as approver
+
+The Operating locations are defined by hierarcy of Operating locations having parent Operating location defined as well as Oper Loc Type (Operating Location type).
+
+<img width="1251" alt="image" src="https://github.com/user-attachments/assets/c834f4b7-5e6c-4d6e-969f-6a7f14e6c029" />
+
 In this model, the hierarchy of Operating locations upto "Head Office" has "Authority Category" mapped to have HR, Accounts Employee to act as the approvers.
 
-<img width="1230" alt="image" src="https://github.com/user-attachments/assets/31fc7894-ee02-46ab-8be2-fc79cd958fca" />
+<img width="1239" alt="image" src="https://github.com/user-attachments/assets/76d76af2-9718-456e-aed5-fb8fe14c4349" />
+
 
 
 The Oper Loc Authority is used in the workflow:
