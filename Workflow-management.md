@@ -34,11 +34,18 @@ When the employee himself holds the same level of an approver or higher, the use
 ## 1.4 Operating Location Authority as approver
 In this model, the hierarchy of Operating locations upto "Head Office" has "Authority Category" mapped to have HR, Accounts Employee to act as the approvers.
 
-<img width="1230" height="778" alt="image" src="https://github.com/user-attachments/assets/31fc7894-ee02-46ab-8be2-fc79cd958fca" />
+<img width="1230" alt="image" src="https://github.com/user-attachments/assets/31fc7894-ee02-46ab-8be2-fc79cd958fca" />
+
 
 The Oper Loc Authority is used in the workflow:
 
-<img width="1436" height="648" alt="image" src="https://github.com/user-attachments/assets/e46c860a-aabc-42fc-a0b9-b79aaa4d8dfd" />
+<img width="1436" alt="image" src="https://github.com/user-attachments/assets/e46c860a-aabc-42fc-a0b9-b79aaa4d8dfd" />
+
+When this option is selected in the Workflow, the approver is selected dynamically based on the Authority Category selected employee mapped for the respective Operating Location.
+
+The Operating Location Types are:
+
+<img width="302" alt="image" src="https://github.com/user-attachments/assets/097494ed-792e-4aab-8746-0b459c171522" />
 
 
 ## 1.5 Delegation of authority
