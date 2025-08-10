@@ -47,6 +47,10 @@ The Operating Location Types are:
 
 <img width="302" alt="image" src="https://github.com/user-attachments/assets/097494ed-792e-4aab-8746-0b459c171522" />
 
+Authority Category:
+
+<img width="418" alt="image" src="https://github.com/user-attachments/assets/642ad3b6-80de-43f1-b957-bfb69edf8db0" />
+
 
 ## 1.5 Delegation of authority
 When you want to use the delegation of authority that varies from number of days or amount of approval this use this option e.g. an approver can approve max 7 days of leave.
