@@ -1,6 +1,7 @@
 DPS Process Overview
 
-<img width="1479" alt="image" src="https://github.com/user-attachments/assets/34f80dad-790c-4752-acb8-77405fc3f487" />
+<img width="1056" alt="image" src="https://github.com/user-attachments/assets/2f1da119-8e36-47fa-8c2f-fc7b1c19347f" />
+
 
 
 
