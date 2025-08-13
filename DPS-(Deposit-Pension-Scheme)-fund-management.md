@@ -1,3 +1,8 @@
+DPS Process Overview
+
+<img width="1254" alt="image" src="https://github.com/user-attachments/assets/e7ad834c-bec8-4b78-b0bc-db654106323b" />
+
+
 # 1.0 DPS account application
 Employees can submit application through self-service menu only themselves or through DPS admin user.
 
