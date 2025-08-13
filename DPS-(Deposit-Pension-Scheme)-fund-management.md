@@ -1,7 +1,7 @@
 DPS Process Overview
 
-<img width="1351" alt="image" src="https://github.com/user-attachments/assets/d3a92d48-831c-4fd1-bb7f-d47f60859a1d" />
 
+<img width="1428" alt="image" src="https://github.com/user-attachments/assets/ad80a9e3-dbee-4504-ac41-ffda6db8dded" />
 
 
 # 1.0 DPS account application
