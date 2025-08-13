@@ -100,7 +100,6 @@ Final settlement is created either of the following routes:
 1. On Cancellation
 1. On Early settlement application
 
-<img width="355" alt="image" src="https://github.com/user-attachments/assets/dc599c9c-c21e-4ace-8377-eb79a8bdfa21">
 
 Depending on the route of the final settlement and age of the DPS account, the final settlement will be calculated automatically following the roles defined.
 
@@ -108,7 +107,7 @@ Depending on the route of the final settlement and age of the DPS account, the f
 Create a cron job for the class: "createDpsFinalSettlementJob" in order to automatically create final settlement when any DPS is matured.
 
 
-## 5.2 Payment
+## 5.3 Payment
 While the payment of DPS account remains the functionality of accounting system, there is an option to update the payment information of the final settlement of the DPS account.
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/a46ad3d9-1e84-4c7e-b847-ecc78078e2cf">
