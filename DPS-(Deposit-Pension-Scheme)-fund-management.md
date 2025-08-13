@@ -91,13 +91,22 @@ this will be available for final settlement/refund.
 
 A DPS final settlement can be originated from different routes that you can select from the drop-down menu in the final settlement screen.
 
-<img width="1366" alt="image" src="https://github.com/user-attachments/assets/ee194ad5-c845-48a4-abe5-18af90adebf2" />
+<img width="1265" alt="image" src="https://github.com/user-attachments/assets/6b12844f-eb8f-4d67-93a2-df2f0b9b8713" />
 
+Click calculation button to refresh the final settlement calculation automatically.
+
+Final settlement is created either of the following routes:
+1. On Maturity
+1. On Cancellation
+1. On Early settlement application
 
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/dc599c9c-c21e-4ace-8377-eb79a8bdfa21">
 
-
 Depending on the route of the final settlement and age of the DPS account, the final settlement will be calculated automatically following the roles defined.
+
+## 5.2 Cron Job for Final settlement on maturity
+Create a cron job for the class: "createDpsFinalSettlementJob" in order to automatically create final settlement when any DPS is matured.
+
 
 ## 5.2 Payment
 While the payment of DPS account remains the functionality of accounting system, there is an option to update the payment information of the final settlement of the DPS account.
