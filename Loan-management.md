@@ -3,7 +3,7 @@ The loan management process here is applicable to both loans related to loans an
 
 Loan Application and Account overview
 
-<img width="1084" height="566" alt="image" src="https://github.com/user-attachments/assets/716b79aa-9b67-48f0-a4db-d4256b3cf4d9" />
+<img width="1084" alt="image" src="https://github.com/user-attachments/assets/716b79aa-9b67-48f0-a4db-d4256b3cf4d9" />
 
  
 ## 1.0 Loan type
@@ -11,7 +11,7 @@ Loan type is user definable where you have options to design different loan prod
 
 Each loan may optionally have criteria for entitlements which is also user-definable.
 
-<img width="1443" height="621" alt="image" src="https://github.com/user-attachments/assets/7193ae7f-3853-4142-90db-c9c7956d99c9" />
+<img width="1443" alt="image" src="https://github.com/user-attachments/assets/7193ae7f-3853-4142-90db-c9c7956d99c9" />
 
 
 There are the following built-in criteria that user can consider while configuring the loan type criteria:
