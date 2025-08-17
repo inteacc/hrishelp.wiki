@@ -148,7 +148,8 @@ Select the "Workshift" view or "Day type" view. Then select the year and month t
 
 ## 8.1 Employee work calendar schedule
 
-<img width="1425" alt="image" src="https://github.com/user-attachments/assets/d939b1d0-d965-4c18-9250-accb416c6307">
+<img width="1266" height="386" alt="image" src="https://github.com/user-attachments/assets/a0d20087-51ff-4da2-b821-edb3cae217b7" />
+
 
 * Select work-calendar update category  to default
 * Select worksheet or rotated employee
