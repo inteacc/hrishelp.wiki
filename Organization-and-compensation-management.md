@@ -56,6 +56,8 @@ Some important fields of employee profile are:
 Salary is also defined in Employee profile in "Salary" tab
 
 Special Employee Group:
+This is from Hierarchy as maintained under master data:
+
 <img width="1291" height="526" alt="image" src="https://github.com/user-attachments/assets/223c698d-4e11-4bf3-99ab-c74d47b58a7e" />
 
 
@@ -306,7 +308,8 @@ This special employee group is subset of Hierarchy, with Hierarchy type "Employe
 
 Menu path: Master data > General > Hierarchies
 
-<img width="1268" height="542" alt="image" src="https://github.com/user-attachments/assets/aa0ad6be-33c9-4b63-833c-98fea0d1e241" />
+<img width="1465" alt="image" src="https://github.com/user-attachments/assets/5a0249c5-4011-4a6a-a9e0-3e8a52ec12f8" />
+
 
 If you click "Create Child", the parent level and company will be selected automatically.
 
