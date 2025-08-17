@@ -294,6 +294,18 @@ In summary, functional areas represent broad domains of expertise, departments a
 
 
 ## 10.5 Employee Group
+### 10.5.1 Employee group
+
+
+### 10.5.2 Special Employee Group
+
+This special employee group is subset of Hierarchy, with Hierarchy type "Employee" as below:
+
+Menu path: Master data > General > Hierarchies
+
+<img width="1268" height="542" alt="image" src="https://github.com/user-attachments/assets/aa0ad6be-33c9-4b63-833c-98fea0d1e241" />
+
+If you click "Create Child", the parent level and company will be selected automatically.
 
 ## 10.6 Employee grade
 
