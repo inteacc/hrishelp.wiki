@@ -56,7 +56,7 @@ Some important fields of employee profile are:
 Salary is also defined in Employee profile in "Salary" tab
 
 Special Employee Group:
-This is from Hierarchy as maintained [[text](url)](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#1052-special-employee-group) under master data:
+This is from Hierarchy as maintained under the master data (Master data > General > Hierarchy):
 
 <img width="1291" height="526" alt="image" src="https://github.com/user-attachments/assets/223c698d-4e11-4bf3-99ab-c74d47b58a7e" />
 
