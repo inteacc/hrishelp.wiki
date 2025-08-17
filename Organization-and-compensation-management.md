@@ -55,6 +55,9 @@ Some important fields of employee profile are:
  
 Salary is also defined in Employee profile in "Salary" tab
 
+Special Employee Group:
+<img width="1291" height="526" alt="image" src="https://github.com/user-attachments/assets/223c698d-4e11-4bf3-99ab-c74d47b58a7e" />
+
 
 ## 04. Job Confirmation
 Click on the job confirmation menu and display the list screen like below. As you see there are two sections, on your left, the table shows the list of employees whose job confirmation is not done yet. On your right-hand side table, this shows confirmation in progress or completed, depending on what options you have selected from the radio-button options you have. 
