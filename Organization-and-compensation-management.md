@@ -58,8 +58,9 @@ Salary is also defined in Employee profile in "Salary" tab
 Special Employee Group:
 This is from Hierarchy as maintained under the master data (Master data > General > Hierarchy):
 
-<img width="1291" height="526" alt="image" src="https://github.com/user-attachments/assets/223c698d-4e11-4bf3-99ab-c74d47b58a7e" />
+<img width="1291" alt="image" src="https://github.com/user-attachments/assets/223c698d-4e11-4bf3-99ab-c74d47b58a7e" />
 
+This special employee group may have many uses like it is used to filter employees in [Work Calendar](https://github.com/inteacc/hrishelp/wiki/Attendance-management#81-employee-work-calendar-schedule)
 
 ## 04. Job Confirmation
 Click on the job confirmation menu and display the list screen like below. As you see there are two sections, on your left, the table shows the list of employees whose job confirmation is not done yet. On your right-hand side table, this shows confirmation in progress or completed, depending on what options you have selected from the radio-button options you have. 
@@ -310,6 +311,7 @@ Menu path: Master data > General > Hierarchies
 
 <img width="1465" alt="image" src="https://github.com/user-attachments/assets/5a0249c5-4011-4a6a-a9e0-3e8a52ec12f8" />
 
+This special employee group may have many uses like it is used to filter employees in [Work Calendar](https://github.com/inteacc/hrishelp/wiki/Attendance-management#81-employee-work-calendar-schedule)
 
 If you click "Create Child", the parent level and company will be selected automatically.
 
