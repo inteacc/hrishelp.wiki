@@ -60,7 +60,7 @@ This is from Hierarchy as maintained under the master data (Master data > Genera
 
 <img width="1291" alt="image" src="https://github.com/user-attachments/assets/223c698d-4e11-4bf3-99ab-c74d47b58a7e" />
 
-This special employee group may have many uses like it is used to filter employees in [Work Calendar](https://github.com/inteacc/hrishelp/wiki/Attendance-management#81-employee-work-calendar-schedule)
+This special employee group may have many uses like it is used to filter employees in [Work Calendar](https://github.com/inteacc/hrishelp/wiki/Attendance-management#81-employee-work-calendar-schedule) and this is maintained under [Master Data](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#1052-special-employee-group)
 
 ## 04. Job Confirmation
 Click on the job confirmation menu and display the list screen like below. As you see there are two sections, on your left, the table shows the list of employees whose job confirmation is not done yet. On your right-hand side table, this shows confirmation in progress or completed, depending on what options you have selected from the radio-button options you have. 
