@@ -148,7 +148,7 @@ Select the "Workshift" view or "Day type" view. Then select the year and month t
 
 ## 8.1 Employee work calendar schedule
 
-<img width="1266" height="386" alt="image" src="https://github.com/user-attachments/assets/a0d20087-51ff-4da2-b821-edb3cae217b7" />
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/a0d20087-51ff-4da2-b821-edb3cae217b7" />
 
 
 * Select work-calendar update category  to default
