@@ -55,7 +55,7 @@ Additional options in Loan Type for configuration:
 <img width="1403" height="318" alt="image" src="https://github.com/user-attachments/assets/1b5d4370-5ea9-41dc-8be3-020adb1df066" />
 
 
-<img width="988" height="367" alt="image" src="https://github.com/user-attachments/assets/a34a47c7-9c17-4102-a75b-b1500341fc89" />
+<img width="988" alt="image" src="https://github.com/user-attachments/assets/a34a47c7-9c17-4102-a75b-b1500341fc89" />
 
 List of options that can be used as rule:
 
@@ -73,12 +73,12 @@ List of options that can be used as rule:
 | 10  | Not on leave without pay               | 1      | Employee must not be on leave without pay. |
 
 
-<img width="1303" height="362" alt="image" src="https://github.com/user-attachments/assets/c54f79e3-b00e-4626-a3cf-e46b6df564a9" />
+<img width="1303" alt="image" src="https://github.com/user-attachments/assets/c54f79e3-b00e-4626-a3cf-e46b6df564a9" />
 
 In order to control which leave types can be off-set with the loan-type being configured, maintain the list here. Beyond the list, the system, will not allow merging any other loan type.
 
 
-<img width="1322" height="588" alt="image" src="https://github.com/user-attachments/assets/b14b2471-0d95-4894-9c65-a8a49c6c2cdb" />
+<img width="1322" alt="image" src="https://github.com/user-attachments/assets/b14b2471-0d95-4894-9c65-a8a49c6c2cdb" />
 
 
 
@@ -136,7 +136,7 @@ When any loan account is created (automatic for fund long and manual for a compa
 
 On the other hand, when a salary is processed, the installment deducted from the salary is posted automatically to the loan acct.
 
-<img width="1433" height="729" alt="image" src="https://github.com/user-attachments/assets/e512e5bc-fde6-47c5-9b4a-b0c44e6d6e75" />
+<img width="1433" alt="image" src="https://github.com/user-attachments/assets/e512e5bc-fde6-47c5-9b4a-b0c44e6d6e75" />
 
 
 ### 5.1 First installment due date
@@ -144,13 +144,13 @@ The first installment due date is automatically calculated by the system based o
 - Date Paid
 - First installment due parameter defined in respective loan type
 
-<img width="1155" height="404" alt="image" src="https://github.com/user-attachments/assets/0c2056c9-63fd-4687-86a8-165cff2cd1e9" />
+<img width="1155" alt="image" src="https://github.com/user-attachments/assets/0c2056c9-63fd-4687-86a8-165cff2cd1e9" />
 
 
 
 In this example, when the payment date is 31 July which is falling withing August payroll month (In this example the payroll month is from 21 Jun to 20 July). Since the parameter for first installment due is = 1, the first installement due month would be September as below:
 
-<img width="896" height="218" alt="image" src="https://github.com/user-attachments/assets/c5fb1243-1e37-448f-a6a9-f6e84cef1651" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/c5fb1243-1e37-448f-a6a9-f6e84cef1651" />
 
 The instalment due date is taken from the last date of the payroll month e.g. 20th in this case.
 
@@ -177,7 +177,7 @@ When a new loan is applied for or a new loan account is created, there is an opt
 When you select an approved loan application for loan disbursement and creation of a loan account, the proposed loan account for merging/offsetting will be loaded automatically and the total loan amount will be the sum of the applied loan amount and the principal balance of the loan account being merged.
 
 
-<img width="1442" height="755" alt="image" src="https://github.com/user-attachments/assets/2176bf5d-9e5d-4a41-942a-842d1e85e10e" />
+<img width="1442" alt="image" src="https://github.com/user-attachments/assets/2176bf5d-9e5d-4a41-942a-842d1e85e10e" />
 
 
 This can be selected at the time of submitting the loan application or when the loan admin/accounts team creates the loan account by making the disbursement.
@@ -231,15 +231,15 @@ Early settlement can be -
 
 When you enter the amount, the system is intelligent enough to determine whether it is a partial or full payment.
 
-<img width="1447" height="389" alt="image" src="https://github.com/user-attachments/assets/b5805678-9986-49ea-b301-645be85640de" />
+<img width="1447" alt="image" src="https://github.com/user-attachments/assets/b5805678-9986-49ea-b301-645be85640de" />
 
 For example, in the image above, the settlement is a full payment. On the other hand, if the payment amount proposed is smaller than teh balance amount then system will automatically change the settlement type to "Lump Sum Payment" as you can see in the image below:
 
-<img width="1442" height="497" alt="image" src="https://github.com/user-attachments/assets/6f89fc3c-d5c2-4bbc-ab26-bb23df6c23dd" />
+<img width="1442" alt="image" src="https://github.com/user-attachments/assets/6f89fc3c-d5c2-4bbc-ab26-bb23df6c23dd" />
 
 In case of lump-sum payment, the system will give you option to select the number of installments, if you want to reduce, new instalment amount and next deduction date i.e. next payroll end date.
 
-<img width="1436" height="487" alt="image" src="https://github.com/user-attachments/assets/81e20bfd-bc5d-43d2-953f-b2794560649f" />
+<img width="1436" alt="image" src="https://github.com/user-attachments/assets/81e20bfd-bc5d-43d2-953f-b2794560649f" />
  
 If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
 
