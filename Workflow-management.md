@@ -76,6 +76,7 @@ There are three (3) related fields needs to be updated as circled in the above s
 
 <img width="2046" alt="image" src="https://github.com/user-attachments/assets/f2f6c31e-9119-422f-9caa-5f85ebec6856">
 
+## 2.1 Configuration of workflow
 
 Step name: Typically, checked by, approved by, etc.
 ### Workflow escalation type: 
@@ -114,6 +115,26 @@ When an Approver group is selected in a workflow, the users within the "Approval
 #### Manager higher levels 
 Approvers will be derived from the organizational hierarchy of the employee.
 
+## 2.2 Email notifications setup
+
+### 2.2.1 The following fields should be selected/checked as marked in the image:
+
+<img width="1465" alt="image" src="https://github.com/user-attachments/assets/dbbeffd9-6412-4b9f-9609-d935765dbd1b" />
+
+### 2.2.2 Email template configuration
+Your HCM System is coming with built-in engine to design and development of email template to suit your company needs. 
+
+#### First Create the email templates or copy from inteacc's already developed templates (ask Inteacc team for assistance)
+
+<img width="1510" height="803" alt="image" src="https://github.com/user-attachments/assets/294c65ee-7f7a-467c-9088-02afdaa78442" />
+
+
+#### Create and Update the mapping of the templates for subject and body of the emails
+
+<img width="1257" alt="image" src="https://github.com/user-attachments/assets/b0d7bea7-e016-4780-8f2d-c5453494bbe6" />
+
+
+You're ready to run.
 
 # 3. SUBMIT FOR APPROVAL
 Documents/Transactions are developed to be workflow relevant and a workflow is designed like above, as an employee end-user when you go to the screen, you will see the option to "Initiate Workflow" as indicated in the screenshot below:
