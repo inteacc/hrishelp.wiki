@@ -242,6 +242,12 @@ Here, let's discuss what those fields mean.
 | 28  | **Update leave bal ch holiday cal**      | When checked, if an employee transfers from 5 days a week to 6 days a week (or vice versa), the system will recalculate the leave due days for the respective employee.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | 29  | **Workflow**      | Select the respective leave type's workflow here when you want the specific leave type will have the spepcific workflow. If you do not select the workflow in this field, the system will use the workflow of the respective category automatically which will be common across all leave types.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
+### 10.2.5 Auto-reschedule loan
+
+<img width="1202" height="101" alt="image" src="https://github.com/user-attachments/assets/9894bcf2-c435-4893-9302-c972f99b906a" />
+
+When this above option is selected, teh system will automatically reschedule employee's loans.
+
 
 ## 10.3 Event-based leave
 
