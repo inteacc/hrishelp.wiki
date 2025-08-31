@@ -54,7 +54,7 @@ Left panel is used to filter data beofore the In/Out time is updated.
 
 <img width="1301" height="625" alt="image" src="https://github.com/user-attachments/assets/f1ba0080-d273-4e37-b63f-c4973ff63cf6" />
 
-
+When it is created, Attend missed entries are created. If there is any existing updates is selected, it will update.
 
   
 # 5.0 Attendance log - exceptions only
