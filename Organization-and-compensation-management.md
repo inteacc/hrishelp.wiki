@@ -14,7 +14,7 @@ Here are some common elements found in a job profile:
 * Reporting Structure: Information about who the position reports to and who might report to the position.
 * Working Conditions: Details about the working environment, hours, travel requirements, etc.
 
-<img width="1264" height="374" alt="image" src="https://github.com/user-attachments/assets/44b901d8-8a09-4cb1-b3fb-36f144128288" />
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/44b901d8-8a09-4cb1-b3fb-36f144128288" />
 
 
 Job profiles serve as a guideline for both employers and employees. For employers, they help in attracting suitable candidates, setting performance expectations, and facilitate performance evaluations. For employees, they provide clarity on job expectations and help in career planning and development.
