@@ -47,6 +47,15 @@ If any employee misses logging into the machine for attendance this option can b
 * When employee access to this screen the user's own name is automatically loaded and uneditable. However, if HR/admin user logs in to apply for others then the employee field becomes editable.
 
 * When workflow is activated, individual employee has to submit for approval i.e. click on the submit button so that the application is routed to the approvers as defined for this type of applications.
+
+## 4.2 Quick mode of attendance missed entry
+
+Left panel is used to filter data beofore the In/Out time is updated.
+
+<img width="1301" height="625" alt="image" src="https://github.com/user-attachments/assets/f1ba0080-d273-4e37-b63f-c4973ff63cf6" />
+
+
+
   
 # 5.0 Attendance log - exceptions only
 As an individual employee can be configured to be Exception-only log especially where this is no attendance machine installed, in order to reduce the manual update of attendance workload, this option helps only updating the exceptions i.e. late, absent only.
