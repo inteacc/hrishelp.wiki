@@ -14,7 +14,14 @@ Here are some common elements found in a job profile:
 * Reporting Structure: Information about who the position reports to and who might report to the position.
 * Working Conditions: Details about the working environment, hours, travel requirements, etc.
 
+<img width="1264" height="374" alt="image" src="https://github.com/user-attachments/assets/44b901d8-8a09-4cb1-b3fb-36f144128288" />
+
+
 Job profiles serve as a guideline for both employers and employees. For employers, they help in attracting suitable candidates, setting performance expectations, and facilitate performance evaluations. For employees, they provide clarity on job expectations and help in career planning and development.
+
+### Job profile access by Job family
+Job profiles can be maintained by Job family that can be controlled through the row-level access of Job Family. If the row-level access on Job Family is maintained, the users will be able to see and manage Job profiles by their authorized Job families.
+
 
 ## 02. Job Position
 A job position refers to a specific role within an organization that outlines the tasks, responsibilities, and qualifications associated with the position. It is a formal label assigned to a particular job within a company's organizational structure.
