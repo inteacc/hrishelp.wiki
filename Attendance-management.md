@@ -50,7 +50,7 @@ If any employee misses logging into the machine for attendance this option can b
 
 ## 4.2 Quick mode of attendance missed entry
 
-Left panel is used to filter data beofore the In/Out time is updated.
+Left panel is used to filter data before the In/Out time is updated.
 
 <img width="1301" alt="image" src="https://github.com/user-attachments/assets/f1ba0080-d273-4e37-b63f-c4973ff63cf6" />
 
