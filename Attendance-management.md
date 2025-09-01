@@ -243,15 +243,24 @@ Steps:
      * employees work starts at 9:00 AM 
      * Shift starts at 10:00 pm and ends at 6:00 AM next day.
 
-## 10.2 Overtime Calculation method
+## 10.2 Over schedule and overtime
+
+If you want to keep strict control on overtime which is only allowed when the overtime is "scheduled" then check the following option in "Payroll Rule":
+
+<img width="1296" height="245" alt="image" src="https://github.com/user-attachments/assets/66a4a6ea-6d51-4c5c-b9ea-1fbfcdb6c6ea" />
+
+
+## 10.3 Overtime Calculation method
 You may have one or more calculation methods that can be applicable to different companies or even different employee groups within the company.
 
-## 10.3 Overtime entitlement
+## 10.4 Overtime entitlement
 This is defined in Employee profile, identifying whether the employee is entitled for the overtime allowance based on the overtime hours worked.
 
 <img width="894" alt="image" src="https://github.com/user-attachments/assets/e4f41be6-686d-420a-9d50-07b92116bd81" />
 
-## 10.4 Overtime Allowance Rate
+
+
+## 10.5 Overtime Allowance Rate
 Like many other allowance rates, you have to create one-allowance rate for overtime. 
 <img width="1300" alt="image" src="https://github.com/user-attachments/assets/f5b3072b-23ac-4474-8c04-dc8212612f87" />
 
