@@ -125,10 +125,6 @@ Simple and easy steps:
 You will see all the records have been generated 
 
 
-# 7.0 Overtime schedule
-
-<img width="1424" alt="image" src="https://github.com/user-attachments/assets/d2ae350d-9cf1-48c3-89b1-4dff8de9e9a1">
-
 
 # 8.0 Work calendar
 The HR admin user(s) should create work calendar for the upcoming month9s) or for the full year with a very simple steps or this can be scheduled as background job in Quartz module.
@@ -233,8 +229,8 @@ The attendance of suspended employees is governed by the suspension decision tha
 Attendance summary automatically considers the respective suspension decisions of the employee for the effective date which is applied both in 
 attendance summary and payroll as applicable.
 
-
-# 10.0 Overtime schedule
+# 10 Overtime
+## 10.1 Overtime schedule
 
 Overtime schedule has Many different usage e.g. Inform employees concerned, Control who's needed for the specific duration so that employees can manage personal time schedule too. Also the overtime hours is also controlling. 
 
@@ -246,6 +242,22 @@ Steps:
 * Work start date specifies when the workshift starts e.g. 
      * employees work starts at 9:00 AM 
      * Shift starts at 10:00 pm and ends at 6:00 AM next day.
+
+## 10.2 Overtime Calculation method
+You may have one or more calculation methods that can be applicable to different companies or even different employee groups within the company.
+
+## 10.3 Overtime entitlement
+This is defined in Employee profile, identifying whether the employee is entitled for the overtime allowance based on the overtime hours worked.
+
+<img width="894" alt="image" src="https://github.com/user-attachments/assets/e4f41be6-686d-420a-9d50-07b92116bd81" />
+
+## 10.4 Overtime Allowance Rate
+Like many other allowance rates, you have to create one-allowance rate for overtime. 
+<img width="1300" alt="image" src="https://github.com/user-attachments/assets/f5b3072b-23ac-4474-8c04-dc8212612f87" />
+
+The allowance you create for the overtime, the Mgt Strategy should be as indicated below:
+<img width="1487" alt="image" src="https://github.com/user-attachments/assets/f2510e72-b96b-456e-9382-68a73796f443" />
+
 
 # 11. Late notifications
 This option is to notify supervisor when any employee is late more than 7 days in a month.
