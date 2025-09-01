@@ -247,7 +247,7 @@ Steps:
 
 If you want to keep strict control on overtime which is only allowed when the overtime is "scheduled" then check the following option in "Payroll Rule":
 
-<img width="1296" height="245" alt="image" src="https://github.com/user-attachments/assets/66a4a6ea-6d51-4c5c-b9ea-1fbfcdb6c6ea" />
+<img width="1296" alt="image" src="https://github.com/user-attachments/assets/66a4a6ea-6d51-4c5c-b9ea-1fbfcdb6c6ea" />
 
 
 ## 10.3 Overtime Calculation method
@@ -264,6 +264,7 @@ This is defined in Employee profile, identifying whether the employee is entitle
 Like many other allowance rates, you have to create one-allowance rate for overtime. 
 <img width="1300" alt="image" src="https://github.com/user-attachments/assets/f5b3072b-23ac-4474-8c04-dc8212612f87" />
 
+## 10.6 Allowance for overtime
 The allowance you create for the overtime, the Mgt Strategy should be as indicated below:
 <img width="1487" alt="image" src="https://github.com/user-attachments/assets/f2510e72-b96b-456e-9382-68a73796f443" />
 
