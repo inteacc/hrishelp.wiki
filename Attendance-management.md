@@ -68,7 +68,7 @@ Before upload the excel, make sure the following columns are filled in properly 
 * In time
 * Out time
   
-The "Appl Date" will be populated from the current date.
+The "Atten missed entry no.", "Appl Date", "WorkShift" etc. fields will be populated automatically, you do not need to populate in the template. Other fields like Name, Designation, Operating location etc. will be displayed from Employee Profile, hence, no need to update. 
 
 
 # 5.0 Attendance log - exceptions only
