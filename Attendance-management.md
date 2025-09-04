@@ -56,7 +56,21 @@ Left panel is used to filter data before the In/Out time is updated.
 
 When it is created, Attend missed entries are created. The entries are created as Approved statue by default. If there is any existing updates is selected, it will update.
 
+## 4.3 Upload attendance missed entries
+
+Download the template as indicated in the screen below. Then upload the updated excel to mass create the attendance missed entries.
+
+<img width="1307" alt="image" src="https://github.com/user-attachments/assets/eb93cd8c-d2c1-4a1c-870b-cd11efc63bee" />
+
+Before upload the excel, make sure the following columns are filled in properly and do not change the columns order:
+* Employee code
+* Attend date
+* In time
+* Out time
   
+The "Appl Date" will be populated from the current date.
+
+
 # 5.0 Attendance log - exceptions only
 As an individual employee can be configured to be Exception-only log especially where this is no attendance machine installed, in order to reduce the manual update of attendance workload, this option helps only updating the exceptions i.e. late, absent only.
 
