@@ -136,6 +136,9 @@ Your HCM System is coming with built-in engine to design and development of emai
 
 You're ready to run.
 
+The details of the email template is provided in [section 10](https://github.com/inteacc/hrishelp/wiki/Workflow-management#10-message-templates)
+
+
 # 3. SUBMIT FOR APPROVAL
 Documents/Transactions are developed to be workflow relevant and a workflow is designed like above, as an employee end-user when you go to the screen, you will see the option to "Initiate Workflow" as indicated in the screenshot below:
 
