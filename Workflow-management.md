@@ -231,6 +231,8 @@ In order to activate, turn on the option in respective workflow as circled in th
 
 The system will automatically start notifying.
 
+The system will use Message Templates defined as explained in section 2.2 and 10 
+
 ## 7.3 Email history
 You may check the email sending history and status below
 
@@ -239,7 +241,21 @@ System admin > Email > Email history
 <img width="1253" alt="image" src="https://github.com/user-attachments/assets/500f6bc3-20d4-42a3-b220-dcf8abba50bf" />
 
 
+# 10 Message Templates
+Message templates are user definable from System Admin > Message Template > menu
 
+* Workflow related message template - to approvers
+* Workflow related message template - to applicants
+* Escalation email to supervisor for the overdue Workflows
+
+
+## 10.01 Workflow related message template - to approvers
+
+## 10.02 Workflow related message template - to applicants
+
+## 10.03 Escalation email to supervisor for the overdue Workflows
+
+ 
 
 
 
