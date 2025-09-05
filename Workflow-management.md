@@ -126,7 +126,7 @@ Your HCM System is coming with built-in engine to design and development of emai
 
 #### First Create the email templates or copy from inteacc's already developed templates (ask Inteacc team for assistance)
 
-<img width="1510" height="803" alt="image" src="https://github.com/user-attachments/assets/294c65ee-7f7a-467c-9088-02afdaa78442" />
+<img width="1510" alt="image" src="https://github.com/user-attachments/assets/294c65ee-7f7a-467c-9088-02afdaa78442" />
 
 
 #### Create and Update the mapping of the templates for subject and body of the emails
