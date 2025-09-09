@@ -127,6 +127,8 @@ Notice that, there are two different options for the notification.
 - At header level "Notify employee by Email". When checked, the respective employee will receive email notification when the application is approved, declined, returned for correction etc.
 - At Workflow line level "Notification active". When checked, the respective approver of the workflow will receive email notification when an employee has submitted for approval.
 
+When you activate the email notification option, make sure the respective Message Templates are created and mapped as explained in the following section.
+
 ### 2.2.2 Email template configuration
 Your HCM System is coming with built-in engine to design and development of email template to suit your company needs. 
 
