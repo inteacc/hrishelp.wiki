@@ -15,6 +15,7 @@ Menu path: Master data > Workflow > Workflow > Create
 - Description - optional
 - Use delegation of authority (DOA): When checked, this will activate the management of days/amount each approver can approve.
 - Limit amount field - This field is mandatory when you check the "use delegation of authority". You will find one or more fields (numeric field) in the combo box to select from. The field you select, this option will be used by the application dynamically to apply the delegation of authority defined in the workflow approval steps.
+- Notify employee by email: When selected, the applicant employees will receive email notifications when there is a changes in submitted application for approval e.g. when approved, when declined, when returned for correction etc. Make sure you maintained the respective Message Templates before activating the option.
 - List of approval steps and approvers with rules as defined below:
 
 
