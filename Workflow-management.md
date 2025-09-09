@@ -361,6 +361,22 @@ Email body
 </html>
 ```
 
+### 10.1.02 Leave Withdrawal approval request
+
+Subject template
+
+```html
+An withdrawal request of ${leaveData.getValue("leaveTypeName")} is waiting for your approval. (PIN #${leaveData.getValue("employeeCode")})
+```
+
+
+Body template
+```html
+<body style="box-sizing: border-box; margin: 0;"><meta charset="UTF-8"><title>Leave Request</title><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="box-sizing: border-box;"><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td align="left" id="ir8a" style="box-sizing: border-box; padding: 20px; color: black;"><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" id="i3u73" style="box-sizing: border-box; width: 600px;"><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td id="iv9ek" style="box-sizing: border-box; padding: 0; text-align: left;" align="left"><p style="box-sizing: border-box;">Dear ${approverEmployee.name},</p><p id="izm79" style="box-sizing: border-box;">An withdrawal request of ${leaveData.getValue("leaveTypeName")} is waiting for your approval. Please find the details of the application below:</p><!-- Applicant Details --><h3 id="ia0w8" style="box-sizing: border-box; margin-bottom: 10px;">Applicant Details:</h3><table role="presentation" border="0" cellpadding="5" cellspacing="0" width="100%" style="box-sizing: border-box;"><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td width="30%" id="idkxe" style="box-sizing: border-box; font-weight: bold;">Applicant</td><td style="box-sizing: border-box;">: ${leaveData.getValue("employeeName")}</td></tr><tr style="box-sizing: border-box;"><td id="iftob" style="box-sizing: border-box; font-weight: bold;">PIN</td><td style="box-sizing: border-box;">: ${leaveData.getValue("employeeCode")}</td></tr><tr style="box-sizing: border-box;"><td id="ic6yi" style="box-sizing: border-box; font-weight: bold;">Designation</td><td style="box-sizing: border-box;">: ${leaveData.getValue("designationName")}</td></tr><tr style="box-sizing: border-box;"><td id="ip4rd" style="box-sizing: border-box; font-weight: bold;">Location</td><td style="box-sizing: border-box;">: ${leaveData.getValue("operLocName")}</td></tr><tr style="box-sizing: border-box;"><td id="ikjvw" style="box-sizing: border-box; font-weight: bold;">Project</td><td style="box-sizing: border-box;">: ${leaveData.getValue("sectionName")}</td></tr></tbody></table><!-- Application Details --><h3 id="i91mf" style="box-sizing: border-box; margin-top: 30px; margin-bottom: 10px;">Application Details:</h3><table role="presentation" border="0" cellpadding="5" cellspacing="0" width="100%" style="box-sizing: border-box;"><tbody style="box-sizing: border-box;"><tr style="box-sizing: border-box;"><td width="30%" id="iias2" style="box-sizing: border-box; font-weight: bold;">Applied For</td><td style="box-sizing: border-box;">: ${leaveData.getValue("leaveTypeName")}</td></tr><tr style="box-sizing: border-box;"><td id="iyzy5" style="box-sizing: border-box; font-weight: bold;">Applied Date</td><td style="box-sizing: border-box;">: ${leaveData.getValue("applicationDate")}</td></tr><tr style="box-sizing: border-box;"><td id="i64td" style="box-sizing: border-box; font-weight: bold;">From Date</td><td style="box-sizing: border-box;">: ${leaveData.getValue("startDate")}</td></tr><tr style="box-sizing: border-box;"><td id="iax6m" style="box-sizing: border-box; font-weight: bold;">To Date</td><td style="box-sizing: border-box;">: ${leaveData.getValue("endDate")}</td></tr><tr style="box-sizing: border-box;"><td id="irwy4" style="box-sizing: border-box; font-weight: bold;">Duration</td><td style="box-sizing: border-box;">: ${leaveData.getValue("totalDays")} Days</td></tr><tr style="box-sizing: border-box;"><td id="iqo4m" style="box-sizing: border-box; font-weight: bold;">Purpose</td><td style="box-sizing: border-box;">: ${leaveData.getValue("note")}</td></tr></tbody></table><p id="idac6" style="box-sizing: border-box; margin-top: 30px;">
+                Kindly <a href="${fullurl}" id="ihyx3" style="box-sizing: border-box; color: #1a0dab; white-space: nowrap;">click here</a> to take necessary actions.
+              </p><p id="i75qu" style="box-sizing: border-box; font-size: 12px; color: #666;">**Note: This is an automatically generated email. Please do not reply.**</p></td></tr></tbody></table></td></tr></tbody></table></body>
+```
+
 
 
 ## 10.02 Workflow related message template - to applicants
