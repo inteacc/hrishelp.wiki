@@ -5,7 +5,8 @@ Here is a few simple steps for the workflow from creation to approval!
 # 1 WORKFLOW DESIGN
 Menu path: Master data > Workflow > Workflow > Create
 
-<img width="1766" alt="image" src="https://github.com/user-attachments/assets/66303a05-76e7-4062-95d8-8def3586be0c">
+<img width="1308" alt="image" src="https://github.com/user-attachments/assets/cd7cda97-8d8c-44a7-92d7-52f3fc542579" />
+
 
 
 ## 1.1 Select workflow fields
