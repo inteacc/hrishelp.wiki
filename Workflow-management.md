@@ -260,7 +260,106 @@ Message templates are user definable from System Admin > Message Template > menu
 * Escalation email to supervisor for the overdue Workflows
 
 
-## 10.01 Workflow related message template - to approvers
+## 10.1 Workflow related message template - to approvers
+
+### 10.1.01 Leave Approval Request
+
+<img width="1198" alt="image" src="https://github.com/user-attachments/assets/08c5d500-cc6e-4c7f-befd-579e8682d900" />
+
+Email Subject
+
+`${leaveData.getValue("leaveTypeName")} request is waiting for your approval (PIN #${leaveData.getValue("employeeCode")}, Application ID #${leaveData.getValue("appNumber")})`
+
+Email body
+
+`
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Leave Request</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; color: #000000; text-align: left;">
+  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <td align="left" style="padding: 20px;">
+        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" style="width: 600px;">
+          <tr>
+            <td style="padding: 0; text-align: left;">
+              <p>Dear ${approverEmployee.name},</p>
+              <p>${leaveData.getValue("leaveTypeName")} request is waiting for your approval. Please find the details of the application below:</p>
+
+              <!-- Applicant Details -->
+              <h3 style="margin-bottom: 10px;">Applicant Details:</h3>
+              <table role="presentation" border="0" cellpadding="5" cellspacing="0" width="100%">
+                <tr>
+                  <td width="30%" style="font-weight: bold;">Applicant</td>
+                  <td>: ${leaveData.getValue("employeeName")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">PIN</td>
+                  <td>: ${leaveData.getValue("employeeCode")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Designation</td>
+                  <td>: ${leaveData.getValue("designationName")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Location</td>
+                  <td>: ${leaveData.getValue("operLocName")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Project</td>
+                  <td>: ${leaveData.getValue("sectionName")}</td>
+                </tr>
+              </table>
+
+              <!-- Application Details -->
+              <h3 style="margin-top: 30px; margin-bottom: 10px;">Application Details:</h3>
+              <table role="presentation" border="0" cellpadding="5" cellspacing="0" width="100%">
+                <tr>
+                  <td width="30%" style="font-weight: bold;">Applied For</td>
+                  <td>: ${leaveData.getValue("leaveTypeName")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Application Date</td>
+                  <td>: ${leaveData.getValue("applicationDate")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">From Date</td>
+                  <td>: ${leaveData.getValue("startDate")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">To Date</td>
+                  <td>: ${leaveData.getValue("endDate")}</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Duration</td>
+                  <td>: ${leaveData.getValue("totalDays")} Days</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Purpose</td>
+                  <td>: ${leaveData.getValue("note")}</td>
+                </tr>
+              </table>
+
+              <p style="margin-top: 30px;">
+                Kindly <a href="${fullurl}" style="color: #1a0dab; white-space: nowrap;">click here</a> to take necessary actions.
+              </p>
+
+
+              <p style="font-size: 12px; color: #666;">**Note: This is an automatically generated email. Please do not reply.**</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`
+
+
+
 
 ## 10.02 Workflow related message template - to applicants
 
