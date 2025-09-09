@@ -24,7 +24,7 @@ After the Message templates are created, we have to map them to different messag
 <img width="1511" alt="image" src="https://github.com/user-attachments/assets/924d4b1d-248c-4f64-a3c6-4679c5bd3d56" />
 
 
-# 2.0 Message Templates
+# 2.0 Message Templates - additional classifications
 Message templates are user definable from System Admin > Message Template > menu
 
 * Workflow related message template - to approvers
@@ -32,9 +32,9 @@ Message templates are user definable from System Admin > Message Template > menu
 * Escalation email to supervisor for the overdue Workflows
 
 
-## 3 Workflow related message template - to approvers
+# 3 Workflow related message template - to approvers
 
-### 3.1 Leave Approval Request
+## 3.1 Leave Approval Request
 
 <img width="1198" alt="image" src="https://github.com/user-attachments/assets/08c5d500-cc6e-4c7f-befd-579e8682d900" />
 
@@ -133,7 +133,7 @@ Email body
 </html>
 ```
 
-### 3.02 Leave Withdrawal approval request
+## 3.02 Leave Withdrawal approval request
 
 Subject template
 
@@ -149,7 +149,7 @@ Body template
               </p><p id="i75qu" style="box-sizing: border-box; font-size: 12px; color: #666;">**Note: This is an automatically generated email. Please do not reply.**</p></td></tr></tbody></table></td></tr></tbody></table></body>
 ```
 
-### 3.03 Loan approval request template
+## 3.03 Loan approval request template
 
 Subject
 
@@ -244,7 +244,7 @@ Body
 
 ```
 
-### 3.04 Work from Anywhere application approval request template
+## 3.04 Work from Anywhere application approval request template
 
 Subject
 ```html
@@ -264,9 +264,9 @@ Body
 
 
 
-## 4.0 Workflow related message template - to applicants
+# 4.0 Workflow related message template - to applicants
 
 
-## 5.0 Escalation email to supervisor for the overdue Workflows
+# 5.0 Escalation email to supervisor for the overdue Workflows
 
 
