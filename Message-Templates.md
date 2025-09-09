@@ -3,8 +3,20 @@ The purpose of Message Template is to extend option to users tailor different me
 
 There is a built-in tool exists to design the messages templates and integrated within different processes.
 
-## Message Template tool
+## 1.1 Message Template tool
 Path: System admin > Message template >
+
+## 1.2 Message Template
+Create and maintain message templates. Generally 2 templates, 1 for Subject and 1 for body of the messages.
+
+## 1.3 Template Group
+Option to organize the template by group e.g. Leave, Attendance, Provident fund etc.
+
+## 1.4 Template Mapping
+After the Message templates are created, we have to map them to different message categories in order to let system pick the appropriate template for different email message generation automatically.
+
+<img width="1511" height="816" alt="image" src="https://github.com/user-attachments/assets/924d4b1d-248c-4f64-a3c6-4679c5bd3d56" />
+
 
 # 2.0 Message Templates
 Message templates are user definable from System Admin > Message Template > menu
