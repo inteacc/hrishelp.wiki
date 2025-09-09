@@ -29,7 +29,7 @@ Message templates are user definable from System Admin > Message Template > menu
 
 * Workflow related message template - to approvers
 * Workflow related message template - to applicants
-* Escalation email to supervisor for the overdue Workflows
+* Other standalone templates e.g. Escalation email to supervisor for the overdue Workflows
 
 
 # 3 Workflow related message template - to approvers
@@ -267,6 +267,9 @@ Body
 # 4.0 Workflow related message template - to applicants
 
 
-# 5.0 Escalation email to supervisor for the overdue Workflows
+# 5.0 Other templates
+
+## 5.1 Escalation email to supervisor for the overdue Workflows
+
 
 
