@@ -267,8 +267,10 @@ Message templates are user definable from System Admin > Message Template > menu
 <img width="1198" alt="image" src="https://github.com/user-attachments/assets/08c5d500-cc6e-4c7f-befd-579e8682d900" />
 
 Email Subject
+```
+${leaveData.getValue("leaveTypeName")} request is waiting for your approval (PIN #${leaveData.getValue("employeeCode")}, Application ID #${leaveData.getValue("appNumber")})
 
-`${leaveData.getValue("leaveTypeName")} request is waiting for your approval (PIN #${leaveData.getValue("employeeCode")}, Application ID #${leaveData.getValue("appNumber")})`
+
 
 Email body
 
