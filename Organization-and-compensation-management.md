@@ -34,7 +34,11 @@ A vacancy refers to an open position or job opening within an organization that 
 ### 02.1 Correction in Job Position
 If there are any changes made in the Job position, the corresponding update in the Employee profile is done automatically. i.e. Job family, department, section, manager position, manager, etc.
 
-## 03. Employee profile
+## 03 Organization chart
+Organization chart is generated automatically based on the Job Position hierarchy.
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/fee11cfb-b0a3-4ac7-9ef5-da17f3d6ee11" />
+
+## 04. Employee profile
 There is a comprehensive set of information that can be maintained for employees. Some information is optional and some are mandatory since those mandatory information is critical to different modules in your HR systems.
 
 There are many master data that need to be created before an employee can be created.
@@ -69,7 +73,7 @@ This is from Hierarchy as maintained under the master data (Master data > Genera
 
 This special employee group may have many uses like it is used to filter employees in [Work Calendar](https://github.com/inteacc/hrishelp/wiki/Attendance-management#81-employee-work-calendar-schedule) and this is maintained under [Master Data](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#1052-special-employee-group)
 
-## 04. Job Confirmation
+## 05. Job Confirmation
 Click on the job confirmation menu and display the list screen like below. As you see there are two sections, on your left, the table shows the list of employees whose job confirmation is not done yet. On your right-hand side table, this shows confirmation in progress or completed, depending on what options you have selected from the radio-button options you have. 
 
 
@@ -84,14 +88,14 @@ To create a new job confirmation, you have the option to filter the employees fr
 A new pop-up screen will appear where you will find the respective employee information is already been populated automatically. You new need to enter the remaining information to initiate job confirmation.
 
 
-## 05. Employee transfer:
+## 06. Employee transfer:
 When a Job position is selected in the employee profile, the related Job family or department is updated automatically in the employee profile screen while the section field is editable from a pull-down option for the user to select the right section.
 
 When an employee is transferred from one position to another, the following actions are triggered automatically:
 * All the direct report job positions' manager position is updated 
 * All the employees of those direct report job positions are updated with the manager-employee accordingly 
 
-## 06. Employee Separation
+## 07. Employee Separation
 There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
 
 There are several configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
@@ -102,7 +106,7 @@ Notice period is defined in the employee category
 
 The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
-### 6.1 There are several kinds of separation - 
+### 7.1 There are several kinds of separation - 
 * Retirement
 * Redundancy
 * Resignation
@@ -112,7 +116,7 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 * Discharge
 * Retrenchment
 
-### 6.2 Off boarding process
+### 7.2 Off boarding process
 When an employee's separation is initiated, off boarding tasks are generated which is assigned to different task owners when approved.
 
 The off-boarding process are defined at the [Employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) level.
@@ -121,12 +125,12 @@ The off-boarding process are defined at the [Employee category](https://github.c
 
 Each employee category has an off-boarding process that can be common or identical across employee categories.
 
-### 6.3 Off boarding routes
+### 7.3 Off boarding routes
 A separation may have two broad route. In special situations, a separation can be very straight-forward i.e. just closing the employee's account. This is specially done when the employee is separated in a short period of employment and company do not expect the employee will have any end of service benefits.
 
 <img width="1601" alt="image" src="https://github.com/user-attachments/assets/25a11063-8a0c-4a66-be7d-e37c2c55275d">
 
-### 6.4 Automatic actions / calculation before approval
+### 7.4 Automatic actions / calculation before approval
 When a separation process is initiated, the following actions are initiated automatically:
 
 1. Employee profile status is changed to "Separation-in-progress"
@@ -134,7 +138,7 @@ When a separation process is initiated, the following actions are initiated auto
 1. The Job Position status is changed. In this case, the job position becomes available to hire
 
 
-### 6.5 Automatic initiations of the final settlement when approved
+### 7.5 Automatic initiations of the final settlement when approved
 
 When the separation is approved, the following activities will be initiated automatically
 
@@ -148,13 +152,13 @@ The detail entitlement and calculation is explained in the respective module's d
 
 This has been explained in section 6.8 and the [fund module](https://github.com/inteacc/hrishelp/wiki/Employee-funds-management#40-final-settlement).
 
-### 6.5.1 Salary on hold for an outgoing employee
+### 7.5.1 Salary on hold for an outgoing employee
 When a separation process is initiated, the [salary of the employee goes on hold](https://github.com/inteacc/erphelp/wiki/Payroll-management#salary-on-hold) automatically for the rest of the period. When the salary is processed, the outgoing employee's salary is calculated but it is not released for payment (automatic). However, in exceptional cases, the on-hold salary can be released if that month's salary is not processed thus it will be included in the salary sheet. However, in case it is not released before the salary is processed, a new payment process can be generated to pay the on-hold salary when required. If the on-hold salary is not paid, this goes to the final settlement automatically.
 
-## 6.6 Amount payable 
+## 7.6 Amount payable 
 Net amount payment is calculated across funds and salary payable.
 
-## 6.7 Employment and Job position during separation
+## 7.7 Employment and Job position during separation
 
 
 
@@ -167,7 +171,7 @@ Net amount payment is calculated across funds and salary payable.
 | 5   | When the separated position is filled in  | Both the employee profile status and job status become "Active".  | The employees manager is restored from manager's manager for those positions reported directly to manager's manager during vacancy  | - |
 
 
-## 6.8 Final settlement
+## 7.8 Final settlement
 When an employee's separation with the company is approved, final settlement is initiated automatically.
 
 <img width="1760" alt="image" src="https://github.com/user-attachments/assets/3b05c693-4678-453e-9c72-ec2a9b5935d9" />
@@ -183,7 +187,7 @@ In final settlement, a number of different account is taken into consideration w
 * DPS fund balance (if any)
 
 
-# 7.0 Suspension
+# 8.0 Suspension
 
 Employee can be suspended from regular job when there is a HR decision due to some ongoing investigation.
 
@@ -194,7 +198,7 @@ Employee can be suspended from regular job when there is a HR decision due to so
 
 # B - Compensation management
 
-## 8.1 Initial salary of the employee
+## 9.1 Initial salary of the employee
 The initial salary of any new employee is updated directly when the employee profile is created (tab: Salary).
 
 <img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ae17498e-955a-41e9-9fe7-0a82c400f964">
@@ -212,7 +216,7 @@ Description, option, and usage of the fields:
 ### Employee salary approval
 In order to put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
 
-## 8.2 Annual Salary review
+## 9.2 Annual Salary review
 Annual salary review is generally done once a year based on the performance rating of the employees which is the result of employee performance appraisal. 
 
 ### Salary review event
@@ -230,10 +234,10 @@ If the salary increase effective date is in the past for which the salary is alr
 
 This arrear calculation will include also the employee/employer's contribution to the funds (provident fund, gratuity fund etc.)
 
-### 8.3 Salary review and promotion - ad-hoc
+### 9.3 Salary review and promotion - ad-hoc
 Salary review and promotion can also be done beyond the annual salary review on ad-hoc basis. Just use the menu option for Salary Incr/promotion.
 
-### 8.4 Posing salary incr/promotion
+### 9.4 Posing salary incr/promotion
 Salary reviews and promotions should always be posted after the effective date. Ideally, the effective date is on or before the next payroll start date. 
 
 Example 1: 
@@ -244,18 +248,18 @@ The effective date is 16th July and the payroll dates are from 1st Jul to 31 Jul
 
 If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained [in payroll module](https://github.com/inteacc/hrishelp/wiki/Payroll-management#arrear-salary-calculation) 
 
-## 9.0 Offboarding
+## 10.0 Offboarding
 When the separation is approved, the Inteacc HCM system automatically creates off-boarding activities and the final settlement document.
 
-### 9.1 Offboarding activities
+### 10.1 Offboarding activities
 Offboard activities are used to define the checklist which is user definable.
 
-### 9.2 Offboarding Checklist
+### 10.2 Offboarding Checklist
 You may have one or many sets of checklists to suit and configure the different checks and controls necessary for the outgoing employees' clearance and settlement of dues.
 
 When setting up the checklist you will have the option to make any activity in the checklist mandatory for approval of the final settlement.
 
-### 9.3 Offboard activity status tracking
+### 10.3 Offboard activity status tracking
 This is automatically generated by the system and assigned to respective action owners according to how it is configured. This checklist activity is created when the separation of an employee is approved.
 
 The persons assigned with the checklist actions will have it in their action list. When the action is taken, the action owner updates the status and thus the final settlement makes progress automatically.
@@ -265,26 +269,26 @@ The persons assigned with the checklist actions will have it in their action lis
 The checklist activity owner has the option to claim any deduction during the clearance process in the same menu which will be added to the final settlement automatically.
 
 
-### 9.4 Final settlement
+### 10.4 Final settlement
 The final settlement is calculated automatically after it is created automatically at the moment of approval of the employee separation. 
 
 <img width="1424" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8a5bec34-f3dc-4ee7-a7d7-54da9e05a963">
 
 All the financial dues and obligations are automatically populated by the system and the net amount is calculated. However, to keep control of consistency and integrity, the workflow for the approval of the final settlement can be initiated only when the mandatory checklist activities are completed.
 
-# 10 Master data
+# 11 Master data
 
 In an organizational context, "functional area," "department," "section," and "job family" are terms that often refer to different aspects of the organizational structure and roles within an organization. Here's an overview of each term and their differences:
 
-## 10.1 Functional Area:
+## 11.1 Functional Area:
 A functional area refers to a specific area or domain of expertise within an organization where similar types of work are performed. Examples of functional areas include finance, human resources, marketing, operations, sales, IT, and customer service. Functional areas are typically organized based on the core activities or functions that contribute to the overall goals of the organization.
 
-## 10.2 Department:
+## 11.2 Department:
 A department is a distinct division or unit within an organization responsible for carrying out specific functions or activities. Departments are often organized based on functional areas and are responsible for managing related tasks, projects, and resources. For example, within the finance functional area, there may be departments such as accounts payable, accounts receivable, budgeting, and financial reporting.
 
 <img width="1168" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/b938af3d-ebc7-4130-b7fc-13c0b79ea54b">
 
-## 10.3 Section:
+## 11.3 Section:
 A section is a subdivision or smaller unit within a department or functional area. Sections are often used to further organize and manage specific tasks, projects, or teams within a department. For instance, within the marketing department, there may be sections dedicated to advertising, public relations, market research, and digital marketing.
 
 A section has a few important attributes that define the baseline of accounting journals and payroll cost classification e.g. cost center, GL account from control account, etc.
@@ -300,17 +304,17 @@ There is another type of Control account exists that defines general ledger-leve
 | Control account pr. | The [Control account pr ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#control-account-pr) is used to classify payroll cost in different GL accounts for the [employees](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#02-employee-profile) under the section.   
 
 
-## 10.4 Job Family:
+## 11.4 Job Family:
 A job family is a grouping of related job roles or positions within an organization that share similar characteristics, skills, and responsibilities. Job families help organizations classify and organize various roles based on common traits and career paths. Examples of job families include administrative support, engineering, information technology, sales, and management. Within each job family, there may be different job titles and levels representing various stages of career progression and expertise.
 
 In summary, functional areas represent broad domains of expertise, departments are units responsible for specific functions, sections are subdivisions within departments, and job families group related roles based on common characteristics. These elements collectively contribute to the organizational structure and hierarchy of an organization.
 
 
-## 10.5 Employee Group
+## 11.5 Employee Group
 ### 10.5.1 Employee group
 
 
-### 10.5.2 Special Employee Group
+### 11.5.2 Special Employee Group
 
 This special employee group is subset of Hierarchy, with Hierarchy type "Employee" as below:
 
@@ -322,7 +326,7 @@ This special employee group may have many uses like it is used to filter employe
 
 If you click "Create Child", the parent level and company will be selected automatically.
 
-## 10.6 Employee grade
+## 11.6 Employee grade
 
 Define the grade and sub-grade of the employees.
 
@@ -331,7 +335,7 @@ For each Job grade, you may have one or many Empl grade defining variety of Sub-
 <img width="2042" alt="image" src="https://github.com/user-attachments/assets/6868f157-bd33-4350-b413-46a16d2b658e">
 
 
-## 10.7 Employee category
+## 11.7 Employee category
 Employee category plays a very important role in terms of HR and pay rules configuration.
 <br/>
 
@@ -343,7 +347,7 @@ Each employee category should be configured with different attributes and rules 
 * Work away rule
 * Offboard checklist
 
-### 10.7.1 Employee group rules
+### 11.7.1 Employee group rules
 The employee group rules defined under each employee category has the following attributes which is classified into two.
 
 * Employee category-group attributes - maintained at group level
@@ -380,12 +384,12 @@ The employee group rules defined under each employee category has the following 
 
 
 
-### 10.7.2 Other usage of employee category & employee group
+### 11.7.2 Other usage of employee category & employee group
 Apart from use of Employee category and group as explained above, it is also used in payroll module in defining the [Allowance rates](https://github.com/inteacc/hrishelp/wiki/Payroll-management#52-allowance-rates) where different allowances entitlements and calculation methods are configured.
 
 
-## 10.8 Designation
+## 11.8 Designation
 
 
-## 10.9 HR Coordinators
+## 11.9 HR Coordinators
 
