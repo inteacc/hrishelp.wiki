@@ -4,14 +4,7 @@ Employee funds could be either of the following categories -
 * Gratuity fund
 * DPS fund
 
-# PROVIDENT FUND
-
-# 1.0 Membership
-From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create the membership of those employees.
- 
-<img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
-
-## 1.1 Fund profile and contribution rules
+# 1.0 Fund profile and contribution rules
 Different rules are defined for each fund created which is applicable to all the members equally.
 There are different rules and parameters configured like..
 
@@ -20,7 +13,27 @@ There are different rules and parameters configured like..
 - Control account: This registers a set of GL Accounts in order to prepare journals automatically.
 - Company: The company field registers the company, related to the fund
 
-## 1.2 Membership transfer
+
+# 2.0 Membership Management
+Membership can be managed automatically as well as manually.
+
+## 2.1 Membership - automatic mode
+Here is step by step configuration to enable automatic creation of membership:
+* Update Fund rule
+* Update membership exceptions
+* Schedule Cron job
+
+### 2.1.1 Update fund rule
+
+
+## 2.2 Membership - manual mode
+
+From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create the membership of those employees.
+ 
+<img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
+
+
+## 2.2 Membership transfer
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
 
 ## 1.3 Withdrawal of membership
@@ -67,6 +80,14 @@ When the membership needs to be resumed to be active, somply select the on-hold 
 
 <img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
 
+
+# 4.0 Fund rule
+
+
+## 4.2 Eligibility
+The automatic member creation process will follow the rules defined in the fund rule as below:
+
+<img width="1237" alt="image" src="https://github.com/user-attachments/assets/87d631c0-eb0e-4a16-bd6d-1c588a5d56d7" />
 
 
 
