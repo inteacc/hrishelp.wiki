@@ -24,6 +24,22 @@ Here is step by step configuration to enable automatic creation of membership:
 * Schedule Cron job
 
 ### 2.1.1 Update fund rule
+Defined in the [fund rule](https://github.com/inteacc/hrishelp/wiki/Provident-funds-(PF)-management#42-eligibility)
+
+### 2.1.2 Update membership exceptions
+
+Here you can make exceptions to the rule for 
+* Anyone not interested to be a PF member can confirmed to PF admin who will update the information database.
+* Anyone who is defined to be member with effective date different from the Fund rule defined. This process will bypass eligibility except the employee category eligible.
+
+<img width="1463" alt="image" src="https://github.com/user-attachments/assets/9c35c46e-8fb7-4178-95e5-c3d1221b87f6" />
+
+### 2.1.3 Schedule Quartz (cron) job
+Schedule the job, generally scheduled to run at night. Use the following job class to schedule:
+
+<img width="1007" alt="image" src="https://github.com/user-attachments/assets/a380d44d-e879-496d-8ace-de9b33edd8d6" />
+
+You can also run it manually if needed.
 
 
 ## 2.2 Membership - manual mode
@@ -81,17 +97,17 @@ When the membership needs to be resumed to be active, somply select the on-hold 
 <img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
 
 
-# 4.0 Fund rule
+# 3.0 Fund rule
 
 
-## 4.2 Eligibility
+## 3.2 Eligibility
 The automatic member creation process will follow the rules defined in the fund rule as below:
 
 <img width="1237" alt="image" src="https://github.com/user-attachments/assets/87d631c0-eb0e-4a16-bd6d-1c588a5d56d7" />
 
 
 
-# 3.0 Contribution of the funds
+# 4.0 Contribution of the funds
 The funds can be defined (user-definable) as contributory or non-contributory. In both cases, the employees contribute to the fund which is typically deducted from salary in the Payroll module. In the case of contributory funds, the employer also contributes (typically an equivalent amount). The deduction of contribution from salary is automatically done at the time of calculating the member's salary. 
 
 <img width="1686" alt="image" src="https://github.com/user-attachments/assets/6ae3ee38-8abe-4148-9567-edafdd17f3b6" />
