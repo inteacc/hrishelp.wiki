@@ -48,6 +48,9 @@ From the membership screen select the Employee fund (1) Existing and new employe
  
 <img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
 
+## 2.3 Membership - Approval
+In order to approve the PF membership, create workflow as defined in the workflow documentation with the following attributes:
+
 
 ## 2.2 Membership transfer
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
