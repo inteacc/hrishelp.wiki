@@ -1,3 +1,5 @@
+This document describes the KPIs in the dashboard of Inteacc Human Capital Management system.
+ 
 # 1. Workforce Composition & Demographics
 
 ## 1.1 Total Employees and Trend
@@ -12,9 +14,9 @@ $$TotalEmployees = \text{Count}(\text{ActiveEmployees at End of Period})$$
 **Example:**
 If at the end of January there are 120 employees and at the end of February 125 employees, the headcount trend shows a +5 increase.
 
----
 
-# 1.2 Gender Distribution
+
+## 1.2 Gender Distribution
 **Definition:** Measures the ratio of employees by gender.
 
 **Formula:**
@@ -27,7 +29,7 @@ $$GenderRatio = \frac{\text{EmployeesOfGender}}{\text{TotalEmployees}} \times 10
 **Example:**
 If 60 are male, 40 are female, and 20 are others, out of 120 employees: Male = 50%, Female = 33.3%, Others = 16.7%.
 
----
+
 
 ## 1.3 Age Distribution
 **Definition:** Workforce aging analysis, grouped by age brackets.
@@ -57,9 +59,9 @@ $$NewHires = \text{Count}(\text{Employees with JoinDate in Period})$$
 **Example:**
 If 5 employees joined in January, New Hires = 5.
 
----
 
-#### 2.2 Time to Fill
+
+## 2.2 Time to Fill
 **Definition:** Average number of days taken to fill open positions.
 
 **Formula:**
@@ -74,9 +76,9 @@ If 3 positions took 20, 30, and 25 days, then Time to Fill = (20+30+25)/3 = 25 d
 
 ---
 
-### 3. Retention & Attrition
+# 3. Retention & Attrition
 
-#### 3.1 Attrition Rate
+## 3.1 Attrition Rate
 **Definition:** Percentage of employees leaving the company in a given period.
 
 **Formula:**
@@ -89,9 +91,9 @@ $$AttritionRate = \frac{\text{EmployeesWhoLeft}}{\text{AverageEmployees}} \times
 **Example:**
 If 20 left, start was 100 and end was 80: Average = 90, Attrition Rate = (20/90) × 100 = 22.22%.
 
----
 
-#### 3.2 Average Tenure
+
+## 3.2 Average Tenure
 **Definition:** Measures how long employees stay with the company.
 
 **Formula:**
@@ -105,9 +107,9 @@ If total years = 18 across 5 employees, tenure = 18/5 = 3.6 years.
 
 ---
 
-### 4. Attendance & Productivity
+# 4. Attendance & Productivity
 
-#### 4.1 Absenteeism Rate
+## 4.1 Absenteeism Rate
 **Definition:** Percentage of workdays lost due to absence.
 
 **Formula:**
@@ -120,9 +122,8 @@ $$AbsenteeismRate = \frac{\text{AbsentDays}}{\text{TotalWorkdays}} \times 100$$
 **Example:**
 100 employees × 22 days = 2200 workdays. If 200 absent, Absenteeism = 200/2200 × 100 = 9.09%.
 
----
 
-#### 4.2 Overtime Hours
+## 4.2 Overtime Hours
 **Definition:** Tracks total overtime worked by employees.
 
 **Formula:**
@@ -136,9 +137,9 @@ If employees logged 150 hours in January, Overtime Hours = 150.
 
 ---
 
-### 5. Payroll & Compensation
+# 5. Payroll & Compensation
 
-#### 5.1 Payroll Accuracy
+## 5.1 Payroll Accuracy
 **Definition:** Percentage of payroll runs completed without errors.
 
 **Formula:**
@@ -151,9 +152,9 @@ $$PayrollAccuracy = \frac{\text{ErrorFreeRuns}}{\text{TotalRuns}} \times 100$$
 **Example:**
 If 11 of 12 runs were error-free, Accuracy = 91.67%.
 
----
 
-#### 5.2 Average Salary per Employee
+
+## 5.2 Average Salary per Employee
 **Definition:** Measures average pay per employee.
 
 **Formula:**
@@ -166,9 +167,9 @@ $$AverageSalary = \frac{\text{TotalSalary}}{\text{EmployeeCount}}$$
 **Example:**
 If salaries = $500,000 across 100 employees, average = $5000.
 
----
 
-#### 5.3 Overtime Cost Trend
+
+## 5.3 Overtime Cost Trend
 **Definition:** Tracks overtime costs as a percentage of payroll.
 
 **Formula:**
@@ -183,9 +184,9 @@ If overtime = $12,000 and payroll = $500,000, Overtime % = 2.4%.
 
 ---
 
-### 6. Learning & Development
+# 6. Learning & Development
 
-#### 6.1 Training Hours per Employee
+## 6.1 Training Hours per Employee
 **Definition:** Average hours of training provided per employee.
 
 **Formula:**
@@ -200,9 +201,9 @@ If 200 hours delivered to 50 employees, average = 4 hours per employee.
 
 ---
 
-### 7. Engagement & Satisfaction
+# 7. Engagement & Satisfaction
 
-#### 7.1 Employee Engagement Score
+## 7.1 Employee Engagement Score
 **Definition:** Average survey score on engagement.
 
 **Formula:**
@@ -214,9 +215,9 @@ $$EngagementScore = \frac{\sum (\text{SurveyScores})}{\text{NumberOfResponses}}$
 **Example:**
 If survey responses sum to 320 over 100 employees, score = 3.2/5.
 
----
 
-#### 7.2 eNPS
+
+## 7.2 eNPS
 **Definition:** Measures likelihood of recommending a workplace.
 
 **Formula:**
@@ -232,9 +233,9 @@ If 50% promoters, 20% detractors: eNPS = 30.
 
 ---
 
-### 8. Compliance & Diversity
+# 8. Compliance & Diversity
 
-#### 8.1 Compliance Training Completion
+## 8.1 Compliance Training Completion
 **Definition:** Percentage of employees completing compliance training.
 
 **Formula:**
@@ -247,9 +248,9 @@ $$ComplianceRate = \frac{\text{Completed}}{\text{Assigned}} \times 100$$
 **Example:**
 If 90 out of 100 completed, rate = 90%.
 
----
 
-#### 8.2 Diversity Ratio
+
+## 8.2 Diversity Ratio
 **Definition:** Representation of diverse groups.
 
 **Formula:**
@@ -263,9 +264,9 @@ If 30 out of 120 employees are women, ratio = 25%.
 
 ---
 
-### 9. Loan to Employees
+# 9. Loan to Employees
 
-#### 9.1 Loan Utilization Rate
+## 9.1 Loan Utilization Rate
 **Definition:** Percentage of employees availing loans.
 
 **Formula:**
@@ -277,9 +278,9 @@ $$LoanUtilization = \frac{\text{EmployeesWithLoan}}{\text{TotalEmployees}} \time
 **Example:**
 If 40 of 200 employees have loans, utilization = 20%.
 
----
 
-#### 9.2 Loan Repayment Default Rate
+
+## 9.2 Loan Repayment Default Rate
 **Definition:** Measures percentage of employees defaulting on repayment.
 
 **Formula:**
