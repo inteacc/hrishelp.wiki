@@ -1,4 +1,8 @@
 This document describes the KPIs in the dashboard of Inteacc Human Capital Management system.
+
+<img width="1305" alt="image" src="https://github.com/user-attachments/assets/9bf9d32b-e0dc-4fd9-85fa-7c3836e0215b" />
+
+The definition, formula, description of each KPIs are as follows:
  
 # 1. Workforce Composition & Demographics
 
