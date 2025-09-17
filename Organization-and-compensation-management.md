@@ -126,7 +126,6 @@ The off-boarding process are defined at the [Company, Operating Location, Employ
 <img width="1230" alt="image" src="https://github.com/user-attachments/assets/ff4337c2-70a0-4990-ad46-a68ab0b003fc" />
 
 
-Each employee category has an off-boarding process that can be common or identical across employee categories.
 
 ### 7.3 Off boarding routes
 A separation may have two broad route. In special situations, a separation can be very straight-forward i.e. just closing the employee's account. This is specially done when the employee is separated in a short period of employment and company do not expect the employee will have any end of service benefits.
