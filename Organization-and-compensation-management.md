@@ -119,9 +119,12 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 ### 7.2 Off boarding process
 When an employee's separation is initiated, off boarding tasks are generated which is assigned to different task owners when approved.
 
-The off-boarding process are defined at the [Employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) level.
+The off-boarding process are defined at the [Company, Operating Location, Employee category and Separation type level](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) level.
 
-<img width="1390" alt="image" src="https://github.com/user-attachments/assets/6f2fb4cc-2b17-45b2-8860-29c0fb60eb02">
+<img width="1235" alt="image" src="https://github.com/user-attachments/assets/09f7d113-82c7-4a47-82bb-e3e29ba33ae6" />
+
+<img width="1230" alt="image" src="https://github.com/user-attachments/assets/ff4337c2-70a0-4990-ad46-a68ab0b003fc" />
+
 
 Each employee category has an off-boarding process that can be common or identical across employee categories.
 
