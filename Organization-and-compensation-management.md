@@ -139,6 +139,10 @@ When a separation process is initiated, the following actions are initiated auto
 1. Workflow for approval is initiated with respective workflow defined
 1. The Job Position status is changed. In this case, the job position becomes available to hire
 
+<img width="1231" alt="image" src="https://github.com/user-attachments/assets/001b7770-a9a9-4c22-9d5c-e47eb04ef3b1" />
+
+Individuals who are tasked can easily monitor pending tasks and deadline. The HR coordinator also has a full-visibility on the activities across the organization on the off-boarding process and activities.
+
 
 ### 7.5 Automatic initiations of the final settlement when approved
 
