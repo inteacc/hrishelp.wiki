@@ -128,7 +128,7 @@ The off-boarding checklist is defined at the combined mapping Company, Operating
 
 You can update one or multiple On-boarding/Off-boarding checklist, thanks to the options as below:
 
-<img width="1310" height="593" alt="image" src="https://github.com/user-attachments/assets/4118bbcc-00f5-4096-9796-a8b4c0a66ad1" />
+<img width="1310" alt="image" src="https://github.com/user-attachments/assets/4118bbcc-00f5-4096-9796-a8b4c0a66ad1" />
 
 
 
