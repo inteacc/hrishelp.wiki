@@ -268,6 +268,11 @@ When the separation is approved, the Inteacc HCM system automatically creates of
 ### 10.1 Offboarding activities
 Offboard activities are used to define the checklist which is user definable.
 
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/be396237-d104-46e2-8420-3a94aafeaba3" />
+
+The Offboarding activities can run sequential or in parallel with other offboarding activities. When it is dependent (sequential) on one or more other activities, add then as shown in the screen-shot above.
+
+
 ### 10.2 Offboarding Checklist
 You may have one or many sets of checklists to suit and configure the different checks and controls necessary for the outgoing employees' clearance and settlement of dues.
 
