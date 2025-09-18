@@ -120,7 +120,7 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 
 Off-boarding process is defined through the off-boarding checklist sequentially that starts after acceptance of the separation.
 
-When an employee's separation is initiated, off boarding tasks are generated which is assigned to different task owners when approved. This is generated on the basis of the respective Off-boarding Checklist.
+When an employee's separation is initiated, off boarding tasks are generated which is assigned to different task owners when approved. This is generated on the basis of the respective Off-boarding Checklist as defined [in this master data section](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management#100-offboarding).
 
 The off-boarding checklist is defined at the combined mapping Company, Operating Location, Employee category and Separation type level.
 
