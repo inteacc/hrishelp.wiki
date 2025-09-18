@@ -95,8 +95,11 @@ When an employee is transferred from one position to another, the following acti
 * All the direct report job positions' manager position is updated 
 * All the employees of those direct report job positions are updated with the manager-employee accordingly 
 
-## 07. Employee Separation
+## 07. Employee Off-boarding (Separation)
 There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
+
+<img width="1268" alt="image" src="https://github.com/user-attachments/assets/32a4b107-ecd9-49fa-ba24-df155c81bd6b" />
+
 
 There are several configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
 
