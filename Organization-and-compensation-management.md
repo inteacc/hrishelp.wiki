@@ -128,7 +128,7 @@ The employee separation entry in Inteacc HCM System can be done by the manager o
 
 <img width="1435" alt="image" src="https://github.com/user-attachments/assets/b3d74b4e-f105-4195-a2e4-55e0ba72e190" />
 
-The off-boarding activity tasks are automatically populated based on the last working date of the employee and off-boarding checklist applicable.
+The off-boarding activity tasks are automatically populated based on the last working date of the employee and off-boarding checklist applicable. The task plan start and end dates are automatically calculated based on the OnOffboardActivity related as well as the rules defined in the respective checklist.
 
 
 ### 7.2 Off boarding process
