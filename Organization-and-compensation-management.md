@@ -97,19 +97,6 @@ When an employee is transferred from one position to another, the following acti
 
 ## 07. Employee Off-boarding (Separation)
 
-### 7.1 Employee Separation
-There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
-
-<img width="1268" alt="image" src="https://github.com/user-attachments/assets/32a4b107-ecd9-49fa-ba24-df155c81bd6b" />
-
-
-There are several configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
-
-As some separations are triggered by employees or employers and some are predefined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
-
-Notice period is defined in the employee category
-
-The employee separation entry in Inteacc HRIS can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
 #### There are several kinds of separation - 
 * Retirement
@@ -120,6 +107,29 @@ The employee separation entry in Inteacc HRIS can be done by the manager of the 
 * Dismissal
 * Discharge
 * Retrenchment
+
+#### Off-boarding journey
+
+<img width="1268" alt="image" src="https://github.com/user-attachments/assets/32a4b107-ecd9-49fa-ba24-df155c81bd6b" />
+
+
+### 7.1 Employee Separation
+There are many different events by which an employee can be separated. In InteAcc HRIS, you will find the following different types of separation when you go to the respective screen:
+
+
+There are several configurations done at different master data levels that can drive the separation process and calculation of final settlement of the outgoing employees.
+
+As some separations are triggered by employees or employers and some are predefined or some type of separation is neither under the control of the employee nor employer, the financial settlement can vary depending on the separation type.
+
+Notice period is defined in the employee category
+
+The employee separation entry in Inteacc HCM System can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
+
+
+<img width="1435" alt="image" src="https://github.com/user-attachments/assets/b3d74b4e-f105-4195-a2e4-55e0ba72e190" />
+
+The off-boarding activity tasks are automatically populated based on the last working date of the employee and off-boarding checklist applicable.
+
 
 ### 7.2 Off boarding process
 
