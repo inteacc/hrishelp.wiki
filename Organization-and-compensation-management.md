@@ -268,13 +268,19 @@ When the separation is approved, the Inteacc HCM system automatically creates of
 ### 10.1 Offboarding activities
 Offboard activities are used to define the checklist which is user definable.
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/be396237-d104-46e2-8420-3a94aafeaba3" />
+<img width="1229" alt="image" src="https://github.com/user-attachments/assets/9f629b94-981d-4a18-afbd-1559dabf0857" />
 
-The Offboarding activities can run sequential or in parallel with other offboarding activities. When it is dependent (sequential) on one or more other activities, add then as shown in the screen-shot above.
+
+The Off-boarding activities can run sequential or in parallel with other off-boarding activities i.e. it is Depends on one or more other activities, add then as shown in the screen-shot above.
 
 
 ### 10.2 Offboarding Checklist
 You may have one or many sets of checklists to suit and configure the different checks and controls necessary for the outgoing employees' clearance and settlement of dues.
+
+<img width="1227" alt="image" src="https://github.com/user-attachments/assets/b6b6274d-3b1c-4c0c-8637-670e8042116b" />
+
+In this example, Admin clearance activity is dependent on two other activities e.g. Security and Departmental clearance. Therefore, the start date will be updated only when the Security and departmental clearance is done and on the basis of rule defined for the Admin clearance i.e. grade period to start, if any, activity days etc. The planned finish date is also being calculated accordingly.
+
 
 When setting up the checklist you will have the option to make any activity in the checklist mandatory for approval of the final settlement.
 
