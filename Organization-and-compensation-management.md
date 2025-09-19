@@ -173,6 +173,10 @@ The persons assigned with the checklist actions will have it in their action lis
 
 The checklist activity owner has the option to claim any deduction during the clearance process in the same menu which will be added to the final settlement automatically.
 
+Note that-
+* The activity tasks are only visible when the separation is Approved (from in workflow)
+* Some activities are assigned after the task is visible e.g.Change hand-over to/receiver to be assigned by the respective Manager or HR Business Partner
+
 
 ### 7.5 Automatic actions / calculation before approval
 When a separation process is initiated, the following actions are initiated automatically:
