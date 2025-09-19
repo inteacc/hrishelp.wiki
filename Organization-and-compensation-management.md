@@ -125,7 +125,7 @@ Notice period is defined in the employee category
 
 The employee separation entry in Inteacc HCM System can be done by the manager of the outgoing employee or the respective HR business partner. In general, when it is tendered by the employee, this transaction is created by the manager of that employee.
 
-#### Menu of Employees: Self-Service > Submission of Resignation
+#### Menu of Employees: Self-Service > Resignation Submission
 
 #### Menu for Manager as supervisor: Organization > Employee Separation - Manager
 
