@@ -1,6 +1,8 @@
 # 1.0 Introduction
 The purpose of Message Template is to extend option to users tailor different messages (e.g. email) generated from this system automatically.
 
+<img width="838" height="168" alt="image" src="https://github.com/user-attachments/assets/444575f3-4172-4baf-b2d4-46179847d1f0" />
+
 There is a built-in tool exists to design the messages templates and integrated within different processes.
 
 ## 1.1 Message Template tool
@@ -261,6 +263,33 @@ Body
                   </p></td></tr></tbody></table></td></tr></tbody></table>f</body>
 
 ```
+
+
+# 3.10 Employee Separation
+
+Available fields:
+
+`${data.separationNo}`
+`${data.separationDate}`
+`${data.reference}`
+`${data.separationType}        <#-- mapped label if possible -->`
+`${data.acceptanceDate}`
+`${data.separationDueDate}`
+`${data.effectiveDate}`
+`${data.lastWorkingDate}`
+`${data.readyForFinalSettle}`
+`${data.withoutClearFs}`
+`${data.processState}`
+
+`${data.employeeName}`
+`${data.employeeCode}`
+`${data.emailCompany}`
+
+`${data.companyName}`
+`${data.departmentName}`
+`${data.sectionName}`
+`${data.designationName}`
+`${data.operLocName}`
 
 
 
