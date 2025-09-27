@@ -1,7 +1,7 @@
 # 1.0 Introduction
 The purpose of Message Template is to extend option to users tailor different messages (e.g. email) generated from this system automatically.
 
-<img width="838" height="168" alt="image" src="https://github.com/user-attachments/assets/444575f3-4172-4baf-b2d4-46179847d1f0" />
+<img width="1242" alt="image" src="https://github.com/user-attachments/assets/bc28519f-4727-4c53-9d99-e62b00e5e20b" />
 
 There is a built-in tool exists to design the messages templates and integrated within different processes.
 
