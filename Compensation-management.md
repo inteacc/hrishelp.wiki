@@ -70,9 +70,11 @@ Create Cost of Living Adjustment entry in the screen below in order to adjust em
 
 ### 3.1.1 Create the entry with basic data and save:
 
-<img width="1255" alt="image" src="https://github.com/user-attachments/assets/052e2643-008e-404f-a3f2-fc3fafcaa52d" />
+<img width="1263" height="297" alt="image" src="https://github.com/user-attachments/assets/1a96a6cc-1c72-4557-8cb9-8002bf3c158f" />
 
-Click on "Refresh" button to have the tables loaded in the respective COLA profile.
+
+Select the COLA profile from the list screen above and Click on "Refresh" button to have the tables loaded in the respective COLA profile.
+
 
 ### 3.1.2 Update details and salary
 
