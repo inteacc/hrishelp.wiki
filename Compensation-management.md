@@ -65,5 +65,10 @@ If the effective date is in the past for which the salary payment is already pro
 
 <img width="1028" alt="image" src="https://github.com/user-attachments/assets/a31424d7-6f55-4d94-b246-125074d06f11" />
 
+## 3.1 Create COLA
+Create Cost of Living Adjustment entry in the screen below in order to adjust employees salary across the organization as per the increment amount of percentage defined in this transaction and approved accordingly.
 
+<img width="1265" alt="image" src="https://github.com/user-attachments/assets/6e4d04ed-6c76-4577-85b9-1e9065f3e410" />
+
+Note that, this is not a performance reward rather applies to all employees based on the employee grade/salary pay scale structure selected.
 
