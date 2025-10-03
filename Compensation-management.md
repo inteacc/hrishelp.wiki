@@ -1,0 +1,68 @@
+
+# 1.0 Pay scale structure and initial salary
+
+<img width="1092" alt="image" src="https://github.com/user-attachments/assets/a53d2233-5e3a-413f-a171-3d380aeb3c41" />
+
+
+## 1.1 Pay scale structure
+
+
+
+# 2.0 Initial salary of the employee
+The initial salary of any new employee is updated directly when the employee profile is created (tab: Salary).
+
+<img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ae17498e-955a-41e9-9fe7-0a82c400f964">
+
+Description, option, and usage of the fields:
+
+| Field                    | Description and usage                                                                                     |
+|--------------------------|-----------------------------------------------------------------------------------------------------------|
+| Pay type                 | The options are - <br/> - Pay scale <br/> - Consolidated monthly <br/>                                    |
+| Pr pmt method            | The payroll payment method is user-defined. For example, direct bank transfer, payment in cash, etc.       |
+| Pr pmt method second.    | Secondary payment method, if required. The options are the same as to "Pr pmt method" above.                 |
+| Pay overtime             | If this option is checked, the payroll system will automatically calculate overtime allowances of the employee based on hours of overtime worked and the configuration of overtime calculation rules defined. When you create a new employee, this field is automatically inherited from the [employee category](https://github.com/inteacc/hrishelp/wiki/Organization-and-compensation-management/_edit#employee-category) selected. However, you can turn it on or off anytime as appropriate.                                  |
+| 
+
+### Employee salary approval
+In order to put the employee's salary on approval check the field "ready for approval" in the Salary tab of the Employee profile. Once the salary is approved, the active employee will be included in the payroll processing automatically.
+
+
+## 2.2 Annual Salary review
+Annual salary review is generally done once a year based on the performance rating of the employees which is the result of employee performance appraisal. 
+
+### Salary review event
+As the first step of the salary review, the salary review event should be created that specifies the salary increment budget and % of rewards against different performance ratings.
+
+
+### Salary review and calibration
+When the performance management module is used within Inteacc HCM systems, the performance rating is automatically imported into the annual salary review system. However, in the absence of a performance rating or if the performance module is not used, the managers have the option to update the performance ratings of the employees with his/her scope within the annual review screen.
+
+There are two simple steps to complete the process:
+- Manager 
+
+### Salary increase effective from past date
+If the salary increase effective date is in the past for which the salary is already processed, there will be a salary increment document created automatically that you can see from "Payroll > Salary incr arrears" menu. The absolute amount will be also calculated when salary is processed.
+
+This arrear calculation will include also the employee/employer's contribution to the funds (provident fund, gratuity fund etc.)
+
+### 2.3 Salary review and promotion - ad-hoc
+Salary review and promotion can also be done beyond the annual salary review on ad-hoc basis. Just use the menu option for Salary Incr/promotion.
+
+### 2.4 Posing salary incr/promotion
+Salary reviews and promotions should always be posted after the effective date. Ideally, the effective date is on or before the next payroll start date. 
+
+Example 1: 
+The effective date is 1st July and the payroll dates are from 1st Jul to 31 Jul then this incr/promotion can be posted anytime after the salary June is processed and ready for payment.
+
+Example 2:
+The effective date is 16th July and the payroll dates are from 1st Jul to 31 Jul then this incr/promotion can be posted anytime after the salary July is processed and ready for payment.
+
+If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained [in payroll module](https://github.com/inteacc/hrishelp/wiki/Payroll-management#arrear-salary-calculation) 
+
+
+# 3.0 Cost of Living Adjustment (COLA)
+
+<img width="1028" alt="image" src="https://github.com/user-attachments/assets/a31424d7-6f55-4d94-b246-125074d06f11" />
+
+
+
