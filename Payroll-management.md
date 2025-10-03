@@ -739,7 +739,7 @@ Add the list of allowances / Deductions you want to make mandatory in the Payrol
 <img width="1276" alt="image" src="https://github.com/user-attachments/assets/b1e65686-b761-4378-bcdb-bddeb93dd624" />
 
 
-### Payroll Report map
+### 22.9 Payroll Report map
 This helps using different format for different companies within the group for the same report. For example, the salary sheet may contain different allowances or even the layout. This is a mandatory table to be maintained in order to have the report format selected by the system automatically at runtime.
 
 <img width="1315" height="821" alt="image" src="https://github.com/user-attachments/assets/ba6f4089-d440-4b59-bb41-341602a71e11" />
