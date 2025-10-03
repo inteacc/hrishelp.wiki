@@ -8,6 +8,13 @@
 ## 1.1 Pay scale structure
 
 
+## 1.2 Employee Category - Pay Scale map
+In Payroll rule, there are two different ways how you can setup employees pay-scale structure mapped.
+
+
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/91716581-4403-44a2-b5bc-26f992a1b6d2" />
+
+
 
 # 2.0 Initial salary of the employee
 The initial salary of any new employee is updated directly when the employee profile is created (tab: Salary).
