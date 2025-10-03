@@ -308,6 +308,17 @@ Display changes by employees and change type -
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/06ee853d-8a88-4ef6-8647-98a6e8be3584" />
 
+## 8.4 Confirm Reconciled
+### 8.4.1 Define the allowance /deductions mandatory for reconciliation
+You can define different allowances/deductions mandatory to be checked in payroll reconciliation without wich the Payroll Salary can not be released. This is maintained in [Payroll Rule ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#228-payroll-reconciliation---allowance-checklist).
+
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/7c99f00d-bf73-4657-9849-9b53e133dde2" />
+
+Select the reconciliation item you want to review and confirm and Edit -
+
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/fac5ccbc-803a-4653-8859-8b9d6c3d5e37" />
+
+Check confirmation and add notes to explain the validation.
 
 ## 9.0 Leave encashment
 
