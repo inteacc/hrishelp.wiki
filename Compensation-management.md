@@ -12,8 +12,9 @@ The [Pay Scale Structure](https://github.com/inteacc/hrishelp/wiki/Payroll-manag
 In Payroll rule, there are two different ways how you can setup employees pay-scale structure described in [pay-scale structure mapped](https://github.com/inteacc/hrishelp/wiki/Payroll-management#232-pay-scale-structure-map).
 
 
-<img width="1264" alt="image" src="https://github.com/user-attachments/assets/91716581-4403-44a2-b5bc-26f992a1b6d2" />
+<img width="1259" alt="image" src="https://github.com/user-attachments/assets/64c1ae11-fe11-4b81-8dd4-cbf39268a048" />
 
+You can select one or multiple keys lines to apply the Pay scale structure together. 
 
 
 # 2.0 Initial salary of the employee
