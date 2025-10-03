@@ -6,10 +6,10 @@
 
 
 ## 1.1 Pay scale structure
-
+The [Pay Scale Structure](https://github.com/inteacc/hrishelp/wiki/Payroll-management#230-payscale-structure) is defined in payroll module. 
 
 ## 1.2 Employee Category - Pay Scale map
-In Payroll rule, there are two different ways how you can setup employees pay-scale structure mapped.
+In Payroll rule, there are two different ways how you can setup employees pay-scale structure described in [pay-scale structure mapped](https://github.com/inteacc/hrishelp/wiki/Payroll-management#232-pay-scale-structure-map).
 
 
 <img width="1264" alt="image" src="https://github.com/user-attachments/assets/91716581-4403-44a2-b5bc-26f992a1b6d2" />
