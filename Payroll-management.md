@@ -773,6 +773,18 @@ You may create as many bonus events as you may have in the company.
 
 <img width="471" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/ca95ae9a-37b1-4b17-bcd6-bcd873383c7a">
 
+### 23.2 Pay scale structure map
+There are two different options:
+
+* Common
+* Pay-Scale Structure Map
+
+When you select Pay Scale Structure map, it is mapping of Pay-scale structure, Employee Category, Grade and Pay-scale structure.
+
+<img width="1279" alt="image" src="https://github.com/user-attachments/assets/8bac1fe8-ce61-4aed-902c-3d6ccdbb85ac" />
+
+When you select those fields, the mapped Pay Scale Structure is selected for the employee in employee profile automatically.
+
 
 ### 24.2 Empl Bonus Entitlement - default rules
 When a company disburses bonuses during religious vacation time, it needs to link the bonus pay plan with the respective employees religion. This table is used to map. When an employee has only one religious event or holiday and bonus while the employee is entitled to get more than one bonus, the 1st bonus is paid during the employee's respective religious vacation and the 2nd one is paid in another event.
