@@ -4,11 +4,17 @@
 <img width="1088" alt="image" src="https://github.com/user-attachments/assets/0f3eda25-2fba-433c-9034-15534c809fb4" />
 
 
+## 1.1 Allowances
 
-## 1.1 Pay scale structure
+## 1.2 Pay scale structure
 The [Pay Scale Structure](https://github.com/inteacc/hrishelp/wiki/Payroll-management#230-payscale-structure) is defined in payroll module. 
 
-## 1.2 Employee Category - Pay Scale map
+## 1.3 Pay scale structure mapping with employee profile
+You can defined How the Salary Pay Scale structure will be available to select in Employee profile for selection. In a complex environment, the Salary Pay Scale structure can be mapped with multiple key fields with combination of Functional area, Employee Category, Operating Location and Employee Job Grade:
+
+https://github.com/inteacc/hrishelp/wiki/Payroll-management#232-pay-scale-structure-map
+
+## 1.4 Employee Category - Pay Scale map
 In Payroll rule, there are two different ways how you can setup employees pay-scale structure described in [pay-scale structure mapped](https://github.com/inteacc/hrishelp/wiki/Payroll-management#232-pay-scale-structure-map).
 
 
