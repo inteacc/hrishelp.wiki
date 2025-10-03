@@ -1,7 +1,8 @@
 
 # 1.0 Pay scale structure and initial salary
 
-<img width="1092" alt="image" src="https://github.com/user-attachments/assets/a53d2233-5e3a-413f-a171-3d380aeb3c41" />
+<img width="1088" alt="image" src="https://github.com/user-attachments/assets/0f3eda25-2fba-433c-9034-15534c809fb4" />
+
 
 
 ## 1.1 Pay scale structure
