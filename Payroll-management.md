@@ -648,6 +648,7 @@ Create and maintain one payroll rule for every company. The menu option is locat
 
 <img width="1782" alt="image" src="https://github.com/user-attachments/assets/b444f4e3-b578-405b-85c2-012ec0318c94">
 
+### 22.1 Payroll rule summary
 
 A payroll rule configuration is used to steer different calculations and business processes without requiring manual inputs. The Inteacc payroll system provides significant benefits in managing and executing payrolls efficiently.
 
@@ -661,7 +662,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **House Rent Allowance**                | The allowance related to house rent, selected from allowance master data.                                                                                     |
 | **Salary Round Allowance**              | The allowance used to round off the salary.                                                                                                                  |
 
-### Arrear and Bonus Rules
+### 22.2 Arrear and Bonus Rules
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -670,7 +671,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Allowance Arrear Salary**             | Select the relevant allowance for arrear salary.                                                                                                              |
 | **Allowance Arrear PF Deduction**       | Select the allowance for arrear Provident Fund (PF) deduction.                                                                                                |
 
-### Bonus Entitlements
+### 22.3 Bonus Entitlements
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -679,7 +680,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Allowance Bonus Provision**           | Select the allowance related to bonus provisions.                                                                                                            |
 | **Bonus Provision Calculation**         | Checkbox to include bonus provisions in calculations.                                                                                                        |
 
-### Bonus rule by Employee Categories
+### 22.4 Bonus rule by Employee Categories
 
 <img width="1785" alt="image" src="https://github.com/user-attachments/assets/b42d5575-bbcf-426a-9639-53f0cebf487f">
 
@@ -694,7 +695,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Bonus Provision Amount**              | Defines the fixed amount or percentage used for bonus provisions.                                                                                             |
 | **Bonus Provision Multiplier**          | Defines the multiplier applied to the bonus provision calculation.                                                                                            |
 
-### Income Tax and Other Rules
+### 22.5 Income Tax and Other Rules
 
 <img width="1783" alt="image" src="https://github.com/user-attachments/assets/a34e5111-2728-4fa3-a9e9-251c00d3e510">
 
@@ -711,7 +712,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Earned Leave Pay Calc Method**        | Select the calculation method used for calculating the notice pay, at the time of separation of the employees or encashed during employment, if the company has such policy. |
 | **Control Account**                     | Selected control account (accounting) is used to use the relevant GL Accounts of the company during the processing of various journals for the general ledger. There is another control account (Control account Pr) which is used to map different allowances to different GL Accounts. |
 
-### Salary Payment Bank Account
+### 22.6 Salary Payment Bank Account
 
 <img width="1788" alt="image" src="https://github.com/user-attachments/assets/0cab28be-5093-45d0-af4c-e441f498e982">
 
@@ -722,7 +723,7 @@ A payroll rule configuration is used to steer different calculations and busines
 | **Payment Method Rule**                 | Defines the default payment method: <br/> - **Employee level default** <br/> - **Allowance level default**                                                   |
 | **Bank Account**                        | Lists the bank accounts associated with departments for salary payments.                                                                                      |
 
-### Operating Location - First Payroll Month
+### 22.7 Operating Location - First Payroll Month
 
 | **Attribute**                           | **Description and Usage**                                                                                                                                    |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -730,6 +731,13 @@ A payroll rule configuration is used to steer different calculations and busines
 | **First Calendar Year**                 | Defines the first calendar year for the payroll process.                                                                                                     |
 | **First Payroll Month**                 | Defines the first payroll month for each operating location.                                                                                                 |
                                                                                                |
+
+
+### 22.8 Payroll Reconciliation - Allowance checklist
+Add the list of allowances / Deductions you want to make mandatory in the Payroll Reconciliation.
+
+<img width="1276" alt="image" src="https://github.com/user-attachments/assets/b1e65686-b761-4378-bcdb-bddeb93dd624" />
+
 
 ### Payroll Report map
 This helps using different format for different companies within the group for the same report. For example, the salary sheet may contain different allowances or even the layout. This is a mandatory table to be maintained in order to have the report format selected by the system automatically at runtime.
@@ -764,6 +772,8 @@ The allowances, as components of the salary can be defined to be % of Basic, % o
 
 ### 23.1.2 Payscale
 Salay payscale can be defined using the payscale structure if needed.
+
+### 
 
 ## 24.0 Bonus rules and entitlements
 
