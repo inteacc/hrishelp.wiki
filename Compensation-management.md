@@ -77,7 +77,10 @@ If the effective date is in the past for which the salary payment is already pro
 
 # 3.0 Cost of Living Adjustment (COLA)
 
-<img width="1028" alt="image" src="https://github.com/user-attachments/assets/a31424d7-6f55-4d94-b246-125074d06f11" />
+COLA process overview
+
+<img width="1257" alt="image" src="https://github.com/user-attachments/assets/6df07884-620c-4ad8-9450-a1f172225fa9" />
+
 
 ## 3.1 Create COLA
 Create Cost of Living Adjustment entry in the screen below in order to adjust employees salary across the organization as per the increment amount of percentage defined in this transaction and approved accordingly.
