@@ -55,29 +55,29 @@ In order to approve the PF membership, create workflow as defined in the workflo
 ## 2.2 Membership transfer
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
 
-## 1.3 Withdrawal of membership
+## 2.3 Withdrawal of membership
 A fund membership can be voluntarily withdrawn or terminated by the management or will be closed at the time of separation of the employee from the company.
 
 
-### 1.3.1 Partial withdrawal
+### 2.3.1 Partial withdrawal
 Provident fund can be withdrawn partially as follows which will be taken into consideration when the profit is distributed. This withdrawal is one way transaction, can't be returned to the trustee account anymore.
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/b5e3c5d8-60be-4fca-a292-a4a14f87bfe2">
 
 
-### 1.3.1 Permanent withdrawal
+### 2.3.1 Permanent withdrawal
 The members can optionally withdraw their own membership. This is permanent, can not be revoked.
 
 <img width="1765" alt="image" src="https://github.com/user-attachments/assets/dfb054cf-337e-49bc-8f37-974e48226415">
 
-### 1.3.2 Approval
+### 2.3.2 Approval
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
 
 After the membership withdrawal (partial or full) is approved, accounts payable will be created automatically and let accounts department process the payments. 
 
 
-## 1.4 Membership on hold or un-hold
+## 2.4 Membership on hold or un-hold
 For any special reasons (e.g. employee on suspension) the membership of the employee can be on-hold.
 
 ### Impact on payroll and deduction of PF contribution.
@@ -94,7 +94,7 @@ When Posted, the membership hold becomes effective and the member status becomes
 If you select the on-hold as secondment, the employer's contribution will continue even the membership is on-hold.
 
 
-### 1.4.1 Unhold
+### 2.4.1 Unhold
 When the membership needs to be resumed to be active, somply select the on-hold member(s) and click "Post unhold". This will unhold the member and the status of the member will become "Active".
 
 <img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
@@ -137,7 +137,7 @@ The same Interface journal can be generated from the member account detail scree
 
 The rule of contribution is defined in the respective fund's profile.
 
-# 4.0 Final settlement
+# 5.0 Final settlement
 A Member's account is finally settled due to the following events:
 - The member is separated from the company 
 - The member has voluntarily withdrawn his/her membership from the fund
@@ -147,7 +147,7 @@ As explained in the [organization module](https://github.com/inteacc/hrishelp/wi
 The fund rule of the respective fund drives the entitlement and amount of benefits the employee will get.
 
 
-# 2.0 Investment
+# 6.0 Investment
 
 Investment has two steps - 
 1. Bank-Cash entry for the investment made
@@ -159,7 +159,7 @@ When the invest entry (step 1 above) is approved, the corresponding investment a
 When renewed, the interest rate is updated so that the interest can be calculated accurately with relevant rates for the periods.
 
 
-# 3.0 Loan
+# 7.0 Loan
 
 Loan process overview:
 <img width="1530" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/517cbe3b-3b56-4e57-be90-dac391c88a07">
@@ -170,14 +170,14 @@ The collection of loan instalments is totally automatic based on the loan paymen
 
 
 
-# 4.0 Accounts payable
+# 8.0 Accounts payable
 The accounts payable module makes bridge between different transactions and payments by accounts department. For example, when the membership is withdrawn or the membership is closed due to separation, accounts payable is generated automatically when the original document (e.g. membership withdrawal) is approved
 
 
 
-# 5.0 Financial Accounts
+# 9.0 Financial Accounts
 
-## 5.2 Profit distribution
+## 9.2 Profit distribution
 
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/9fb95e01-b364-45f9-b5d8-921f4893de6b">
 
@@ -186,7 +186,7 @@ The fund balance be considered either a) independent of loan and b) net of loan 
 <img width="1740" alt="image" src="https://github.com/user-attachments/assets/8aa00d33-5555-46ee-989b-17920cc12e8f" />
 
 
-# 5.1 Bank-cash transactions
+# 9.1 Bank-cash transactions
 
 Bank or cash transactions can be processed to deal with - 
 
@@ -196,26 +196,28 @@ Bank or cash transactions can be processed to deal with -
 4 - A/P - Withdrawal of membership 
 5 - Final settlements
 
-### 6.1.1 General - payment of expenses and receipt of misc. revenues
+### 10.1.1 General - payment of expenses and receipt of misc. revenues
 
-### 6.1.4 A/P - Withdrawal of membership
+### 10.1.4 A/P - Withdrawal of membership
 
 
 
-## 6.2 General ledger
+## 10.2 General ledger
 When Bank cash entries are posted, general ledger details and Trust gl account balance is updated e.g. a Fund loan of 60,000 paid reflected as follows in the Trust GL account details:
 
 <img width="1766" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/db4d524e-5b32-440d-81cf-930699010e1f">
 
 
-### 6.3 Journals
+### 10.3 Journals
 Journals can be created manually for accounting closing apart from payroll interface journals.
 
 
 
-## Income/expense and Profit distribution
 
-## Financial statement
+## 11.0 Financial statement
+
+### 11.1 Income/expense and Profit distribution
+
 
 # 20 Master data
 ## 20.1 Chart of account
