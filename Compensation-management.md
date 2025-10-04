@@ -96,3 +96,17 @@ Select the COLA profile from the list screen above and Click on "Refresh" button
 
 Note that, this is not a performance reward rather applies to all employees based on the employee grade/salary pay scale structure selected.
 
+## 3.2 Approve COLA
+
+
+## 3.3 Post COLA
+When the COLA is posted, it updates the following data:
+
+Update Salary and/or salary band in the Pay scale structure
+Update Gross Salary and breakdown of the new gross salary into different components. This is visible in Employee Profile (Salary tab).
+
+Note that, the individual salary is only changed if the employee is entitled for the COLA which is maintained in Employee Profile as below:
+
+<img width="1437" alt="image" src="https://github.com/user-attachments/assets/852c9c22-ec2f-410c-9ce3-832c627ba8ac" />
+
+
