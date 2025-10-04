@@ -161,7 +161,7 @@ You can update one or multiple On-boarding/Off-boarding checklist, thanks to the
 
 
 
-### 7.3 Off boarding routes
+### 7.3 Off boarding without a final settlement
 A separation may have two broad route. In special situations, a separation can be very straight-forward i.e. just closing the employee's account. This is specially done when the employee is separated in a short period of employment and company do not expect the employee will have any end of service benefits.
 
 <img width="1601" alt="image" src="https://github.com/user-attachments/assets/25a11063-8a0c-4a66-be7d-e37c2c55275d">
