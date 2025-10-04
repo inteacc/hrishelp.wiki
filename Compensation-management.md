@@ -100,7 +100,7 @@ Select the COLA profile from the list screen above and Click on "Refresh" button
 Note that, this is not a performance reward rather applies to all employees based on the employee grade/salary pay scale structure selected.
 
 ## 3.2 Approve COLA
-
+Inteacc Standard approval workflow is used to define approval authorities and manage the approval process.
 
 ## 3.3 Post COLA
 When the COLA is posted, it updates the following data:
