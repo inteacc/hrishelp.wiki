@@ -131,7 +131,10 @@ The employee separation entry in Inteacc HCM System can be done by the manager o
 
 #### Menu for HR Business Partner: Organization > Employee Separation - HR BP
 
-<img width="201" alt="image" src="https://github.com/user-attachments/assets/3c3b53a1-e59a-439c-bf80-d65378b94fe2" />
+#### Menu for HR Business Partner: Organization > Employee Separation - HR Admin
+
+<img width="226" alt="image" src="https://github.com/user-attachments/assets/52eafa9a-aed3-49de-ab56-f9443fb6e529" />
+
 
 
 Standardized Detail Edit screen for all users:
