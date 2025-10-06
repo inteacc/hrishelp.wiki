@@ -45,7 +45,7 @@ After the payroll system configuration is complete, it is then [processed for pa
 
 ### 1.3.4 New Allowance
 * Depending on the Mgt Strategy, update the salary in payscale, ALlowance Rate, ALlowance Rate table or employee specific amount
-
+* Maintain the default payment method for each of the allowances
 
 ## 1.4 PROCESS SALARY - PAYSCALE employees
 Through this process, the salary is generated for the employees with the payscale defined. 
