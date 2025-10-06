@@ -35,13 +35,14 @@ After the payroll system configuration is complete, it is then [processed for pa
 
 ### 1.3.2 New Operating Location
 * Add First Payroll month for the Operating location in Payroll Rule
+* Update Pr Payment method Account for the company, operating location, Payment method etc.
 
 ### 1.3.3 New Employee
 * Update Salary in Employee profile and make it ready for approval
 * Update Attendance Tracking Type in Employee profile
 * Update Work-shift / Roster in Employee Profile
 * Approve Salary
-* Update Employee's Bank account
+* Update Employee's Payroll Bank account
 
 ### 1.3.4 New Allowance
 * Depending on the Mgt Strategy, update the salary in payscale, ALlowance Rate, ALlowance Rate table or employee specific amount
