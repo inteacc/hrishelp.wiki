@@ -99,14 +99,6 @@ e.g. Previous Basic salary 1000, new basic salary 1200. The arrear period 1 Jan 
 
 The arrears salary can be paid in any month's salary as per the arrears salary payment decision/rule of the company.
 
-## 1.5 Salary process stages and tracker
-
-Track and follow up salary processing stages and progress.
-
-<img width="1248" alt="image" src="https://github.com/user-attachments/assets/7c04fe0b-e47d-4893-8947-a3deda6f3188" />
-
-
-
 
 # 2.0 ALLOWANCES
 In Inteacc HCM payroll, allowances are completely configurable and entitlements can be defined as per company compensation structure and rules.
@@ -170,6 +162,26 @@ In case of final settlement, the process will automatically include the unpaid s
 
 
 # 5.0 PROCESS SALARY
+
+## 5.1 Salary process stages and tracker
+
+Track and follow up salary processing stages and progress.
+
+<img width="1248" alt="image" src="https://github.com/user-attachments/assets/7c04fe0b-e47d-4893-8947-a3deda6f3188" />
+
+
+## 5.2 Payroll
+Create Payroll to manage the payroll order centrally. This is more useful generally for large organizations. The payroll is the starting point of salary processing. All Salary is processed with reference to the Payroll.
+
+<img width="1260" alt="image" src="https://github.com/user-attachments/assets/0da9c2e4-8127-4aa8-8a2c-0634fbc7ad12" />
+
+Define core attributes of the payroll being processed.
+
+<img width="1263" alt="image" src="https://github.com/user-attachments/assets/7248fc45-ba9d-4e82-9d3d-7d22416041d8" />
+
+
+## 5.3 Salary Pay scale
+
 After the initial info e.g. Company, Operating location (and Bonus order, if applicable) is selected, save it. You will the go back to the salary payscale list screen below:
 
 <img width="1795" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/3516da39-8ced-448f-8fbc-80faee0cbef8">
@@ -180,7 +192,7 @@ Select the "Salary payscale" by clicking on the checkbox on the left column, you
 
 Click on the "Calc payroll" button to process the salary. The system will calculate the salary of all the employees within the scope included.
 
-## 5.1 VIEW SALARY
+## 5.4 VIEW SALARY
 Once the salary is processed (calc payroll as above), you can select the salary payscale and click on "Edit" button to open the "salary payscale" where you will find a 2nd tab on top named "Salary details" and one table in the bottom of the screen showing the Journal.
 
 When you go to the "Salary detail" tab, initially you will find the screen contains no data. Click on the "Refresh" button, then the left pane of the split will load the list of employees with payroll-related data.
@@ -188,7 +200,7 @@ When you go to the "Salary detail" tab, initially you will find the screen conta
 
 The salary detail on your right-hand side panes will still no nothing. Select the employee on the left pane by placing the cursor by clicking, then the salary breakdown of the selected employee will be displayed on the top right-hand side pane followed by the amounts by payment method in the bottom right side.
 
-## 5.2 Filtering
+## 5.5 Filtering
 In general, you may have hundreds or thousands of employees in one company + operating location, therefore, you will often need to filter employees. In this screen you will find filter options as follows:
 
 <img width="521" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/290f8b8b-b485-487b-9199-04c99ca001ff">
