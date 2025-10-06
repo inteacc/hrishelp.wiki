@@ -2,6 +2,13 @@
 
 ## OVERVIEW of Inteacc payroll systems
 
+### Salary Process Stages
+
+<img width="1116" alt="image" src="https://github.com/user-attachments/assets/c66e3078-bac3-4bcf-bb62-265e62af4ae4" />
+
+
+### Salary process
+
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/6320e856-f2a1-47e9-a036-2246fe688ec7" />
 
 
