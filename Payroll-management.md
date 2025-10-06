@@ -27,7 +27,7 @@ The payroll is based on the following key processes:
 
 After the payroll system configuration is complete, it is then [processed for payment ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#salary-payment) by the accounting department.
 
-## 1.3 MONTHLY CHECK-LIST
+## 1.3 PAYROLL CHECK-LIST
 
 ### 1.3.1 New Company
 * Create Payroll rules and update configurations
