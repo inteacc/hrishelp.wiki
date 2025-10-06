@@ -1,6 +1,6 @@
 # 1.0 Payroll processing
 
-## OVERVIEW of Inteacc payroll systems
+## 1.1 OVERVIEW of Inteacc payroll systems
 
 ### Salary Process Stages
 
@@ -26,19 +26,19 @@ The payroll is based on the following key processes:
 After the payroll system configuration is complete, it is then [processed for payment ](https://github.com/inteacc/hrishelp/wiki/Payroll-management#salary-payment) by the accounting department.
 
 
-## 1.1 PROCESS SALARY - PAYSCALE employees
+## 1.2 PROCESS SALARY - PAYSCALE employees
 Through this process, the salary is generated for the employees with the payscale defined. 
 
 Selection screen
 
 <img width="1794" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/efec82ad-0270-48ca-b61a-f13f7661f483">
 
-### Create Salary payscale
+### 1.2.1 Create Salary payscale
 As a prerequisite for the first time, complete the configuration including the [Allowance rates](https://github.com/inteacc/erphelp/wiki/Payroll-management#allowance-rates). Once the allowance rates are defined, you don't need to define it every month as it is a common configuration, reused perpetually. 
 
 When you create a salary, the initial screen above will appear unfiled except it will be filled in by the default company of the user. In order to proceed, select the company code and operating location. The system will automatically populate the start and end date of the payroll. This is possible since the Inteacc payroll system knows as the last date the salary was paid. Therefore, you will find the "Date from" and "Date to" fields are read-only.
 
-### Pay period type
+### 1.2.2 Pay period type
 Salary can be processed for the full month or fractions of it.
 
 <img width="366" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/8349b0dd-2374-4d54-8919-76eb03aba6fb">
@@ -50,15 +50,15 @@ In case you process a fraction of a month's salary, the next salary will take th
 ### Bonus only
 This indicates the processed salary includes only bonuses, not any salary of the employees. When this option is selected, selection of bonus order will be mandatory.
 
-### Bonus order: Company
+### 1.2.3 Bonus order: Company
 A salary can be only for a bonus or it can also be a salary + bonus. Before a bonus is processed, a bonus order needs to be created.
 
-### Other info:
+### 1.2.4 Other info:
 <img width="1418" alt="image" src="https://github.com/inteacc/erphelp/assets/96451852/e7a90eaf-2974-4ccf-a91f-f9e3a5bea152">
 
 Some info is automatically populated based on the salary period e.g. calendar year, financial period, financial year, income year, leave year etc.
 
-## 1.2 Bonus order
+## 1.3 Bonus order
 In order to process any bonus, a Bonus Order has to be created and approved. The bonus order defines the criteria by which employees will be entitled to a full or partial bonus as well and parameters are used to calculate the amount of bonus. The bonus rule included in the bonus order applies to all employees by default. However, in some exceptional cases, this rule may differ from one group of employees to another as well and even it can be exceptional at any individual employee level. Considering these exceptional needs, there is an option where you can define the bonus order rule exception for any payroll group of employees or any employees in the same bonus order. 
 
 A bonus order can be created for one or multiple companies and the "Selected" column of the table should be checked to indicate the bonus applies to the company.
@@ -67,17 +67,17 @@ A bonus order can be created for one or multiple companies and the "Selected" co
 
 If the "Selected" column is not checked (as above), no bonus for the company employees will be calculated.
 
-## 1.3 Include arrears salary
+## 1.4 Include arrears salary
 This option will appear active or inactive automatically depending on how you have configured your respective company's [payroll rule](https://github.com/inteacc/hrishelp/wiki/Payroll-management#payroll-rules). If it is configured to be automatic, this option will always be "checked". Otherwise, the field will remain active to let you choose. Based on the selection the system will include or not include any arrears salary.
 
-### 1.3.1 Salary Increment arrears
+### 1.4.1 Salary Increment arrears
 When any salary increment is posted to employee, the system checks automatically the effective date and last date when the salary payment has been created for. In such case when the effective date is in the past, the system will create arrears document for each employee as a placeholder to calculate the salary arrears later when the subsequent period's salary is processed.
 
 Example:
 <img width="1235" alt="image" src="https://github.com/user-attachments/assets/e17933e7-26a6-4920-98e9-4b580bba5ab1" />
 
 
-### 1.3.2 Arrears salary calculation
+### 1.4.2 Arrears salary calculation
 The arrears salary will be calculated automatically by your Inteacc payroll system. 
 | When             | The arrears salary is calculated when the salary increment/promotion is posted to an employee's profile. |
 |------------------|-------------------------------------------------------------------------------------------------------------|
@@ -89,7 +89,7 @@ When there is any arrears included in payroll, it will look something like below
 <img width="1245" alt="image" src="https://github.com/user-attachments/assets/243a1348-0d81-4a78-a8d8-f697774db8fa" />
 
 
-### 1.3.3 Bonus arrears
+### 1.4.3 Bonus arrears
 If there is any bonus paid during the arrears effective period (effective from to effective to), the system calculates the Bonus arrears as follows:
 1 Calculate bonus based on the current salary (salary after increment). The same rule is applied when the bonus was calculated during the previous payroll process.
 2 Calculate arrears which is difference between the newly calculated bonus (step 1) and the amount of bonus paid based on previous salary
@@ -97,8 +97,16 @@ If there is any bonus paid during the arrears effective period (effective from t
 e.g. Previous Basic salary 1000, new basic salary 1200. The arrear period 1 Jan to 31 Mar 2025. The Bonus rule is 100% if basic salary. The arrears amount would be () BTD 200 x 3 = BDT 600
 
 
-
 The arrears salary can be paid in any month's salary as per the arrears salary payment decision/rule of the company.
+
+## 1.5 Salary process stages and tracker
+
+Track and follow up salary processing stages and progress.
+
+<img width="1248" alt="image" src="https://github.com/user-attachments/assets/7c04fe0b-e47d-4893-8947-a3deda6f3188" />
+
+
+
 
 # 2.0 ALLOWANCES
 In Inteacc HCM payroll, allowances are completely configurable and entitlements can be defined as per company compensation structure and rules.
