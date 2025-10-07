@@ -144,6 +144,8 @@ This system automates the talent review process by converting multiple data inpu
 | **Moderate** | 4. Average Contributor | 5. Core/Solid Performer | 6. High Performer/Growth |
 | **Low** | 7. Low Performer | 8. Solid Contributor | 9. Valued Specialist/Expert |
 
+<img width="938" alt="image" src="https://github.com/user-attachments/assets/9f87bd6f-b87e-438a-87f6-6baf1336dcf1" />
+
 
 
 
