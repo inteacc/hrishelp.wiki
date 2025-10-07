@@ -136,20 +136,13 @@ This system automates the talent review process by converting multiple data inpu
 
 ### The 9-Box Talent Grid
 
-| # | Box Name | Performance Rating | Potential Rating | Development Focus |
-|:---|:---|:---|:---|:---|
-| **High Potential Group** | | | | |
-| 01 | **Star / Top Talent** | High | High | Accelerated succession, mentorship, retention strategy. |
-| 02 | **High Potential** | Medium | High | Target development for skill gaps; expose to greater complexity. |
-| 03 | **Inconsistent Contributor** | Low | High | Coaching for specific performance blockers; investigate engagement issues. |
-| **Moderate Potential Group** | | | | |
-| 04 | **High Performer/Growth** | High | Medium | Rewards/recognition; lateral moves for broader experience; succession for less critical roles. |
-| 05 | **Core/Solid Performer** | Medium | Medium | Continuous improvement; focused development in current role; key to operational stability. |
-| 06 | **Average Contributor** | Low | Medium | Direct coaching on performance goals; focus on capability improvement; consider role fit. |
-| **Low Potential Group** | | | | |
-| 07 | **Valued Specialist/Expert** | High | Low | Rewards for technical expertise; retention strategy in current role; no management track planned. |
-| 08 | **Solid Contributor** | Medium | Low | Maintain performance; manage expectations; ensure fit with team needs. |
-| 09 | **Low Performer** | Low | Low | Performance improvement plan; consider alternative roles or separation. |
+### The 9-Box Talent Grid (Single Table Format)
+
+| Potential Rating (Y-Axis) | Low Performance (X-Axis) | Medium Performance (X-Axis) | High Performance (X-Axis) |
+|:---|:---|:---|:---|
+| **High** | 1. Inconsistent Contributor | 2. High Potential | 3. Star/Top Talent |
+| **Moderate** | 4. Average Contributor | 5. Core/Solid Performer | 6. High Performer/Growth |
+| **Low** | 7. Low Performer | 8. Solid Contributor | 9. Valued Specialist/Expert |
 
 
 
