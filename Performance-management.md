@@ -60,6 +60,7 @@ Goal → Performance (The "What")
 
 
 
+
 ** 9 Box Grid
 | Dimension | Data Input | 9-Box Axis |
 | :--- | :--- | :--- |
