@@ -110,8 +110,6 @@ Example: An individual may be a "Meets Expectations" performer in their current 
 
 Linking Potential Measurement Methods to Scoring
 
-### Linking Potential Measurement Methods to Scoring
-
 ### Automated Potential Scoring System Proposal
 
 This system automates the talent review process by converting multiple data inputs into a calculated Potential Score, which is then validated via a calibrated workflow.
@@ -129,6 +127,8 @@ This system automates the talent review process by converting multiple data inpu
 | **Phase 3: Automated Output** | | | |
 | 07 | **9-Box Grid Placement** | System automatically plots the employee onto the 9-Box Grid using their Final Performance Rating (X-Axis) and the Final Locked Potential Rating (Y-Axis). | **Visualizes** the employee's placement for senior leader review and development planning. |
 | 08 | **Development Plan Trigger** | Placement in a key box (e.g., High Potential) automatically generates a customized development plan and sets mandatory follow-up dates. | **Automates Next Steps** and ensures consistency in talent investment. |
+
+
 
 
 ** 9 Box Grid
