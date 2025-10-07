@@ -146,6 +146,7 @@ This system automates the talent review process by converting multiple data inpu
 
 <img width="938" alt="image" src="https://github.com/user-attachments/assets/9f87bd6f-b87e-438a-87f6-6baf1336dcf1" />
 
+<img width="1024" alt="image" src="https://github.com/user-attachments/assets/a643735b-a1c8-4172-be10-2ff5a4a5669f" />
 
 
 
