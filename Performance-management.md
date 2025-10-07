@@ -151,17 +151,20 @@ This system automates the talent review process by converting multiple data inpu
 
 ### Sequential Scoring of the 9-Box Grid (9 = Highest Value)
 
-| Score (1-9) | Potential Rating | Performance Rating | Box Name | Overall Assessment & Priority |
+### Sequential Scoring of the 9-Box Grid (Performance Prioritized, 9 = Highest Value)
+
+| Score (1-9) | Performance Rating | Potential Rating | Box Name | Overall Assessment & Priority |
 |:---|:---|:---|:---|:---|
 | **9** | High | High | **Star/Top Talent** | Immediate promotion readiness, critical retention risk, and highest investment priority. |
-| **8** | High | Medium | **High Potential** | Invest heavily in skill development to quickly transition to a "Star." |
-| **7** | Medium | High | **High Performer/Growth** | Reward and retain; excellent contributor, may move laterally, but capacity for leadership is moderate. |
-| **6** | Low | High | **Valued Specialist/Expert** | Excellent and stable contributor in current role; reward for expertise; not targeted for leadership track. |
+| **8** | Medium | High | **High Potential** | Invest heavily in skill development to quickly transition to a "Star." |
+| **7** | High | Medium | **High Performer/Growth** | Reward and retain; excellent contributor, may move laterally, but capacity for leadership is moderate. |
+| **6** | High | Low | **Valued Specialist/Expert** | Excellent and stable contributor in current role; reward for expertise; not targeted for leadership track. |
 | **5** | Medium | Medium | **Core/Solid Performer** | The stable backbone of the organization; moderate investment for maintenance and steady growth. |
-| **4** | High | Low | **Inconsistent Contributor** | Urgent action needed: highly capable but failing to deliver results. Investigate and coach heavily to unlock potential. |
-| **3** | Low | Medium | **Solid Contributor** | Reliable but limited growth ceiling; manage expectations and maintain stability. |
-| **2** | Medium | Low | **Average Contributor** | Improvement required; focus on short-term performance recovery or reassignment. |
+| **4** | Low | High | **Inconsistent Contributor** | Urgent action needed: highly capable but failing to deliver results. Investigate and coach heavily to unlock potential. |
+| **3** | Medium | Low | **Solid Contributor** | Reliable but limited growth ceiling; manage expectations and maintain stability. |
+| **2** | Low | Medium | **Average Contributor** | Improvement required; focus on short-term performance recovery or reassignment. |
 | **1** | Low | Low | **Low Performer** | Lowest score; immediate performance improvement plan needed, leading to separation if necessary. |
+
 
 
 
