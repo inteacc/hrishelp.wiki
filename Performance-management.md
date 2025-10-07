@@ -88,6 +88,34 @@ Goal → Performance (The "What")
 | 06 | **Career Aspirations** | The employee's own stated career goals and drive are considered, as high potential requires both the **ability** and the **will** to advance. |
 
 
+A. Competency → Performance (The "How")
+
+Definition: Competency ratings (e.g., communication, teamwork, functional expertise) are critical components of an employee's performance assessment.
+
+Mechanism: An employee's final performance rating is often calculated as a weighted average of:
+* Goal Achievement: Results (the What was achieved).
+* Competency Rating: Behaviors (the How the results were achieved).
+
+Example: An employee might meet all their sales targets (high Goal Achievement) but receive a low rating in Competencies (e.g., communication or teamwork).
+
+B. Competency → Potential (The "Capacity")
+
+Definition: Specific, high-level competencies are often used as direct indicators of an employee's Potential (future capacity to grow).
+
+Mechanism: Ratings in "Future-Facing" or "Leadership" competencies often feed directly into the Potential score.
+* High Potential Competencies: Strategic thinking, adaptability, learning agility, decision-making, and perseverance.
+
+Example: An individual may be a "Meets Expectations" performer in their current role, but if they receive high ratings in Future-Facing Competencies (e.g., Strategic Thinking), they are still considered high potential.
+
+
+Linking Potential Measurement Methods to Scoring
+
+| # | Feature | How it Links to Scoring | Example Scoring Impact |
+|---|---|---|---|
+| 01 | **Competency Rating Scales** | This is the primary quantitative score. Managers assign a numerical rating (e.g., 1-5, or Low-Medium-High) for each defined potential competency (e.g., Learning Agility, Strategic Thinking). The average of these ratings often forms the baseline numerical Potential Score. | If an employee scores a **4.5/5** across all potential competencies, this drives a preliminary "High Potential" rating. |
+| 02 | **360-Degree Feedback** | This provides qualitative and quantitative multi-rater data. The system compiles scores from peers, subordinates, and others on behavioral indicators. | A high score from subordinates on "Ability to Influence Others" strengthens the case for a high potential rating, validating the manager's initial assessment. |
+
+
 
 ** 9 Box Grid
 | Dimension | Data Input | 9-Box Axis |
