@@ -112,14 +112,23 @@ Linking Potential Measurement Methods to Scoring
 
 ### Linking Potential Measurement Methods to Scoring
 
-| # | Feature | How it Links to Scoring | Example Scoring Impact |
-|---|---|---|---|
-| 01 | **Competency Rating Scales** | This is the **primary quantitative score**. Managers assign a numerical rating (e.g., 1-5, or Low-Medium-High) for each defined potential competency (e.g., Learning Agility, Strategic Thinking). The average of these ratings often forms the baseline numerical **Potential Score**. | If an employee scores a **4.5/5** across all potential competencies, this drives a preliminary "High Potential" rating. |
-| 02 | **360-Degree Feedback** | This provides **qualitative and quantitative multi-rater data**. The system compiles scores from peers, subordinates, and others on behavioral indicators (e.g., "Inspires Trust," "Communicates Vision"). Any significant discrepancies or consistently high/low scores from non-managers are used to validate or adjust the manager's rating. | A high score from subordinates on "Ability to Influence Others" strengthens the case for a high potential rating, validating the manager's initial assessment. |
-| 03 | **Talent Review & Calibration Meetings** | This is the **final scoring adjustment and validation step**. Managers and HR present their raw scores, discuss the evidence, and **calibrate** the rating to ensure fairness across departments. The score is officially finalized after this group review. | A manager's "High Potential" rating might be downgraded to "Solid Potential" if the Calibration Group finds the evidence of *Strategic Thinking* is weak compared to other employees with the same rating. |
-| 04 | **Developmental Assignments** | Success (or failure) in these assignments provides **objective, real-world evidence** of an employee's potential. The results often carry significant weight and are explicitly factored in to either confirm a high potential score or identify areas for development. | Successfully leading a complex cross-functional project and delivering results would be cited as the top **evidence point** to justify a final "Ready for Promotion (High Potential)" rating. |
-| 05 | **Formal Assessments** | These provide a **data-driven baseline** for innate attributes. Psychometric test results (e.g., high scores in cognitive ability or emotional stability) are used to **support and validate** the subjective ratings from the manager and 360 feedback. | A high score on a standardized **Learning Agility assessment** provides objective proof that an employee has the inherent capacity to learn and grow, reinforcing a high score from their manager. |
-| 06 | **Career Aspirations** | This is typically a **vetting or qualifying factor**. The employee's stated desire and readiness for advancement determines if they should *be included* in the high-potential category, regardless of their high scores on the other factors. | An employee with perfect scores (High Ability) but who expresses **no desire** to manage people or take on a larger role would be scored as "High Performer, Low Potential" for leadership tracks, as the **will** is missing. |
+### Automated Potential Scoring System Proposal
+
+This system automates the talent review process by converting multiple data inputs into a calculated Potential Score, which is then validated via a calibrated workflow.
+
+| # | System Component | Automated Logic (Rule/Calculation) | Automated Output / Action |
+|:---|:---|:---|:---|
+| **Phase 1: Automated Data Input** | | | |
+| 01 | **Competency Rating Scales** | System automatically pulls the average score (1-5 scale) from the formal review period for all "Potential" competencies (e.g., Learning Agility). | Generates the **Initial Potential Score** (a raw, numerical rating). |
+| 02 | **360-Degree Feedback** | System calculates the variance and consensus level across multi-rater scores. High variance flags the initial score for mandatory discussion during calibration. | Generates **Validation Flags** and a **Consensus Rating** (e.g., "Validated High," "Contested Medium"). |
+| 03 | **Formal Assessments** | System automatically integrates raw scores (e.g., percentile rank on Cognitive Test) into the employee profile and assigns a pre-defined **Weight** to the initial score. | Provides **Objective Data Weighting** to the Initial Score calculation. |
+| 04 | **Developmental Assignments** | System tracks successful completion of pre-defined "stretch" assignments. Completion status automatically updates a "Proven Potential" indicator. | Updates the **Evidence Log** and triggers a "Ready Now" flag if complexity targets are met. |
+| 05 | **Career Aspirations** | System requires the employee and manager to formally indicate the employee's readiness for advancement (e.g., 1-5 scale) via a mandatory input field. | Filters the talent pool; employees with low aspiration scores are automatically excluded from succession lists, regardless of high performance. |
+| **Phase 2: Automated Finalization Workflow** | | | |
+| 06 | **Talent Review & Calibration** | System locks all scores (01-05) and routes them to the Calibration Meeting module. It facilitates mandatory side-by-side comparison of scores and evidence across peer groups. | Generates the **Final Locked Potential Rating** (e.g., "High Potential," "Solid Potential") based on collective, finalized manager input. |
+| **Phase 3: Automated Output** | | | |
+| 07 | **9-Box Grid Placement** | System automatically plots the employee onto the 9-Box Grid using their Final Performance Rating (X-Axis) and the Final Locked Potential Rating (Y-Axis). | **Visualizes** the employee's placement for senior leader review and development planning. |
+| 08 | **Development Plan Trigger** | Placement in a key box (e.g., High Potential) automatically generates a customized development plan and sets mandatory follow-up dates. | **Automates Next Steps** and ensures consistency in talent investment. |
 
 
 ** 9 Box Grid
