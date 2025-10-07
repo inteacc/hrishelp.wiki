@@ -58,6 +58,34 @@ Goal → Performance (The "What")
 
     Placement: This score, combined with the Competency ratings, determines the employee's placement on the X-axis (Performance) of the 9-Box Grid.
 
+1. The Core Measurement Tool: The 9-Box Grid
+
+| # | Feature | Description |
+|---|---|---|
+| 01 | **Two Axes** | 1. **Current Performance** (X-axis): How well the employee is meeting or exceeding the expectations of their *current* role. 2. **Future Potential** (Y-axis): A subjective rating of the employee's readiness and aptitude to grow into a more complex or senior role. |
+| 02 | **Result** | An employee is plotted into one of nine boxes (e.g., High Potential/High Performance, High Potential/Low Performance, etc.). This matrix is used to drive talent development, retention, and succession decisions. |
+
+
+2. Key High-Potential Competencies Measured
+
+| # | Feature | Description |
+|---|---|---|
+| 01 | **Aspiration (The "Will")** | **Drive for Success:** Strong desire to advance and take on new challenges. **Ambition:** Seeking out new responsibilities without being prompted. **Commitment to Goals:** Making clear long-term career goals. |
+| 02 | **Ability (The "Can")** | **Learning Agility:** The capacity to quickly learn from experience, adapt, and apply new knowledge in different situations. **Conceptual & Strategic Thinking:** The ability to understand the bigger picture, solve complex problems, and question the status quo. **Intellectual Curiosity:** Seeking deeper understanding and new ideas. |
+| 03 | **Engagement/Fit (The "How")** | **Adaptability & Resilience:** Remaining calm and effective under pressure and bouncing back from setbacks. **Social & Interpersonal Skills:** High emotional intelligence, communication, collaboration, and the ability to inspire and influence others. **Cultural Fit:** Alignment with the organization's core values. |
+
+
+3. Methods and Data Sources for Assessment
+
+
+| # | Feature | Description |
+|---|---|---|
+| 01 | **Competency Rating Scales** | Managers use standardized rating scales (e.g., 1-5) on a formal review to assess each potential-related competency (like "Learning Agility" or "Strategic Thinking"). |
+| 02 | **360-Degree Feedback** | Input on behavioral indicators is collected from multiple sources (peers, direct reports, customers, and other managers) to provide a holistic view of leadership and interpersonal potential. |
+| 03 | **Talent Review & Calibration Meetings** | Managers meet with HR and other leaders to discuss their potential ratings for their team members. This process helps to ensure consistency and challenge bias by requiring managers to justify their ratings. |
+| 04 | **Developmental Assignments** | Employees are given "stretch" assignments, temporary roles, or cross-functional rotations. Their performance and behavior in these new, complex situations are a tangible measure of their potential. |
+| 05 | **Formal Assessments** | **Psychometric or Behavioral Assessments:** Scientifically validated tests to objectively measure innate traits like cognitive ability and personality. **Assessment Centers/Simulations:** Employees participate in role-plays or business scenarios that mimic future leadership challenges. |
+| 06 | **Career Aspirations** | The employee's own stated career goals and drive are considered, as high potential requires both the **ability** and the **will** to advance. |
 
 
 
