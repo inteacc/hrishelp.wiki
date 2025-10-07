@@ -112,22 +112,23 @@ Linking Potential Measurement Methods to Scoring
 
 ### Automated Potential Scoring System Proposal
 
+### Automated Potential Scoring System Proposal
+
 This system automates the talent review process by converting multiple data inputs into a calculated Potential Score, which is then validated via a calibrated workflow.
 
-| # | System Component | Automated Logic (Rule/Calculation) | Automated Output / Action |
-|:---|:---|:---|:---|
-| **Phase 1: Automated Data Input** | | | |
-| 01 | **Competency Rating Scales** | System automatically pulls the average score (1-5 scale) from the formal review period for all "Potential" competencies (e.g., Learning Agility). | Generates the **Initial Potential Score** (a raw, numerical rating). |
-| 02 | **360-Degree Feedback** | System calculates the variance and consensus level across multi-rater scores. High variance flags the initial score for mandatory discussion during calibration. | Generates **Validation Flags** and a **Consensus Rating** (e.g., "Validated High," "Contested Medium"). |
-| 03 | **Formal Assessments** | System automatically integrates raw scores (e.g., percentile rank on Cognitive Test) into the employee profile and assigns a pre-defined **Weight** to the initial score. | Provides **Objective Data Weighting** to the Initial Score calculation. |
-| 04 | **Developmental Assignments** | System tracks successful completion of pre-defined "stretch" assignments. Completion status automatically updates a "Proven Potential" indicator. | Updates the **Evidence Log** and triggers a "Ready Now" flag if complexity targets are met. |
-| 05 | **Career Aspirations** | System requires the employee and manager to formally indicate the employee's readiness for advancement (e.g., 1-5 scale) via a mandatory input field. | Filters the talent pool; employees with low aspiration scores are automatically excluded from succession lists, regardless of high performance. |
-| **Phase 2: Automated Finalization Workflow** | | | |
-| 06 | **Talent Review & Calibration** | System locks all scores (01-05) and routes them to the Calibration Meeting module. It facilitates mandatory side-by-side comparison of scores and evidence across peer groups. | Generates the **Final Locked Potential Rating** (e.g., "High Potential," "Solid Potential") based on collective, finalized manager input. |
-| **Phase 3: Automated Output** | | | |
-| 07 | **9-Box Grid Placement** | System automatically plots the employee onto the 9-Box Grid using their Final Performance Rating (X-Axis) and the Final Locked Potential Rating (Y-Axis). | **Visualizes** the employee's placement for senior leader review and development planning. |
-| 08 | **Development Plan Trigger** | Placement in a key box (e.g., High Potential) automatically generates a customized development plan and sets mandatory follow-up dates. | **Automates Next Steps** and ensures consistency in talent investment. |
-
+| # | System Component | Automated Logic (Rule/Calculation) | Automated Output / Action | Responsible Party (Typically) |
+|:---|:---|:---|:---|:---|
+| **Phase 1: Automated Data Input** | | | | |
+| 01 | **Competency Rating Scales** | System automatically pulls the average score (1-5 scale) from the formal review period for all "Potential" competencies (e.g., Learning Agility). | Generates the **Initial Potential Score** (a raw, numerical rating). | **Manager** (Input) |
+| 02 | **360-Degree Feedback** | System calculates the variance and consensus level across multi-rater scores. High variance flags the initial score for mandatory discussion during calibration. | Generates **Validation Flags** and a **Consensus Rating** (e.g., "Validated High," "Contested Medium"). | **Peers/Subordinates/Others** (Input) |
+| 03 | **Formal Assessments** | System automatically integrates raw scores (e.g., percentile rank on Cognitive Test) into the employee profile and assigns a pre-defined **Weight** to the initial score. | Provides **Objective Data Weighting** to the Initial Score calculation. | **HR/External Vendor** (Administration) |
+| 04 | **Developmental Assignments** | System tracks successful completion of pre-defined "stretch" assignments. Completion status automatically updates a "Proven Potential" indicator. | Updates the **Evidence Log** and triggers a "Ready Now" flag if complexity targets are met. | **Manager/Mentor** (Oversight) |
+| 05 | **Career Aspirations** | System requires the employee and manager to formally indicate the employee's readiness for advancement (e.g., 1-5 scale) via a mandatory input field. | Filters the talent pool; employees with low aspiration scores are automatically excluded from succession lists, regardless of high performance. | **Employee/Manager** (Joint Input) |
+| **Phase 2: Automated Finalization Workflow** | | | | |
+| 06 | **Talent Review & Calibration** | System locks all scores (01-05) and routes them to the Calibration Meeting module. It facilitates mandatory side-by-side comparison of scores and evidence across peer groups. | Generates the **Final Locked Potential Rating** (e.g., "High Potential," "Solid Potential") based on collective, finalized manager input. | **HR/Leadership Team** (Finalization) |
+| **Phase 3: Automated Output** | | | | |
+| 07 | **9-Box Grid Placement** | System automatically plots the employee onto the 9-Box Grid using their Final Performance Rating (X-Axis) and the Final Locked Potential Rating (Y-Axis). | **Visualizes** the employee's placement for senior leader review and development planning. | **HRIS/System** (Automation) |
+| 08 | **Development Plan Trigger** | Placement in a key box (e.g., High Potential) automatically generates a customized development plan and sets mandatory follow-up dates. | **Automates Next Steps** and ensures consistency in talent investment. | **HRIS/System** (Automation) |
 
 
 
