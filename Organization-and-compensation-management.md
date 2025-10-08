@@ -246,6 +246,12 @@ The final settlement is calculated automatically after it is created automatical
 
 All the financial dues and obligations are automatically populated by the system and the net amount is calculated. However, to keep control of consistency and integrity, the workflow for the approval of the final settlement can be initiated only when the mandatory checklist activities are completed.
 
+
+Amount due report from different department and their clearance status is clearly visible in final settlement:
+
+<img width="1245" alt="image" src="https://github.com/user-attachments/assets/cac31883-88c9-49d6-a97a-9e401230d608" />
+
+
 ## 7.9 Amount payable 
 Net amount payment is calculated across funds and salary payable.
 
