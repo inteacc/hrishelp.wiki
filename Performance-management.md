@@ -1,3 +1,19 @@
+
+# Performance management cycle
+
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/0f8af7de-dced-4ea9-9129-d8c27726c75b" />
+
+
+
+## Annual priority setting and review process flow
+<img width="798" alt="image" src="https://github.com/user-attachments/assets/69986910-215f-40b1-9a74-f6e488b85867" />
+
+
+## Annual priority setting and Objectives
+
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/5d3c9cfe-6500-4456-a3bb-edf824d9991e" />
+
+
 perfromance
 
 
