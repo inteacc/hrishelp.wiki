@@ -409,7 +409,16 @@ The payment can be integrated with the regular payroll process that automaticall
 
 If the separate payment option is selected in the payroll rule, it will not be included in the payroll calculation, will be ready for payment outside the payroll.
 
+### 9.6 Leave encashment - Allowance Rate
+If you want to process leave encashment with salary, you have to maintain specific Allowance Rate for leave Encashment.
 
+### 9.7 Calc Method
+The calculation method of leave encashment is driven through the following sequence.
+1) If Allowance Rate for Leave Encashment is maintained (with AllowanceCalcOn.LeaveEncasDays), the system automatically picks the calc method defined there for the respective employee category and employee group. 
+
+Note that, you have to create an Allowance for the leave encashment which will be configured to calc on the leave encash days.
+
+2) If the above is not available, then the system picks "Notice Pay Calc Method" from the Payroll rule of the company.
 
 # 20.0 CONFIGURATION AND MASTER DATA
 
