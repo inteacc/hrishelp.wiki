@@ -662,6 +662,10 @@ Create the corresponding "Allowance rate" in the Payroll module.
 
 Now you are all set. The system will start adding the device subsidy according to the employee's respective grade or group as defined automatically. If the employee's grade is changed, the system will automatically start calculating the allowance as per the new grade of the employee, no manual action is needed.
 
+### 21.3.3 Application for level change
+There is an option in self-service, the employees can use to apply change of special allowance, allowance level etc.
+
+
 
 ## 21.4 Manual entry
 In your Inteacc payroll system, most of the allowances are configured to work dynamically without any manual steps. However, as exceptional cases, you may need to use manual way of managing some allowance for which you can use this option.
