@@ -205,8 +205,23 @@ The loan deduction in Payroll has accounting integration. With the click of a bu
 
 <img width="1055" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/80c8cba2-c3e3-47a3-8334-58e02208d7e6">
 
+## 9.0 Repayment of Loan by employee
+Loans repayments are generally made by installments (EMI) which is deducted from salary.
+However, there are cases when the employee may want to pay outside the payroll that can also be managed here in this loan module.
 
-## 9.0 Early settlement
+Here are those scenarios:
+* Unpaid loan instalment(s) i.e. Loan Inst Payment
+* Payment of loan in lump-sub in advance i.e. Early Settlement
+
+In the event of any early payment or future-dated instalment, the payment must be processed through an Early Settlement Transaction under the ‘Loan ES App’. On the other hand, all payments due on or before the end of the current payroll month are to be collected through "Loan Acct Receipts" transaction.
+
+### 9.1 Loan Acct Receipts
+For collection of Current of past due instalments only.
+
+<img width="1245" alt="image" src="https://github.com/user-attachments/assets/fcecc75f-5a01-45d3-aaec-f78090634005" />
+
+
+### 9.2 Early settlement
 Here is the step-by-step process for early settlement:
 
 ### For Payroll advances or company loans
@@ -243,13 +258,14 @@ In case of lump-sum payment, the system will give you option to select the numbe
  
 If there is any early settlement application is processed during the payroll processing cycle, the following rules are applied:
 
-### 9.1 Full payment
+### 9.2.1 Full payment
 All unpaid installments will be included. In case of any salary on-hold existing for the employee, the amount locked in the respective salary will be included in the final settlement amount and the on-hold salary will be flagged as "Recalc required" with a colour code.
 
 When the on-hold salary is recalculated, the installment amount will be removed from salary deduction. Same to the DPS installements.
 
-### 9.2 Partial payment
-If the payment is made after the installment due date, the installment prior to the last payroll end date will remain unchanged and only installments afterwards will be changed according to the new EMI
+### 9.2.2 Partial payment
+If the payment is made after the installment due date, the installment prior to the last payroll end date will remain unchanged and only instalments afterwards will be changed according to the new EMI
+
 
 ## 10.0 Employee transfer and Transfer of loan
 When an employee is transferred from one company to another within the group, corresponding fund membership and loans are also transferred. This transfer of funds and loans happens automatically when the transfer is approved and posted to the employee profile. The following actions are executed:
@@ -258,12 +274,12 @@ When an employee is transferred from one company to another within the group, co
 - Create fund membership for the new company funds
 - Close membership of current funds (move to closing in progress)
 - Close loanAcct of current fund/company
-- Create loanAcct of new fund/company with the remaining principal amount and number of installments outstanding 
+- Create loanAcct of new fund/company with the remaining principal amount and number of instalments outstanding 
 
 
 ## 11.0 LOAN INTEREST AND CALCULATION OF EMI
 
-To calculate the Equated Monthly Installment (EMI) for a loan with a lag between the loan disbursement date and the first installment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
+To calculate the Equated Monthly Instalment (EMI) for a loan with a lag between the loan disbursement date and the first instalment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
 Step-by-Step Calculation
 
     Identify the Key Parameters:
