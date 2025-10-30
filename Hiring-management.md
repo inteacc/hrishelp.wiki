@@ -128,6 +128,17 @@ Different steps of any hiring processes are defined as first step. These hiring 
 
 Check if the process step is an interview/test step where the system will automatically activate necessary options. On the other hand, check if the process is an approval step.
 
+Typical hiring steps are:
+* Job advertisement / announcement
+* Application receiving
+* Application review and short-listing
+* Interview schedule - it can be multiple e.g. written, oral, practical test etc.
+* Selection
+* Job offer
+* Job Appointment
+
+
+
 ### 20.1.2 Assessment Criteria
 Create assessment criteria under different assessment criteria categories.
 
