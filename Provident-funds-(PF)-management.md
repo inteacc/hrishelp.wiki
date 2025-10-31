@@ -160,18 +160,21 @@ The rule is mainly defined in Investment type. Interest rate is defined in each 
 
 The interest or profit is provisioned based on the rule defined. Here is how provision works:
 
+## Provisioning & Settlement Rules
+
 | Logic | Description |
-|--------|-------------|
-| **Filter condition** | `approved = true` and `(investmentEncashed IS NULL or = false)` and `employeeFundProfile.id = :emplFundProfileId` |
+|------|-------------|
+| **Filter condition** | `approved = true` and `(investmentEncashed IS NULL or = false)` and `employeeFundProfile.id = :emplFundProfileId`. |
 | **Start date** | `lastInterestProvisionDate + 1 day` if available; otherwise `effectiveDate`. |
-| **End date** | End date of the fund’s `FinancialPeriod` containing the parameter date, capped by `maturityDate`. |
-| **AIT account resolution** | Performed **once per fund profile** before processing investments:<br>• `AIT_PROVISION` used for provisioning<br>• `AIT_PAYABLE` used for settlement<br>Fetched from `ControlAccountLine` where `controlAcctCategory` matches. |
-| **Provisioning** | Monthly — calls `InteaccFundInvestmentCalcService.provision()` for each month to compute accruals (fixed/variable rate, compounding rules). |
-| **Journal entries — Provision (PROVISIONAL)** | **If `EmployeeFundProfile.investmentIncomeNetOfAit = true`:**<br>• **DR** `AccountIncomeAr` (net)<br>• **CR** `AccountIncome` (net)<br>• **DR/CR** `AIT_PROVISION` (traceability only, zero net effect).<br>**Else (false):**<br>• **DR** `AccountIncomeAr` (gross)<br>• **CR** `AccountIncome` (net). |
-| **Journal entries — Settlement (ACTUAL)** | On maturity/encashment:<br>• **CR** `AccountIncomeAr` (reverse receivable)<br>• **DR** `AccountIncome` (gross income)<br>• **CR** `AIT_PAYABLE` (AIT liability).<br>Investment marked as encashed. |
-| **Principal update** | If compounding applies and `capitalize = true`, update `Investment.principalAmt` by adding accrued interest. |
-| **After processing** | Update `Investment.lastInterestProvisionDate`, `postingDate`, `financialPeriod`, and `financialYear`. |
-| **Optimization** | AIT Provision and Payable accounts are resolved once per `EmployeeFundProfile` at the beginning, not per investment. |
+| **End date (for provision run)** | End date of the fund’s `FinancialPeriod` containing the input date, capped by `maturityDate`. |
+| **AIT account resolution** | Performed **once per fund profile** before processing: `AIT_PROVISION` (for provision) and `AIT_PAYABLE` (for settlement) are fetched from `ControlAccountLine` using `controlAcctCategory`. |
+| **Provisioning frequency** | Monthly iteration; each month uses `InteaccFundInvestmentCalcService.provision()` (Actual/365) with rate-schedule resolution. |
+| **Compounding rule** | If compounding applies, **only the net interest** is added to principal (tax is never capitalized). |
+| **Journal — Provision (when `investmentIncomeNetOfAit = true`)** | All posted as **PROVISIONAL** in `FUND_INVEST_INCOME_DETAIL`:<br>• **DR** `AccountIncomeAr` = **net** (gross − AIT)<br>• **CR** `AccountIncome` = **net**<br>• **DR/CR** `AIT_PROVISION` (same amount) for **traceability** (zero net effect). |
+| **Journal — Provision (when `investmentIncomeNetOfAit = false`)** | All posted as **PROVISIONAL**:<br>• **DR** `AccountIncomeAr` = **gross**<br>• **CR** `AccountIncome` = **net** (gross − AIT)<br>• **CR** `AIT_PROVISION` = **AIT** amount. |
+| **Settlement (final/encashment)** | 1) **Reverse all provisional** entries (Income, AR, AIT Provision) as **ACTUAL** lines (exact opposite amounts).<br>2) Post **actual** only as **ACTUAL** lines:<br>• **DR** `AccountIncomeAr` = **gross**<br>• **CR** `AccountIncome` = **gross**<br>• **CR** `AIT_PAYABLE` = **AIT** amount.<br>Investment is marked **encashed**. |
+| **Financial period/year stamping** | For every posting date, `FinancialPeriod` and `FinancialYear` are resolved via `getFinancialPeriodFromDateFund(fundId, postingDate)` and stored on `Investment`. |
+| **After successful provision** | Update `Investment.lastInterestProvisionDate` to the processed cutoff (period end or maturity). |
 
 
 
