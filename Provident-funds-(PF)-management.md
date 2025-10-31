@@ -155,8 +155,28 @@ Investment has two steps -
 
 When the invest entry (step 1 above) is approved, the corresponding investment account (step 2 above) is created automatically by the system i.e. for end users, it is only one step (1). 
 
+## 6.1 Interest / profit provision
+The rule is mainly defined in Investment type. Interest rate is defined in each of the investments.
+
+The interest or profit is provisioned based on the rule defined. Here is how provision works:
+
+| Logic | Description |
+|--------|-------------|
+| **Filter condition** | `approved = true` and `(investmentEncashed IS NULL or = false)` and `employeeFundProfile.id = :emplFundProfileId` |
+| **Start date** | `lastInterestProvisionDate + 1 day` if available; otherwise `effectiveDate`. Skips investment if both are null. |
+| **End date** | End date of the **fund’s FinancialPeriod** containing the input date (`dateTo`); defaults to input date or today; capped by `maturityDate`. |
+| **Provisioning frequency** | Monthly — each period uses `InteaccFundInvestmentCalcService.provision()` to compute interest according to the investment’s rules (variable/fixed rate, compounding, etc.). |
+| **Financial period/year** | Determined dynamically per posting date using `inteaccMDGAccountsServiceBean.getFinancialPeriodFromDateFund(fundId, postingDate)`. |
+| **Journal entries — Provision** | All entries recorded as **PROVISIONAL** in `FUND_INVEST_INCOME_DETAIL`:<br>• **DR** `AccountIncomeAr` with **gross** interest<br>• If `EmployeeFundProfile.investmentIncomeNetOfAit = true`: <br>&nbsp;&nbsp;&nbsp;– **CR** `AccountIncome` with **gross** interest<br>&nbsp;&nbsp;&nbsp;– **DR** `AccountIncome` with **AIT** amount (reduces income)<br>• Else (`false`): **CR** `AccountIncome` with **net (gross − AIT)** interest<br>*(AIT is not booked as payable at provision time)* |
+| **Journal entries — Settlement** | Will be **ACTUAL** entries at maturity or encashment:<br>• **DR** `AccountIncomeAr` (reversal of receivable)<br>• **CR** `AccountIncome` (gross income)<br>• **CR** `AccountAITPayable` (AIT liability if applicable) |
+| **Principal update** | If compounding applies and `capitalize = true`, updates `Investment.principalAmt` by adding accrued interest. |
+| **After processing** | Updates `Investment.lastInterestProvisionDate` to the processed cutoff date (financial period end or maturity date). Also updates posting date, financial period, and financial year for traceability. |
+
+
+
 ### Investment renewal
 When renewed, the interest rate is updated so that the interest can be calculated accurately with relevant rates for the periods.
+
 
 
 # 7.0 Loan
@@ -256,4 +276,8 @@ Note that, in order to have it functioning, you have to also maintain related co
 
 a) [Control account](https://github.com/inteacc/hrishelp/wiki/Payroll-management#262-control-account) 
 b) [Control account PR](https://github.com/inteacc/hrishelp/wiki/Payroll-management#263-control-account-pr)
+
+## 20.3 Investment type
+As there are several categories of investments, the investment type is built with different attributes related to income type, terms etc. 
+
 
