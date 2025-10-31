@@ -155,26 +155,31 @@ Investment has two steps -
 
 When the invest entry (step 1 above) is approved, the corresponding investment account (step 2 above) is created automatically by the system i.e. for end users, it is only one step (1). 
 
-## 6.1 Interest / profit provision
+## 6.1 Investment types
+
+
+## 6.2 Interest / profit provision
 The rule is mainly defined in Investment type. Interest rate is defined in each of the investments.
 
 The interest or profit is provisioned based on the rule defined. Here is how provision works:
 
-## Provisioning & Settlement Rules
 
-| Logic | Description |
-|------|-------------|
-| **Filter condition** | `approved = true` and `(investmentEncashed IS NULL or = false)` and `employeeFundProfile.id = :emplFundProfileId`. |
-| **Start date** | `lastInterestProvisionDate + 1 day` if available; otherwise `effectiveDate`. |
-| **End date (for provision run)** | End date of the fund’s `FinancialPeriod` containing the input date, capped by `maturityDate`. |
-| **AIT account resolution** | Performed **once per fund profile** before processing: `AIT_PROVISION` (for provision) and `AIT_PAYABLE` (for settlement) are fetched from `ControlAccountLine` using `controlAcctCategory`. |
-| **Provisioning frequency** | Monthly iteration; each month uses `InteaccFundInvestmentCalcService.provision()` (Actual/365) with rate-schedule resolution. |
-| **Compounding rule** | If compounding applies, **only the net interest** is added to principal (tax is never capitalized). |
-| **Journal — Provision (when `investmentIncomeNetOfAit = true`)** | All posted as **PROVISIONAL** in `FUND_INVEST_INCOME_DETAIL`:<br>• **DR** `AccountIncomeAr` = **net** (gross − AIT)<br>• **CR** `AccountIncome` = **net**<br>• **DR/CR** `AIT_PROVISION` (same amount) for **traceability** (zero net effect). |
-| **Journal — Provision (when `investmentIncomeNetOfAit = false`)** | All posted as **PROVISIONAL**:<br>• **DR** `AccountIncomeAr` = **gross**<br>• **CR** `AccountIncome` = **net** (gross − AIT)<br>• **CR** `AIT_PROVISION` = **AIT** amount. |
-| **Settlement (final/encashment)** | 1) **Reverse all provisional** entries (Income, AR, AIT Provision) as **ACTUAL** lines (exact opposite amounts).<br>2) Post **actual** only as **ACTUAL** lines:<br>• **DR** `AccountIncomeAr` = **gross**<br>• **CR** `AccountIncome` = **gross**<br>• **CR** `AIT_PAYABLE` = **AIT** amount.<br>Investment is marked **encashed**. |
-| **Financial period/year stamping** | For every posting date, `FinancialPeriod` and `FinancialYear` are resolved via `getFinancialPeriodFromDateFund(fundId, postingDate)` and stored on `Investment`. |
-| **After successful provision** | Update `Investment.lastInterestProvisionDate` to the processed cutoff (period end or maturity). |
+### Investment Interest — Provision & Settlement Rules
+
+| Topic | Rule |
+|------|------|
+| **Scope** | Only investments with `approved = true` and `investmentEncashed IS NULL or = false`, filtered by `employeeFundProfile.id`. |
+| **Start date** | `lastInterestProvisionDate + 1 day` if present; otherwise `effectiveDate`. |
+| **End date (provision run)** | End date of the fund’s `FinancialPeriod` containing the input date, capped by `maturityDate`. |
+| **AIT rate source** | **InvestmentType** only: use `tdsApplicable` + `aitDeductionPercent`. If not applicable/blank → 0%. |
+| **Journal style selector** | `EmployeeFundProfile.investmentIncomeNetOfAit` controls **net-vs-gross** behavior at provision time only. |
+| **Provisioning** | Monthly loop, Actual/365, using rate ranges (`InvestInterestRate`) → default → header `ratePerYear`. |
+| **Compounding** | If enabled by rule, **only the net interest** is capitalized into principal (AIT is never capitalized). |
+| **Provision — when `investmentIncomeNetOfAit = true`** | **DR** `AccountIncomeAr` = *net*; **CR** `AccountIncome` = *net*; **DR/CR** `AIT_PROVISION` (same amount) for trace/log (zero net effect). |
+| **Provision — when `investmentIncomeNetOfAit = false`** | **DR** `AccountIncomeAr` = *gross*; **CR** `AccountIncome` = *net*; **CR** `AIT_PROVISION` = *tax*. |
+| **Settlement** | 1) **Reverse all PROVISIONAL** entries (AR, Income, AIT Provision) as ACTUAL lines (exact opposite). 2) Post **ACTUAL** only: **DR** `AccountIncomeAr` = *gross*; **CR** `AccountIncome` = *gross*; **CR** `AIT_PAYABLE` = *tax*; mark investment **encashed**. |
+| **GL account sources** | `AccountIncomeAr` / `AccountIncome` from **InvestmentType**. `AIT_PROVISION` and `AIT_PAYABLE` from the fund profile’s **ControlAccount → ControlAccountLine** by `ControlAcctCategory`. |
+| **Stamping** | Every posting date resolves `FinancialPeriod/Year` via `getFinancialPeriodFromDateFund(fundId, postingDate)` and stores it on the Investment; `lastInterestProvisionDate` is advanced accordingly. |
 
 
 
