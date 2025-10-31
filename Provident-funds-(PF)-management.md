@@ -207,7 +207,7 @@ The interest or profit is provisioned based on the rule defined. Here is how pro
 
 ---
 
-## Example Summary — FDR Investment (from your screenshots)
+## Example Summary — FDR Investment
 
 | Attribute | Source | Value | Applied Effect |
 |------------|---------|--------|----------------|
