@@ -163,14 +163,16 @@ The interest or profit is provisioned based on the rule defined. Here is how pro
 | Logic | Description |
 |--------|-------------|
 | **Filter condition** | `approved = true` and `(investmentEncashed IS NULL or = false)` and `employeeFundProfile.id = :emplFundProfileId` |
-| **Start date** | `lastInterestProvisionDate + 1 day` if available; otherwise `effectiveDate`. Skips investment if both are null. |
-| **End date** | End date of the **fund’s FinancialPeriod** containing the input date (`dateTo`); defaults to input date or today; capped by `maturityDate`. |
-| **Provisioning frequency** | Monthly — each period uses `InteaccFundInvestmentCalcService.provision()` to compute interest according to the investment’s rules (variable/fixed rate, compounding, etc.). |
-| **Financial period/year** | Determined dynamically per posting date using `inteaccMDGAccountsServiceBean.getFinancialPeriodFromDateFund(fundId, postingDate)`. |
-| **Journal entries — Provision** | All entries recorded as **PROVISIONAL** in `FUND_INVEST_INCOME_DETAIL`:<br>**If `EmployeeFundProfile.investmentIncomeNetOfAit = true`:**<br>• **DR** `AccountIncomeAr` with **net (gross − AIT)** interest<br>• **CR** `AccountIncome` with **net (gross − AIT)** interest<br>• **DR/CR (same account)** with **AIT amount** (zero net impact, for traceability)<br>**Else (`false`):**<br>• **DR** `AccountIncomeAr` with **gross** interest<br>• **CR** `AccountIncome` with **net (gross − AIT)** interest<br>*(AIT is not booked as payable at provision time)* |
-| **Journal entries — Settlement** | Will be **ACTUAL** entries at maturity or encashment:<br>• **DR** `AccountIncomeAr` (reversal of receivable)<br>• **CR** `AccountIncome` (gross income)<br>• **CR** `AccountAITPayable` (AIT liability if applicable) |
-| **Principal update** | If compounding applies and `capitalize = true`, updates `Investment.principalAmt` by adding accrued interest. |
-| **After processing** | Updates `Investment.lastInterestProvisionDate` to the processed cutoff date (financial period end or maturity date). Also updates posting date, financial period, and financial year for traceability. |
+| **Start date** | `lastInterestProvisionDate + 1 day` if available; otherwise `effectiveDate`. |
+| **End date** | End date of the fund’s `FinancialPeriod` containing the parameter date, capped by `maturityDate`. |
+| **AIT account resolution** | Performed **once per fund profile** before processing investments:<br>• `AIT_PROVISION` used for provisioning<br>• `AIT_PAYABLE` used for settlement<br>Fetched from `ControlAccountLine` where `controlAcctCategory` matches. |
+| **Provisioning** | Monthly — calls `InteaccFundInvestmentCalcService.provision()` for each month to compute accruals (fixed/variable rate, compounding rules). |
+| **Journal entries — Provision (PROVISIONAL)** | **If `EmployeeFundProfile.investmentIncomeNetOfAit = true`:**<br>• **DR** `AccountIncomeAr` (net)<br>• **CR** `AccountIncome` (net)<br>• **DR/CR** `AIT_PROVISION` (traceability only, zero net effect).<br>**Else (false):**<br>• **DR** `AccountIncomeAr` (gross)<br>• **CR** `AccountIncome` (net). |
+| **Journal entries — Settlement (ACTUAL)** | On maturity/encashment:<br>• **CR** `AccountIncomeAr` (reverse receivable)<br>• **DR** `AccountIncome` (gross income)<br>• **CR** `AIT_PAYABLE` (AIT liability).<br>Investment marked as encashed. |
+| **Principal update** | If compounding applies and `capitalize = true`, update `Investment.principalAmt` by adding accrued interest. |
+| **After processing** | Update `Investment.lastInterestProvisionDate`, `postingDate`, `financialPeriod`, and `financialYear`. |
+| **Optimization** | AIT Provision and Payable accounts are resolved once per `EmployeeFundProfile` at the beginning, not per investment. |
+
 
 
 
