@@ -183,6 +183,53 @@ The interest or profit is provisioned based on the rule defined. Here is how pro
 
 
 
+## Interest & AIT Rules by Configuration Level
+
+| Level | Configuration Source | Key Fields / Controls | Purpose / Effect | Scope of Influence |
+|--------|----------------------|------------------------|------------------|--------------------|
+| **Fund Profile** (`EmployeeFundProfile`) | *Entity: `hmd_EmployeeFundProfile`* | - `investmentIncomeNetOfAit` (Boolean)<br>– `controlAccount` → `ControlAccountLine` with:<br> • `AIT_PROVISION`<br> • `AIT_PAYABLE` | - Defines whether **interest provisioning** is recorded **net of AIT** (true) or **gross** (false).<br>- Provides AIT-related GL accounts:<br> • `AIT_PROVISION` used during *provision* posting.<br> • `AIT_PAYABLE` used during *settlement* posting. | Governs **journal posting behavior** — determines how AIT is booked in provision/settlement. |
+| **Investment Type** (`InvestmentType`) | *Entity: `fund_InvestmentType`* | - `provisionFrequency` (`Monthly`, `Quarterly`, `Yearly`)<br>– `investIncomeCategory` (`Fixed`, `Variable rate`, `Market linked`, `Zero coupon`)<br>– `tdsApplicable` (Boolean)<br>– `aitDeductionPercent` (Decimal %)<br>– `accountIncomeAr`, `accountIncome`, `accountExpAndCharge` | - Defines how interest is **calculated** and **posted**:<br> • Determines how often to accrue (`Monthly`, `Quarterly`, etc.).<br> • Decides method (e.g. skip provision if `Market linked`).<br> • Defines AIT % rate applied to gross interest (when `tdsApplicable = true`).<br> • Provides **posting accounts** for interest AR and income. | Governs **interest computation frequency**, **AIT % rate**, and **posting accounts** for all investments of that type. |
+| **Investment** (`Investment`) | *Entity: `fund_Investment`* | - `principalAmt`<br>– `effectiveDate`<br>– `maturityDate`<br>– `ratePerYear`<br>– `investInterestRate` (child list with effective ranges)<br>– `lastInterestProvisionDate` | - Holds the **actual principal** and **interest rate schedule** used for computation.<br> • Monthly interest = *Principal × (Rate% ÷ 100) × (Days ÷ 365)*.<br> • Rate resolved from: (1) matching range in `InvestInterestRate`, (2) default rate, else (3) `ratePerYear`.<br>- Tracks last provision date to continue accrual sequentially.<br>- Provides actual *status flags* (`approved`, `investmentEncashed`). | Governs **when** and **how much** interest is calculated and prevents double-provisioning for already accrued periods. |
+
+---
+
+## Combined Interest & AIT Calculation Logic
+
+| Step | Logic | Data Source |
+|------|--------|--------------|
+| 1️⃣ **Determine Applicable Rate** | If an `InvestInterestRate` range matches the month, use that; otherwise, fall back to `ratePerYear`. | Investment-level rate ranges |
+| 2️⃣ **Compute Monthly Gross Interest** | `Gross = Principal × (AnnualRate% / 100) × (DaysInMonth / 365)` | Investment principal + rate |
+| 3️⃣ **Compute AIT Amount** | If `tdsApplicable = true` and `aitDeductionPercent > 0`, then `AIT = Gross × (AIT% / 100)`. | InvestmentType |
+| 4️⃣ **Compute Net Interest** | `Net = Gross − AIT` | Derived from InvestmentType |
+| 5️⃣ **Journal Rule (Fund Profile)** | If `investmentIncomeNetOfAit = true`: post AR/Income = net, plus DR/CR pair for AIT provision (zero net).<br>If `false`: post AR gross, Income net, CR AIT provision = tax. | EmployeeFundProfile |
+| 6️⃣ **Compounding Rule** | If compounding applies, **add only net** interest (no AIT) to principal. | InvestmentType (future extension) |
+| 7️⃣ **Settlement Rule** | Reverse all provisional entries and post actuals: DR AR gross, CR Income gross, CR AIT Payable tax. | All levels combined |
+
+---
+
+## Example Summary — FDR Investment (from your screenshots)
+
+| Attribute | Source | Value | Applied Effect |
+|------------|---------|--------|----------------|
+| **Principal Amt** | Investment | 5,000,000.00 | Base for interest calculation |
+| **Interest Rate** | InvestmentType (FDR, Fixed) | 6.50% | Applied to principal |
+| **AIT Applicable** | InvestmentType | Yes | Enables 10% deduction |
+| **AIT Deduction %** | InvestmentType | 10.00% | Used in tax calculation |
+| **Net of AIT** | Fund Profile (PF Provident Fund) | False | Post AR = gross, Income = net, CR AIT Provision |
+| **Provision Frequency** | InvestmentType | Monthly | Accrues monthly (Actual/365) |
+| **Interest for 31-day month** | Derived | 27,602.74 | Matches periods 1,2,4 |
+| **Interest for 30-day month** | Derived | 26,712.33 | Matches periods 3,5 |
+| **AIT Amount (expected)** | Derived | 2,760.27 or 2,671.23 | 10% of monthly interest |
+
+---
+
+✅ **Summary**
+- **InvestmentType** drives the *rate*, *frequency*, and *AIT %*.
+- **Investment** provides *principal, dates, and dynamic rate ranges*.
+- **Fund Profile** controls *posting behavior* (net/gross) and *AIT-related accounts*.
+- The system ensures monthly provision consistency (Actual/365) and proper AIT handling across provisioning and settlement.
+
+
 
 ### Investment renewal
 When renewed, the interest rate is updated so that the interest can be calculated accurately with relevant rates for the periods.
