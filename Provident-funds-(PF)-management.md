@@ -157,6 +157,39 @@ When the invest entry (step 1 above) is approved, the corresponding investment a
 
 ## 6.1 Investment types
 
+<img width="1260" alt="image" src="https://github.com/user-attachments/assets/1e13cf91-d1ab-48ff-935c-096f359dfdd3" />
+
+1. Basic Identification & Category Table
+
+| Field Name | Value/Options | Explanation |
+| :--- | :--- | :--- |
+| **Name** | `FDR` (Editable) | The common or display name for this investment product type. |
+| **Investment Category** | `Bsp`, **`Fdr`** (Selected), `Bond` | Classifies the investment type. `FDR` is selected. |
+| **Investment Income Category** | **`Fixed`** (Selected), `Variable rate`, `Market linked`, `Zero coupon` | Defines how the income/return is calculated. `Fixed` means the interest rate is set and does not change. |
+| **Fixed Tenure** | (Checked) | Indicates the investment has a set maturity period (e.g., 6 months, 1 year, 5 years). |
+
+2. Provision & Income Frequency Table
+| Field Name | Value/Options | Explanation |
+| :--- | :--- | :--- |
+| **Provision Frequency** | `None`, `Monthly`, `Quarterly`, `Yearly` | How often the accrued income (interest) is calculated and recorded in the accounts (provisioned). |
+
+3. Tax and Deduction Table
+| Field Name | Value/Options | Explanation |
+| :--- | :--- | :--- |
+| **Tds applicable** | (Checked) | **TDS (Tax Deducted at Source)** means the system must account for withholding tax on the investment income. |
+| **Withhold tax** | **`Income tax at source`** | Specifies the type of withholding tax to be applied. |
+| **AIT Deduction Percent** | **`10.00`** (Editable) | The percentage rate for the **Advance Income Tax (AIT)** or withholding tax that will be deducted from the income (10%). |
+
+4. Accounting Integration (GL Codes) Table
+
+| Field Name | GL Account Selected | GL Account Number | Explanation |
+| :--- | :--- | :--- |
+| **Account** | `Investment - FDR` | `3050` | The GL account used to record the **principal balance** of the investment (an asset account). |
+| **Account income** | `Interest income from investment` | `4050` | The GL account used to record the **recognized income/interest** earned on the investment (a revenue account). |
+| **Account exp and charge** | `Bank fees and charges` | `6650` | The GL account used to record any **expenses or fees** associated with the investment (an expense account). |
+| **Account income ar** | `Interest income receivable` | `3060` | The GL account used to record **accrued income** that has been earned but not yet received (an asset/receivable account). |
+
+
 
 ## 6.2 Interest / profit provision
 The rule is mainly defined in Investment type. Interest rate is defined in each of the investments.
