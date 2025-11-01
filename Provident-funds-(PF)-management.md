@@ -319,8 +319,10 @@ Menu: Provident fund > Accounts > Chart of account
 <img width="1089" alt="image" src="https://github.com/user-attachments/assets/c0d73874-87f0-4aa9-84c8-01262910bcf0" />
 
 Create Chart of account
+After you have created list of Accounts (GL Accounts), you can build the chart of account for the Provident fund by selecting the related Accounts and add.
 
-<img width="1088" alt="image" src="https://github.com/user-attachments/assets/0f5a0d1f-0274-4a33-966e-dcaa11f3c357" />
+<img width="1037" height="706" alt="image" src="https://github.com/user-attachments/assets/453a59b6-95b9-499d-9adb-dc8c822ccad9" />
+
 
 ## 20.2 Control account
 Menu: Master data > Accounts > Control account
