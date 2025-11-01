@@ -157,7 +157,8 @@ When the invest entry (step 1 above) is approved, the corresponding investment a
 
 ## 6.1 Investment types
 
-<img width="1260" alt="image" src="https://github.com/user-attachments/assets/1e13cf91-d1ab-48ff-935c-096f359dfdd3" />
+<img width="1261" alt="image" src="https://github.com/user-attachments/assets/d2667d53-74e5-4861-9a5e-517d379d1704" />
+
 
 ### 1. Basic Identification & Category Table
 
