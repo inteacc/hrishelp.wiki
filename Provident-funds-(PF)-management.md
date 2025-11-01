@@ -169,11 +169,13 @@ When the invest entry (step 1 above) is approved, the corresponding investment a
 | **Fixed Tenure** | (Checked) | Indicates the investment has a set maturity period (e.g., 6 months, 1 year, 5 years). |
 
 2. Provision & Income Frequency Table
+
 | Field Name | Value/Options | Explanation |
 | :--- | :--- | :--- |
 | **Provision Frequency** | `None`, `Monthly`, `Quarterly`, `Yearly` | How often the accrued income (interest) is calculated and recorded in the accounts (provisioned). |
 
 3. Tax and Deduction Table
+
 | Field Name | Value/Options | Explanation |
 | :--- | :--- | :--- |
 | **Tds applicable** | (Checked) | **TDS (Tax Deducted at Source)** means the system must account for withholding tax on the investment income. |
