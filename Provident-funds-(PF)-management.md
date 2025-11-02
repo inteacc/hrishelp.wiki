@@ -99,6 +99,13 @@ When the membership needs to be resumed to be active, somply select the on-hold 
 
 <img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
 
+## 2.5 Member Account Opening Balance
+
+Process overview:
+
+<img width="1123" alt="image" src="https://github.com/user-attachments/assets/a9f785fd-0179-4613-97f4-93291a7ecdc5" />
+
+
 
 # 3.0 Fund rule
 
