@@ -162,13 +162,10 @@ Investment has two steps -
 
 When the invest entry (step 1 above) is approved, the corresponding investment account (step 2 above) is created automatically by the system i.e. for end users, it is only one step (1). 
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/78aafdce-4d1b-4ef5-bfda-c06d883de33a" />
+<img width="1147" alt="image" src="https://github.com/user-attachments/assets/c2ca79ef-2ace-498e-aab4-46f015aa111e" />
 
 
 ## 6.1 Investment types
-
-<img width="1147" alt="image" src="https://github.com/user-attachments/assets/c2ca79ef-2ace-498e-aab4-46f015aa111e" />
-
 
 
 ### 1. Basic Identification & Category Table
