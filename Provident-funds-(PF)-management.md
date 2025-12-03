@@ -279,6 +279,21 @@ The interest or profit is provisioned based on the rule defined. Here is how pro
 ### Investment renewal
 When renewed, the interest rate is updated so that the interest can be calculated accurately with relevant rates for the periods.
 
+## 6.3 Interim interest or dividend receipts
+
+
+<img width="1252" alt="image" src="https://github.com/user-attachments/assets/694825b1-2390-4d43-92a3-3f21df643b62" />
+
+
+When approved, the following accounting entries are posted automatically:
+
+1) Previously booked investment income provision is reversed
+
+<img width="1258" alt="image" src="https://github.com/user-attachments/assets/e3571bda-c383-4e07-8bbb-60ad7cf9a6ad" />
+
+2) Income is credited with the amount received
+
+<img width="1235" alt="image" src="https://github.com/user-attachments/assets/4cc1ff54-ea4d-43bf-a583-df336cb09615" />
 
 
 # 7.0 Loan
