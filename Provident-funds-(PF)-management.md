@@ -74,7 +74,15 @@ The members can optionally withdraw their own membership. This is permanent, can
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
 
-After the membership withdrawal (partial or full) is approved, accounts payable will be created automatically and let accounts department process the payments. 
+After the membership withdrawal (partial or full) is approved, Final settlement will be generated automatically and let accounts department process the payments. 
+
+
+### 2.3.3 Loan account when membership withdrawn
+When the membership withdraw or separation is approved the member's related PF loan accounts are also updated with the following status:
+1) The principal loan amount balance is taken into final settlement account
+2) The loan account(s) status is changed to "Fully paid and closed".
+
+<img width="916" alt="image" src="https://github.com/user-attachments/assets/e049afd2-d279-4c3a-b13e-4803e2175179" />
 
 
 ## 2.4 Membership on hold or un-hold
