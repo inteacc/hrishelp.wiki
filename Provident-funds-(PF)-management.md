@@ -322,16 +322,45 @@ The accounts payable module makes bridge between different transactions and paym
 
 # 9.0 Financial Accounts
 
-## 9.2 Profit distribution
+## 9.1 Profit distribution
 
-<img width="1764" alt="image" src="https://github.com/user-attachments/assets/9fb95e01-b364-45f9-b5d8-921f4893de6b">
+The Provident fund generally distributes profit earned during the year to the members. 
+
+The profit distribution process is simple and straight-forward. 
+1) Create a new Profit distribution and update the % of profit to be distributed.
+2) From the list screen (as below), run the calculation which will calculate distribution of profit for individual members.
+
+### 9.1.1 Create Profit dist
+
+Just update the profit distribution %:
+
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/17728eb5-4afa-44ca-87ee-2412c1677cf0" />
+
+Then from list screen calculate:
+
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/ed1360a7-faa1-437c-a9b0-fb8204e65264" />
+
+
+### 9.1.2 Display members profit distribution
+
+Path: Provident fund > Membership > Fund profit dist mem
+
+Select the profit Distribution, members list of profit distribution will be displayed automatically.
+
+<img width="1261" alt="image" src="https://github.com/user-attachments/assets/1808fbca-699a-4a9d-ad7e-6d44a50cfec8" />
+
+
+### 9.1.3 Calculation methodology
+
+
+
 
 The fund balance be considered either a) independent of loan and b) net of loan amount for profit distribution. Check the appropriate option in fund rules as indicated below.
 
 <img width="1740" alt="image" src="https://github.com/user-attachments/assets/8aa00d33-5555-46ee-989b-17920cc12e8f" />
 
 
-# 9.1 Bank-cash transactions
+# 10.0 Bank-cash transactions
 
 Bank or cash transactions can be processed to deal with - 
 
