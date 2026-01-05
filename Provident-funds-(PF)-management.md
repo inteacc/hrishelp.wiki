@@ -350,7 +350,113 @@ Select the profit Distribution, members list of profit distribution will be disp
 <img width="1261" alt="image" src="https://github.com/user-attachments/assets/1808fbca-699a-4a9d-ad7e-6d44a50cfec8" />
 
 
-### 9.1.3 Calculation methodology
+### 9.1.3 Profit distribution - Calculation methodology
+
+Definition
+
+<html><head></head><body>
+Term | Meaning
+-- | --
+Financial Year (FY) | Accounting year for profit calculation
+Period-To | End date up to which profit is distributed
+Employee Contribution | Member’s own deposit balance
+Employer Contribution | Company’s contribution balance
+Weighted Fund Amount | Amount × days / 365
+Profit % | Approved distribution percentage
+CY Profit | Profit allocated in current FY (YTD)
+Opening Balance | Balance carried from previous FY
+
+</body></html>
+
+Data Source
+2. Data Sources
+
+The following tables/entities are used:
+
+Member Account Detail
+(transaction history: contributions, withdrawals, loan transactions)
+
+Fund Profit Distribution Header
+(financial year, period-to, approved profit percentage)
+
+Fund Profit Distribution Member
+(calculated result per employee)
+
+Key transaction values read:
+
+transaction date
+
+payroll data type
+
+debit amount
+
+credit amount
+
+Employee and employer balances are tracked separately.
+
+
+3. Net Transaction Amount
+
+For each transaction:
+net = credit − debit
+
+
+4. Classification of Transactions
+Employee side examples
+
+opening balance employee
+
+employee contribution
+
+employee partial withdrawal
+
+employee share of final settlement
+
+loan transactions impacting PF balance
+
+Employer side examples
+
+opening balance employer
+
+employer contribution
+
+employer partial withdrawal
+
+Employee and employer sides are not mixed.
+
+
+5. Calculation Period
+
+Profit is calculated from:
+
+financial year start date → period-to end date
+
+
+6. Weighted Fund Amount
+
+Weighted fund measures how long the money stayed invested.
+
+For each amount movement:
+
+days = (period-to date − transaction date) + 1
+weighted amount = amount × days / 365
+
+
+Total weighted amount per side:
+weighted employee = Σ(amount × days / 365)
+weighted employer = Σ(amount × days / 365)
+
+
+Withdrawals create negative weighted impact.
+
+7. Basis of Profit Distribution
+
+Profit is not based on closing balance.
+
+Profit is based on weighted fund amount.
+
+profit employee = weighted employee × profit %
+profit employer = weighted employer × profit %
 
 
 
