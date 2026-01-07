@@ -420,6 +420,7 @@ Note that, you have to create an Allowance for the leave encashment which will b
 
 2) If the above is not available, then the system picks "Notice Pay Calc Method" from the Payroll rule of the company.
 
+
 # 20.0 CONFIGURATION AND MASTER DATA
 
 ## 20.1 Payroll is calculated through four different routes:
