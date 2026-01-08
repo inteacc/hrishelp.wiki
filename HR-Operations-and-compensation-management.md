@@ -239,7 +239,11 @@ In final settlement, a number of different account is taken into consideration w
 * Gratuity fund balance
 * DPS fund balance (if any)
 
-### Final settlement
+### 7.8.1 Final settlement process-flow overview across HCM system
+
+
+
+### 7.8.2 Final settlement
 The final settlement is calculated automatically after it is created automatically at the moment of approval of the employee separation. 
 
 <img width="1424" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/8a5bec34-f3dc-4ee7-a7d7-54da9e05a963">
