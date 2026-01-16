@@ -295,6 +295,12 @@ a) Creating a new Loan Type under the same "loan type name" with a different rat
 
 b) Change the interest rate without creating a new loan type. This gives an option to apply changes in interest rate to even existing loan accounts. Therefore, EMI is recalculated from the current month's effective date.
 
+Path: Loan Management > Loan Type Int Rates
+
+<img width="1270" alt="image" src="https://github.com/user-attachments/assets/13b17b6f-321e-4097-9677-6930306aac85" />
+
+Detail screen to create new loan rate:
+
 <img width="1270" alt="image" src="https://github.com/user-attachments/assets/c82f1493-6dd3-40f6-b258-89bc9f51d9b3" />
 
 
