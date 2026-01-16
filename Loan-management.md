@@ -282,7 +282,13 @@ When an employee is transferred from one company to another within the group, co
 ### 11.1 Loan Interest
 Loan can be defined as interest bearing or non-interest bearing. Interest rate is defined in "Loan Type". When loan account is created after disbursement of loan, the EMI is calculated based on the interest rate defined and installment payment schedule is established. 
 
-### 11.2 Change in interest rate
+### 11.2 Loan interest rate and approval
+When a Loan type is approved (by finance in general), the interest rate of loan type in upper side of the screen is used to update interest rate table in the bottom of the screen as follows:
+
+<img width="1447" alt="image" src="https://github.com/user-attachments/assets/6d524686-b2c2-4e5a-9fe7-fc79115cdcd4" />
+
+
+### 11.3 Change in interest rate
 Interest rate can be changed in this system. There are two different ways this can be managed:
 
 a) Creating a new Loan Type under the same "loan type name" with a different rate of interest and manage the effective dates to automatically disappear from selection after the effective date. This helps all existing loan accounts remained at the old rate while new applications are applied in the new rate.
@@ -292,7 +298,7 @@ b) Change the interest rate without creating a new loan type. This gives an opti
 <img width="1270" alt="image" src="https://github.com/user-attachments/assets/c82f1493-6dd3-40f6-b258-89bc9f51d9b3" />
 
 
-### 11.3 Automatic application of new rates
+### 11.4 Automatic application of new rates
 In order to apply the new rate to any new application (including in the process) as well as applying the new interest rate to existing loan accounts, if applicable, there is an option in Quartz scheduler in order to schedule the background job.
 
 <img width="1018" alt="image" src="https://github.com/user-attachments/assets/39d8ff02-a830-4093-9a9d-71c53111b3f9" />
@@ -304,7 +310,7 @@ After this job run, the main field of interest rate in Loan Type screen will be 
 And the table of interest rates within Loan Type will also show the rates created.
 
 
-### 11.4 Interest calculation method
+### 11.5 Interest calculation method
 
 To calculate the Equated Monthly Instalment (EMI) for a loan with a lag between the loan disbursement date and the first instalment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
 Step-by-Step Calculation
