@@ -289,7 +289,8 @@ a) Creating a new Loan Type under the same "loan type name" with a different rat
 
 b) Change the interest rate without creating a new loan type. This gives an option to apply changes in interest rate to even existing loan accounts. Therefore, EMI is recalculated from the current month's effective date.
 
-<img width="1265" alt="image" src="https://github.com/user-attachments/assets/0c33e295-48de-46a3-acfb-bc6f5cb811b5" />
+<img width="1270" alt="image" src="https://github.com/user-attachments/assets/c82f1493-6dd3-40f6-b258-89bc9f51d9b3" />
+
 
 ### 11.3 Automatic application of new rates
 In order to apply the new rate to any new application (including in the process) as well as applying the new interest rate to existing loan accounts, if applicable, there is an option in Quartz scheduler in order to schedule the background job.
