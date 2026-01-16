@@ -309,8 +309,11 @@ After this job run, the main field of interest rate in Loan Type screen will be 
 
 And the table of interest rates within Loan Type will also show the rates created.
 
+### 11.5 Recalculated loan installment schedule
+After the loan interest rate is processed/posted, the respective loan account shows the updated installment amounts in respective loan account schedule.
+ 
 
-### 11.5 Interest calculation method
+### 11.6 Interest calculation method
 
 To calculate the Equated Monthly Instalment (EMI) for a loan with a lag between the loan disbursement date and the first instalment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
 Step-by-Step Calculation
