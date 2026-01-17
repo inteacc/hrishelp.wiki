@@ -1,14 +1,14 @@
 Release notes
 
 
-# Release 25.1.17
+# Release 26.1.17
 
 | # | Module | Type (Feature / Bug Fix / Enhancement / Tech) | Title | Summary (1–2 lines) | Breaking Change (Yes/No) | How to Update Data | Notes |
 |---:|---|---|---|---|---|---|---|
 | 1 | Loan | Feature | Change of loan interest | Allows updating loan interest rate for active loans with automatic recalculation of remaining installments. | No | N/A | Applies only to unpaid installments |
 
 
-# Release 25.1.16
+# Release 26.1.16
 
 | # | Module | Type (Feature / Bug Fix / Enhancement / Tech) | Title | Summary (1–2 lines) | Breaking Change (Yes/No) | How to Update Data | Notes |
 |---:|---|---|---|---|---|---|---|
