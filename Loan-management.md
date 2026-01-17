@@ -14,7 +14,7 @@ Each loan may optionally have criteria for entitlements which is also user-defin
 <img width="1443" alt="image" src="https://github.com/user-attachments/assets/7193ae7f-3853-4142-90db-c9c7956d99c9" />
 
 
-## 1.1 Criteria
+## 1.1 Loan Type fields (Attributes)
 There are the following built-in criteria that user can consider while configuring the loan type criteria:
 
 ### Loan Type Configuration Field Documentation
@@ -58,7 +58,7 @@ Additional options in Loan Type for configuration:
 
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/a34a47c7-9c17-4102-a75b-b1500341fc89" />
 
-## 1.2 List of options that can be used as rule:
+## 1.2 Criteria and rules:
 
 | No. | Loan Criteria Name                     | Value | Description |
 |-----|----------------------------------------|--------|-------------|
