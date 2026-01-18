@@ -1,5 +1,12 @@
 Release notes
 
+# Release 26.1.18
+
+The top panel of the main view has been enhanced:
+<img width="544" alt="image" src="https://github.com/user-attachments/assets/c981bb64-0b66-4acf-9cfe-5daac1bc3aa5" />
+
+<img width="274" alt="image" src="https://github.com/user-attachments/assets/8f46b49a-5a81-4e19-8425-c1c1559556cd" />
+
 
 # Release 26.1.17
 
