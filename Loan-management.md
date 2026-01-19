@@ -332,92 +332,148 @@ After the loan interest rate is processed/posted, the respective loan account sh
 
 ## 11.6 Interest calculation method
 
-To calculate the Equated Monthly Instalment (EMI) for a loan with a lag between the loan disbursement date and the first instalment due date, you need to consider the interest that accrues during the lag period. Here is the step-by-step process to calculate the EMI:
-Step-by-Step Calculation
+# Loan Interest Calculation – Application Logic
 
-    Identify the Key Parameters:
-        Loan Amount (P): 100,000
-        Annual Interest Rate (R) (example: 10% per annum)
-        Number of Installments (N): 24
-        Disbursement Date: 21 April
-        First Installment Date: 1 June
+This application calculates loan interest using a **daily basis simple interest method**.  
+The same logic is applied consistently for:
 
-    Calculate the Monthly Interest Rate:
-        Monthly Interest Rate (r) = Annual Interest Rate (R) / 12
+- Regular loan instalment interest
+- Additional interest for overdue instalments
 
-    Calculate the Interest for the Lag Period:
-        Lag Period (in days): Number of days from 21 April to 1 June.
-        Accrued Interest = Principal * Daily Interest Rate * Number of Lag Days
-        Daily Interest Rate = Annual Interest Rate / 365
+---
 
-    Adjust the Principal:
-        Effective Principal for EMI Calculation = Principal + Accrued Interest
+## 1. Interest Calculation Method
 
-    Calculate the EMI:
-        Use the standard EMI formula with the adjusted principal:
-        EMI=P⋅r⋅(1+r)N(1+r)N−1
-        EMI=(1+r)N−1P⋅r⋅(1+r)N​
-        Where PP is the adjusted principal, rr is the monthly interest rate, and NN is the number of installments.
-
-<img width="543" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/081df448-e062-4c3c-be00-815c9970bff0">
+The system uses **simple daily interest**, calculated as:
 
 
-Calculation Example
-
-Let's assume an annual interest rate of 10% for this example:
-
-    Monthly Interest Rate:
-    r=10%12=0.1012=0.00833
-    r=1210%​=120.10​=0.00833
-
-    Lag Period:
-        Disbursement Date: 21 April
-        First Installment Date: 1 June
-        Lag Days: From 21 April to 1 May (10 days) + From 1 May to 1 June (31 days) = 41 days
-
-    Accrued Interest for Lag Period:
-        Daily Interest Rate = 10%365=0.10365=0.0002739736510%​=3650.10​=0.00027397
-        Accrued Interest = 100,000×0.00027397×41=100,000×0.0112327=1,123.27100,000×0.00027397×41=100,000×0.0112327=1,123.27
-
-<img width="417" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/005da7b3-a2f0-41c2-8608-83846bbba2e2">
-
-    Effective Principal for EMI Calculation:
-    Peffective=100,000+1,123.27=101,123.27
-    Peffective​=100,000+1,123.27=101,123.27
-
-    EMI Calculation:
-    EMI=101,123.27×0.00833×(1+0.00833)24(1+0.00833)24−1
-    EMI=(1+0.00833)24−1101,123.27×0.00833×(1+0.00833)24​
-
-    Using the formula:
-    EMI=101,123.27×0.00833×(1.00833)24(1.00833)24−1
-    EMI=(1.00833)24−1101,123.27×0.00833×(1.00833)24​
-
-<img width="548" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/7ce05229-77b7-40de-b1cb-ea890923544f">
+Interest = Principal × (Annual Interest Rate / 100) × (Number of Days / 365)
 
 
-    This calculation can be done using a financial calculator or spreadsheet software like Excel. For the sake of simplicity, let's break it down into steps:
+### Key Characteristics
+- Interest is calculated **per day**
+- A **365-day year** is used
+- Interest is **simple**, not compounded
+- Amount is rounded to **2 decimal places**
+- Interest is calculated **only for the actual number of days**
 
-        Calculate (1+r)N(1+r)N:
-        (1.00833)24≈1.219
-        (1.00833)24≈1.219
+---
 
-        Calculate the numerator:
-        101,123.27×0.00833×1.219≈1,027.13
-        101,123.27×0.00833×1.219≈1,027.13
+## 2. Regular Loan Instalment Interest
 
-        Calculate the denominator:
-        1.219−1≈0.219
-        1.219−1≈0.219
+### How it works
+For each loan instalment, interest is calculated based on:
+- Outstanding principal amount
+- Applicable annual interest rate
+- Number of days in the instalment period
 
-        Finally, the EMI:
-        EMI=1,027.130.219≈4,692.30
-        EMI=0.2191,027.13​≈4,692.30
+### Example
 
-So, the EMI for the loan amount of 100,000 with the given lag period and terms would be approximately 4,692.30.
-Final Note
+| Item | Value |
+|------|------:|
+| Principal Amount | 100,000 |
+| Annual Interest Rate | 12% |
+| Instalment Period | 30 days |
 
-For precise and accurate calculation, especially considering compounding interest and exact days, it is recommended to use financial software or a detailed spreadsheet model. This example simplifies some of the computations for clarity.
+**Calculation:**
+
+
+Interest = 100,000 × 12% × (30 / 365)
+= 986.30
+
+
+---
+
+## 3. Additional Interest for Overdue Instalments
+
+When a loan instalment is **paid after its due date**, the system calculates **additional interest** for the overdue period using the **same daily interest method**.
+
+### When overdue interest applies
+- Payment date is **after** the due date
+- Principal amount is greater than zero
+- Interest rate is greater than zero
+
+If the instalment is paid **on or before** the due date, **no overdue interest is charged**.
+
+---
+
+### Overdue Interest Calculation Logic
+
+
+
+Overdue Days = Payment Date − Due Date
+Additional Interest =
+Overdue Principal × (Annual Interest Rate / 100) × (Overdue Days / 365)
+
+
+> Interest starts accruing **from the day after the due date** up to the payment date.
+
+---
+
+### Overdue Interest Example
+
+| Item | Value |
+|------|------:|
+| Overdue Principal | 50,000 |
+| Annual Interest Rate | 12% |
+| Due Date | 10 January |
+| Payment Date | 20 January |
+| Overdue Days | 10 days |
+
+**Calculation:**
+
+
+
+Additional Interest =
+50,000 × 12% × (10 / 365)
+= 164.38
+
+
+
+---
+
+## 4. Special Conditions & Safeguards
+
+The system returns **zero interest** when:
+
+- Due date is not available
+- Payment date is not available
+- Payment is made on or before the due date
+- Principal amount ≤ 0
+- Interest rate ≤ 0
+
+This ensures:
+- No incorrect interest accrual
+- No runtime errors
+- Financial accuracy and audit safety
+
+---
+
+## 5. Consistency Across Loan Module
+
+- Same daily interest logic used everywhere
+- Same day-count convention
+- Same rounding rules
+- Same handling of null or invalid data
+
+This guarantees **consistent and predictable loan calculations** across:
+- Instalments
+- Overdue penalties
+- Rescheduled loans
+- Loan closures
+
+---
+
+## Summary
+
+- Daily simple interest
+- 365-day basis
+- Interest charged only for actual days
+- Overdue interest applies only after due date
+- Null-safe and audit-friendly
+
+
+
 
 # 12.0 Workflow
 Workflow is optional implementation. When implemented, you may choose one of 3 different options:
