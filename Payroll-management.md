@@ -464,7 +464,7 @@ When the default payment method is selected at the Allowance level, maintain thi
 
 ### 20.2.4 Employee - allowance - payment method map
 
-From payroll
+From payroll menu 
 This option is used only for exceptions to the Allowance-Payment method map.
 
 <img width="1161" alt="image" src="https://github.com/user-attachments/assets/92c24f70-75af-4288-a997-f3250e59a7d6" />
