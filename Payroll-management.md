@@ -467,7 +467,11 @@ When the default payment method is selected at the Allowance level, maintain thi
 From payroll
 This option is used only for exceptions to the Allowance-Payment method map.
 
-<img width="1724" alt="image" src="https://github.com/user-attachments/assets/da4826a2-20b2-4fa7-81d7-51126361aec2">
+<img width="1161" alt="image" src="https://github.com/user-attachments/assets/92c24f70-75af-4288-a997-f3250e59a7d6" />
+
+In case you need to make exception in full for all allowances, you may select the checkbox to apply this exception to all allowances/deduction. This check selection will enable you to create the exception for all allowances/deductions automatically in one-time entry.
+
+In future, if you want the employee back to company default setting i.e. payment method by Allowances, then delete all rows of that employee by filtering the employee and select all > delete
 
 
 ## 20.3 Payment account configuration
