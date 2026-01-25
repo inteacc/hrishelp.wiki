@@ -114,17 +114,27 @@ Company policy to define loan profiles that include attributes of loan like inte
 <img width="1215" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/a66be7b3-2283-4664-b1e9-7184fad33d3f">
 
 
-## Loan application by employee
+## 3.1 Loan application by employee
 When the loan application is created by the employee, the application will have approval status 'Draft' (i.e. Process State = Draft). When the employee submits for approval, a workflow is triggered. The loan application moves on to the next steps only after approval.
 
 
-## Loan application by HR
+## 3.2 Loan application by HR
 The loan application can also be created for an employee by an HR person. In this case, no approval workflow will be necessary. HR person will approve automatically.
 
-## Loan application by Loan Admin
+## 3.3 Loan application by Loan Admin
 The loan application can also be created for an employee by the Admin user. In this case, no approval workflow will be necessary and there will be no criteria/restrictions applied. The HR person will approve automatically.
 
 <img width="275" alt="image" src="https://github.com/user-attachments/assets/284a9d71-ee6e-4c2c-bb47-2bd489c784b0">
+
+## 3.4 Cancellation of approved loan application
+Any approved loan application can be cancelled by Loan Admin user if the loan is not disbursed i.e. Loan Account is not created yet for the loan application.
+
+<img width="1265" alt="image" src="https://github.com/user-attachments/assets/2680f982-29fe-463f-ac87-da2ac15fd080" />
+ 
+After the cancellation, the status is chanced.
+
+<img width="1247" alt="image" src="https://github.com/user-attachments/assets/12fa6cfa-4081-44b9-86ee-99666a0fb1d6" />
+
 
 
 # 4.0 Loan Payment
