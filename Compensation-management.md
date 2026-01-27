@@ -91,7 +91,9 @@ Create Cost of Living Adjustment entry in the screen below in order to adjust em
 
 
 
-Select the COLA profile from the list screen above and Click on "Refresh" button to have the tables loaded in the respective COLA profile.
+Select the COLA profile from the list screen above that you have created and Click on "Load all Payscale Structures" button to have the COLA profile tables loaded with the Slab/Fixed Salary Paysacle structure as well as Salary band based payscale structures.
+
+Once loaded, edit the COLA with increase % of amount for each Payscale structures as applicable.
 
 
 ### 3.1.2 Update details and salary
@@ -103,10 +105,12 @@ Note that, this is not a performance reward rather applies to all employees base
 ## 3.2 Approve COLA
 Inteacc Standard approval workflow is used to define approval authorities and manage the approval process.
 
-## 3.3 Post COLA
-When the COLA is posted, it updates the following data:
+Once the COLA is approved, it is not available to edit anymore.
 
-Update Salary and/or salary band in the Pay scale structure
+## 3.3 Check and Post COLA
+After the COLA is checked and approved it is ready for posting. When Posted, the process  updates the following data:
+
+### Update Salary and/or salary band in the Pay scale structure
 Update Gross Salary and breakdown of the new gross salary into different components. This is visible in Employee Profile (Salary tab).
 
 Note that, the individual salary is only changed if the employee is entitled for the COLA which is maintained in Employee Profile as below:
