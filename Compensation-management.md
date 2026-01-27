@@ -102,6 +102,13 @@ Once loaded, edit the COLA with increase % of amount for each Payscale structure
 
 Note that, this is not a performance reward rather applies to all employees based on the employee grade/salary pay scale structure selected.
 
+### 3.1.3 COLA Exception
+The individual employee's COLA entitlement is maintained as per the terms of the service in maintained in employee profile.
+
+<img width="1437" alt="image" src="https://github.com/user-attachments/assets/852c9c22-ec2f-410c-9ce3-832c627ba8ac" />
+
+
+
 ## 3.2 Approve COLA
 Inteacc Standard approval workflow is used to define approval authorities and manage the approval process.
 
@@ -112,9 +119,5 @@ After the COLA is checked and approved it is ready for posting. When Posted, the
 
 ### Update Salary and/or salary band in the Pay scale structure
 Update Gross Salary and breakdown of the new gross salary into different components. This is visible in Employee Profile (Salary tab).
-
-Note that, the individual salary is only changed if the employee is entitled for the COLA which is maintained in Employee Profile as below:
-
-<img width="1437" alt="image" src="https://github.com/user-attachments/assets/852c9c22-ec2f-410c-9ce3-832c627ba8ac" />
 
 
