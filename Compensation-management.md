@@ -131,7 +131,8 @@ Update Gross Salary and breakdown of the new gross salary into different compone
 
 Creates Salary increment transaction for each employee with reference to increment type e.g. COLA.
 
-Menu path: 
+Menu path: Compensation mgt > Salary Inc.
+
 <img width="1141" alt="image" src="https://github.com/user-attachments/assets/5646cdaa-6111-4262-bcf4-7b42ccee204a" />
 
 Once the compensation management team checks and confirms posting, the system then updates the individual employee's salary.
@@ -147,7 +148,7 @@ Update employee's individual salary based on the COLA adjustment posted
 ### 3.3.4 Arrears from COLA
 If the effective date of COLA is in the past for which the salary is already processed for the period, the system will automatically initiate arrears salary for each employee.
 
-Menu Path Payroll > Salary incr Arrears
+Menu Path: Payroll > Salary incr Arrears
 
 <img width="1148" alt="image" src="https://github.com/user-attachments/assets/c423299f-5ecc-46cc-a3c4-4f8adfa2ced3" />
 
