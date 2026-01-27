@@ -119,6 +119,10 @@ If the Workflow is not implemented, the alternative is to use "Check and post" o
 
 When Posted, the Compensation Management Engine automatically updates the following data:
 
+Menu path: Organization > Employee profile
+<img width="1316" alt="image" src="https://github.com/user-attachments/assets/99aff3d8-a89d-4935-89cf-f0ac264cf725" />
+
+
 ### 3.3.1 Update Salary and/or salary band in the Pay scale structure
 Update Gross Salary and breakdown of the new gross salary into different components. This is visible in Employee Profile (Salary tab).
 
