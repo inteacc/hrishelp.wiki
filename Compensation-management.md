@@ -115,9 +115,37 @@ Inteacc Standard approval workflow is used to define approval authorities and ma
 Once the COLA is approved, it is not available to edit anymore.
 
 ## 3.3 Check and Post COLA
-After the COLA is checked and approved it is ready for posting. When Posted, the process  updates the following data:
+If the Workflow is not implemented, the alternative is to use "Check and post" option. After the COLA is checked and approved it is ready for posting. 
 
-### Update Salary and/or salary band in the Pay scale structure
+When Posted, the Compensation Management Engine automatically updates the following data:
+
+### 3.3.1 Update Salary and/or salary band in the Pay scale structure
 Update Gross Salary and breakdown of the new gross salary into different components. This is visible in Employee Profile (Salary tab).
 
+
+### 3.3.2 Salary Increment transaction
+
+Creates Salary increment transaction for each employee with reference to increment type e.g. COLA.
+
+Menu path: 
+<img width="1141" alt="image" src="https://github.com/user-attachments/assets/5646cdaa-6111-4262-bcf4-7b42ccee204a" />
+
+Once the compensation management team checks and confirms posting, the system then updates the individual employee's salary.
+
+
+### 3.3.3 Employee salary update
+
+Menu path: Organization > Employee profile: Salary tab
+
+Update employee's individual salary based on the COLA adjustment posted
+
+
+### 3.3.4 Arrears from COLA
+If the effective date of COLA is in the past for which the salary is already processed for the period, the system will automatically initiate arrears salary for each employee.
+
+Menu Path Payroll > Salary incr Arrears
+
+<img width="1151" alt="image" src="https://github.com/user-attachments/assets/9d4572d0-455c-43e4-9aad-f2c8d73c4b5b" />
+
+ 
 
