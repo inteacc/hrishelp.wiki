@@ -145,7 +145,8 @@ If the effective date of COLA is in the past for which the salary is already pro
 
 Menu Path Payroll > Salary incr Arrears
 
-<img width="1151" alt="image" src="https://github.com/user-attachments/assets/9d4572d0-455c-43e4-9aad-f2c8d73c4b5b" />
+<img width="1148" alt="image" src="https://github.com/user-attachments/assets/c423299f-5ecc-46cc-a3c4-4f8adfa2ced3" />
+
 
  
 
