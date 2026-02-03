@@ -1,5 +1,110 @@
 Release notes
 
+# Release 26.02.031
+
+🔹 Loan Module – Enhancement Summary (User View)
+1. 📂 Loan Document Management (New)
+
+Users can now upload and manage documents at the loan account level.
+
+System supports multiple document types (e.g., agreement, approval letter, settlement docs).
+
+Each document can be validated/marked as verified, improving audit and compliance tracking.
+
+Post-disbursement documents can be mandatory, based on loan type configuration.
+
+A lead time (in days) can be defined for uploading required post-disbursement documents.
+
+Benefit:
+✔ Better compliance
+✔ Clear visibility of pending / validated documents
+✔ Reduced manual follow-up
+
+2. 🧾 Loan Receipt Tracking
+
+Introduction of Loan Account Receipt tracking.
+
+Enables recording and linking of repayment or adjustment receipts directly with loan accounts.
+
+Benefit:
+✔ Improved repayment traceability
+✔ Better reconciliation support
+
+3. 📊 Enhanced Loan Type Configuration
+
+New controls added at Loan Type level:
+
+Approval Status Control
+
+Loan types can now enforce approval states more strictly.
+
+Installment Deduction Date Rule
+
+Clear rules on when installment deduction should start.
+
+Post-Disbursement Document Rules
+
+Configure whether documents are mandatory after disbursement.
+
+Define allowed upload time window (lead time).
+
+Benefit:
+✔ More flexible loan policy setup
+✔ Reduced exceptions and manual overrides
+
+4. 🔀 Loan Account Merging
+
+A loan account can now be merged with another loan account.
+
+System maintains reference to the merged loan account ID.
+
+Use case:
+
+Loan restructuring
+
+Loan consolidation
+
+Correction of duplicate accounts
+
+Benefit:
+✔ Cleaner loan history
+✔ Better lifecycle management
+
+5. ⚠️ Special Approval & Override Handling
+
+Support for special allowance / approval levels on loan accounts.
+
+Ability to override system rules, with proper flagging and comments.
+
+Mandatory comments for overrides or special cases.
+
+Benefit:
+✔ Controlled flexibility
+✔ Better audit trail for exceptions
+
+6. ✍️ Write-Off Management
+
+Loan accounts now support write-off amount tracking.
+
+Enables partial or full write-off scenarios to be formally recorded.
+
+Benefit:
+✔ Accurate financial reporting
+✔ Clear loan closure handling
+
+7. 🗓️ Early Settlement Application Enhancements
+
+Early settlement applications now capture:
+
+Application date
+
+Reason for early settlement
+
+Benefit:
+✔ Better justification and approval tracking
+✔ Improved reporting
+
+
 # Release 26.1.275
 
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/38058cf4-865c-461a-9888-7f94a63ac5ee" />
