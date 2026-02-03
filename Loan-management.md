@@ -298,18 +298,28 @@ When an employee is transferred from one company to another within the group, co
 - Create loanAcct of new fund/company with the remaining principal amount and number of instalments outstanding 
 
 
-# 11.0 LOAN INTEREST AND CALCULATION OF EMI
+# 11.0 WRITE-OFF LOAN ACCOUNT
 
-## 11.1 Loan Interest
+Menu path: LOAN > Write off
+Select the employee for which a loan account to be written off. Then from the Loan Acct field, select respective loan account, write-off amount etc. and save.
+
+<img width="1445" alt="image" src="https://github.com/user-attachments/assets/6ff720d2-93c6-48a3-ae5c-cec498c5d62e" />
+
+This is a Loan Admin transaction. The approval will be special only (outside the system, manual) which will be updated by the loan admin.
+
+
+# 12.0 LOAN INTEREST AND CALCULATION OF EMI
+
+## 12.1 Loan Interest
 Loan can be defined as interest bearing or non-interest bearing. Interest rate is defined in "Loan Type". When loan account is created after disbursement of loan, the EMI is calculated based on the interest rate defined and installment payment schedule is established. 
 
-## 11.2 Loan interest rate and approval
+## 12.2 Loan interest rate and approval
 When a Loan type is approved (by finance in general), the interest rate of loan type in upper side of the screen is used to update interest rate table in the bottom of the screen as follows:
 
 <img width="1447" alt="image" src="https://github.com/user-attachments/assets/6d524686-b2c2-4e5a-9fe7-fc79115cdcd4" />
 
 
-## 11.3 Change in interest rate
+## 12.3 Change in interest rate
 Interest rate can be changed in this system. There are two different ways this can be managed:
 
 a) Creating a new Loan Type under the same "loan type name" with a different rate of interest and manage the effective dates to automatically disappear from selection after the effective date. This helps all existing loan accounts remained at the old rate while new applications are applied in the new rate.
@@ -325,7 +335,7 @@ Detail screen to create new loan rate:
 <img width="1270" alt="image" src="https://github.com/user-attachments/assets/c82f1493-6dd3-40f6-b258-89bc9f51d9b3" />
 
 
-## 11.4 Automatic application of new rates
+## 12.4 Automatic application of new rates
 In order to apply the new rate to any new application (including in the process) as well as applying the new interest rate to existing loan accounts, if applicable, there is an option in Quartz scheduler in order to schedule the background job.
 
 <img width="1018" alt="image" src="https://github.com/user-attachments/assets/39d8ff02-a830-4093-9a9d-71c53111b3f9" />
@@ -336,11 +346,11 @@ After this job run, the main field of interest rate in Loan Type screen will be 
 
 And the table of interest rates within Loan Type will also show the rates created.
 
-## 11.5 Recalculated loan installment schedule
+## 12.5 Recalculated loan installment schedule
 After the loan interest rate is processed/posted, the respective loan account shows the updated installment amounts in respective loan account schedule.
  
 
-## 11.6 Interest calculation method
+## 12.6 Interest calculation method
 
 # Loan Interest Calculation – Application Logic
 
@@ -485,25 +495,25 @@ This guarantees **consistent and predictable loan calculations** across:
 
 
 
-# 12.0 Workflow
+# 13.0 Workflow
 Workflow is optional implementation. When implemented, you may choose one of 3 different options:
 
 1) Simple workflow option
 2) Workflow by workflow group
 3) Workflow by leave type
 
-## 12.1 Simple workflow option
+## 13.1 Simple workflow option
 Simply create a workflow with WFCategory "Leave application". This will automatically activate the workflow in leave application process.
 
 <img width="2048" alt="image" src="https://github.com/user-attachments/assets/a7b2d04f-ad05-4431-bde9-f8fe5c90dd3a">
 
-## 12.2 Workflow by workflow group
+## 13.2 Workflow by workflow group
 If you have a complex organization with a need for different workflow by employee group, then you can use this option. The workflow group contains a group of different workflow e.g. workflow for leave, loan etc., and the workflow group is assigned at the employee level.
 
 <img width="1286" alt="image" src="https://github.com/user-attachments/assets/46fb6594-8394-449b-a205-592d7c176848">
 
 
-## 12.3 Workflow by Loan Type
+## 13.3 Workflow by Loan Type
 When your organization needs a more granular level of assigning approvers by loan type, use this option. In this option, you can define workflow by "loan type".
 
 <img width="2029" alt="image" src="https://github.com/user-attachments/assets/ac361c4e-6120-44fc-8d55-9901601f2c5f">
