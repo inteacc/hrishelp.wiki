@@ -2,8 +2,8 @@ Release notes
 
 # Release 26.02.031
 
-🔹 Loan Module – Enhancement Summary (User View)
-1. 📂 Loan Document Management (New)
+## 🔹 Loan Module – Enhancement Summary (User View)
+### 1. 📂 Loan Document Management (New)
 
 Users can now upload and manage documents at the loan account level.
 
@@ -20,7 +20,7 @@ Benefit:
 ✔ Clear visibility of pending / validated documents
 ✔ Reduced manual follow-up
 
-2. 🧾 Loan Receipt Tracking
+### 2. 🧾 Loan Receipt Tracking
 
 Introduction of Loan Account Receipt tracking.
 
@@ -30,7 +30,7 @@ Benefit:
 ✔ Improved repayment traceability
 ✔ Better reconciliation support
 
-3. 📊 Enhanced Loan Type Configuration
+### 3. 📊 Enhanced Loan Type Configuration
 
 New controls added at Loan Type level:
 
@@ -52,7 +52,7 @@ Benefit:
 ✔ More flexible loan policy setup
 ✔ Reduced exceptions and manual overrides
 
-4. 🔀 Loan Account Merging
+### 4. 🔀 Loan Account Merging
 
 A loan account can now be merged with another loan account.
 
@@ -70,7 +70,7 @@ Benefit:
 ✔ Cleaner loan history
 ✔ Better lifecycle management
 
-5. ⚠️ Special Approval & Override Handling
+### 5. ⚠️ Special Approval & Override Handling
 
 Support for special allowance / approval levels on loan accounts.
 
@@ -82,7 +82,7 @@ Benefit:
 ✔ Controlled flexibility
 ✔ Better audit trail for exceptions
 
-6. ✍️ Write-Off Management
+### 6. ✍️ Write-Off Management
 
 Loan accounts now support write-off amount tracking.
 
@@ -92,7 +92,7 @@ Benefit:
 ✔ Accurate financial reporting
 ✔ Clear loan closure handling
 
-7. 🗓️ Early Settlement Application Enhancements
+### 7. 🗓️ Early Settlement Application Enhancements
 
 Early settlement applications now capture:
 
@@ -103,6 +103,7 @@ Reason for early settlement
 Benefit:
 ✔ Better justification and approval tracking
 ✔ Improved reporting
+
 
 
 # Release 26.1.275
