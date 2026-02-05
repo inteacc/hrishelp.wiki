@@ -167,7 +167,9 @@ Select the "Workshift" view or "Day type" view. Then select the year and month t
 
 ## 8.1 Employee work calendar schedule
 
-<img width="1266" alt="image" src="https://github.com/user-attachments/assets/a0d20087-51ff-4da2-b821-edb3cae217b7" />
+### 8.1.1 Multiple optional filters to maintain the work calendar easily.
+
+<img width="871" alt="image" src="https://github.com/user-attachments/assets/7eb792c1-06fc-41fd-9496-0e3ee1ca1243" />
 
 
 * Select work-calendar update category  to default
@@ -176,6 +178,14 @@ Select the "Workshift" view or "Day type" view. Then select the year and month t
 * Select Company/ies operating location(s) You may select all
 
 And then save to execute to step 2 below:
+
+### 8.1.2 Update Shifts
+
+### 8.1.3 Update day types
+
+### 8.1.4 Import/Upload from excel
+
+### 8.1.5 Export to excel
 
 
 ## 8.2 Process employee work calendar schedule
