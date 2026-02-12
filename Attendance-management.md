@@ -240,7 +240,19 @@ change reflected in Work Calendar:
 ## 8.4 Work calendar view
 
 ### 8.4.1 New employee with "Schedule work calendar"
-If any employee is joined in any day of the month, the work calendar will show the schedule from the join date.
+If any employee is joined in any day of the month as below:
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/6eb32fa7-e596-4b99-9c18-703855ce14ff" />
+
+After joining the employee (submit joining report or update the employment status to Active Employment)
+
+Initially, the work calendar will not show any work schedule for the employee as the default work schedule was generated earlier.
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/66ae87e7-145e-417a-85eb-55d24c7ef660" />
+
+After you override the default work calendar of this employee where the workshit is effective date is 12 Feb 2026, you can expect the work calendar shows the schedule as below:
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/e4177b76-54ce-4b60-bb90-b42db44fada4" />
 
 
 
