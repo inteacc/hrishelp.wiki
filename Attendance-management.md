@@ -222,7 +222,8 @@ You will find all the change history in employee master data regarding wprkshift
 
 Now go to Work Calendar, after you override with default for the employee, the calendar will reflect exactly how it is supposed to be with the effective dates:
 
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/3f2e0051-2b07-4784-b07a-611ec8fcd2df" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/80e249c0-308c-48b3-8854-9e4828c37fef" />
+
 
 If you run Attendance summary daily, it will reflect the new schedule based on the effective date too.
 
