@@ -179,6 +179,7 @@ Select the "Workshift" view or "Day type" view. Then select the year and month t
 
 And then save to execute to step 2 below:
 
+
 ### 8.1.2 Update Shifts
 
 ### 8.1.3 Update day types
@@ -205,7 +206,40 @@ If you need to change to one or more employees weekend of shift, simply select t
 
 <img width="738" alt="image" src="https://github.com/user-attachments/assets/8de67688-143d-4bf5-843f-bcef2665a7c1">
 
+As employees are transferred from one company to another, one operating location to another or even departments, this may require changes in work shift, rotation rule, work schedule, or even holiday calendar e.g. number of weekends in a week etc.
+
+### 8.3.1 Change in workshift
+In this example, the employee's workShift has been changed with effect from 05 Jan 2026.
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/d57cbee8-3baf-4184-ac9b-d10dced22d55" />
+
+When you save the changes, and if you go to the EmplScheduleAssignment table, you will see the following log:
+
+path: Attendance > Empl Schedule Assignments
+You will find all the change history in employee master data regarding wprkshift, Holiday calendar etc. with effective date.
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/1acaff01-bebd-454e-9e97-1104c67c154f" />
+
+Now go to Work Calendar, after you override with default for the employee, the calendar will reflect exactly how it is supposed to be with the effective dates:
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/3f2e0051-2b07-4784-b07a-611ec8fcd2df" />
+
+If you run Attendance summary daily, it will reflect the new schedule based on the effective date too.
+
+### 8.3.2 Change in Holiday calendar
+Change the holiday calendar of the employee with effective date say 15 Jan 2025. e.g. earlier the employee had 1 weekend and as per new holiday calendar assigned have 2 weekend days in a week. 
+
+<img width="898" alt="image" src="https://github.com/user-attachments/assets/a2e0a08b-d354-4525-a149-25e5b6d3702e" />
+
+change reflected in Work Calendar:
+
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/3c19cb11-b8bc-40d7-bcd5-55851d04290f" />
+
+
 ## 8.4 Work calendar view
+
+### 8.4.1 New employee with "Schedule work calendar"
+If any employee is joined in any day of the month, the work calendar will show the schedule from the join date.
 
 
 
