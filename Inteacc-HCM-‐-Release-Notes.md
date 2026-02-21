@@ -4,6 +4,7 @@ Release notes
 
 ## Perquisite
 1 - New Option to maintain perquisite master data, perquisite to specific employees. This is covered in [Compensation module](https://github.com/inteacc/hrishelp/wiki/Employee-Compensation-management#25-perquisite)
+
 2 - Perquisite in Income tax as explained in the [income tax module](https://github.com/inteacc/hrishelp/wiki/Income-tax-Bangladesh#23-perquisite-income)
 
 
