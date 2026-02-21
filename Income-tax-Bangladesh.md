@@ -129,9 +129,10 @@ For example, performance bonus, special incentives etc.
 
 
 ## 2.3 Perquisite income
-Perquisite is defined [text](https://github.com/inteacc/hrishelp/wiki/Employee-Compensation-management#25-perquisite)in compensation management module which is configured in Income tax module as below:
+Perquisite is defined [here](https://github.com/inteacc/hrishelp/wiki/Employee-Compensation-management#25-perquisite) in compensation management module which is configured in Income tax module as below:
 
-<img width="1265" alt="image" src="https://github.com/user-attachments/assets/dd8d213c-da38-4d20-8731-a931440f5d14" />
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/ca4ff688-ecc2-4722-a1ff-0178ae723ff0" />
+
  
 
 
