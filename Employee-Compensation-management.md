@@ -60,10 +60,10 @@ If the salary increase effective date is in the past for which the salary is alr
 
 This arrear calculation will include also the employee/employer's contribution to the funds (provident fund, gratuity fund etc.)
 
-### 2.3 Salary review and promotion - ad-hoc
+## 2.3 Salary review and promotion - ad-hoc
 Salary review and promotion can also be done beyond the annual salary review on ad-hoc basis. Just use the menu option for Salary Incr/promotion.
 
-### 2.4 Posing salary incr/promotion
+## 2.4 Posing salary incr/promotion
 Salary reviews and promotions should always be posted after the effective date. Ideally, the effective date is on or before the next payroll start date. 
 
 Example 1: 
@@ -73,6 +73,24 @@ Example 2:
 The effective date is 16th July and the payroll dates are from 1st Jul to 31 Jul then this incr/promotion can be posted anytime after the salary July is processed and ready for payment.
 
 If the effective date is in the past for which the salary payment is already processed/ready for paymemt then the arrear salary will be calculated automatically as explained [in payroll module](https://github.com/inteacc/hrishelp/wiki/Payroll-management#arrear-salary-calculation) 
+
+
+## 2.5 Perquisite
+Non-cash benefit given to employee in the form of perquisite e.g. Company provided car.
+
+### 2.5.1 Master data
+Menu path: Master data > Perquisite
+
+<img width="1263" alt="image" src="https://github.com/user-attachments/assets/3cc3567e-3d3a-43ef-94d2-b69aff92c4ea" />
+
+
+### 2.5.2 Perquisite to Employee
+When any perquisite is given to any employee, record it here:
+
+Path: Compensation management > Employee Perquisite
+
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/bade2911-bd29-4002-885f-a7670a8868f1" />
+
 
 
 # 3.0 Cost of Living Adjustment (COLA)
