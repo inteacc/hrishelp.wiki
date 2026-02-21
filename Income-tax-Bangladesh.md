@@ -128,7 +128,11 @@ For example, performance bonus, special incentives etc.
 1. The difference between 2 and 1 above is added to the tax deduction of the current month
 
 
+## 2.3 Perquisite income
+Perquisite is defined [text](https://github.com/inteacc/hrishelp/wiki/Employee-Compensation-management#25-perquisite)in compensation management module which is configured in Income tax module as below:
 
+<img width="1265" alt="image" src="https://github.com/user-attachments/assets/dd8d213c-da38-4d20-8731-a931440f5d14" />
+ 
 
 
 # 3.0 TAX CALCULATION
