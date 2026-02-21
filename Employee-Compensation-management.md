@@ -78,10 +78,13 @@ If the effective date is in the past for which the salary payment is already pro
 ## 2.5 Perquisite
 Non-cash benefit given to employee in the form of perquisite e.g. Company provided car.
 
-### 2.5.1 Master data
+<img width="192" alt="image" src="https://github.com/user-attachments/assets/7691a8ff-1ee9-4e85-a5a0-c4eb9596fb1a" />
+
+
+### 2.5.1 Perquisite Master data
 Menu path: Master data > Perquisite
 
-<img width="1263" alt="image" src="https://github.com/user-attachments/assets/3cc3567e-3d3a-43ef-94d2-b69aff92c4ea" />
+<img width="1261" alt="image" src="https://github.com/user-attachments/assets/cea06118-c76c-4a84-8114-954807f591cf" />
 
 
 ### 2.5.2 Perquisite to Employee
@@ -89,13 +92,15 @@ When any perquisite is given to any employee, record it here:
 
 Path: Compensation management > Employee Perquisite
 
-<img width="1264" alt="image" src="https://github.com/user-attachments/assets/bade2911-bd29-4002-885f-a7670a8868f1" />
+<img width="1262" alt="image" src="https://github.com/user-attachments/assets/8e3b1a89-6a1c-48bd-9958-1e36828f8ea4" />
+
 
 ### 2.5.3 Perquisite approval
 
 Checker/Maker option to create and approve perquisite to specific employees
 
-<img width="1266" alt="image" src="https://github.com/user-attachments/assets/0b4b1cce-2391-4113-a5ff-24f63907869d" />
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/85f51296-9285-4310-8bec-35e4914d4791" />
+
 
 
 # 3.0 Cost of Living Adjustment (COLA)
