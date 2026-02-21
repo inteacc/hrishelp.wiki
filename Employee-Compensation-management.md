@@ -91,6 +91,11 @@ Path: Compensation management > Employee Perquisite
 
 <img width="1264" alt="image" src="https://github.com/user-attachments/assets/bade2911-bd29-4002-885f-a7670a8868f1" />
 
+### 2.5.3 Perquisite approval
+
+Checker/Maker option to create and approve perquisite to specific employees
+
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/0b4b1cce-2391-4113-a5ff-24f63907869d" />
 
 
 # 3.0 Cost of Living Adjustment (COLA)
