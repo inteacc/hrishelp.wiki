@@ -372,6 +372,8 @@ Sometimes, you may need to change the workshift time temporarily for a certain p
 Very simple steps -
 1. Just click on the "Load work shift" button to let all the work shifts loaded automatically. remove if any workshift is not relevant for this change
 1. Select respective Work shift and edit the new time and rules.
+1. Update
+1. Calculate attendance summary daily to reflect the new shift time of each related employees and Attendance dates.
 
 
 Once this is approved, it it is ready to update the attendance summary in your attendance module for the period . 
