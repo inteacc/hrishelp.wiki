@@ -532,13 +532,58 @@ Stored in:
 
 `FundProfitDistMemFinalSettle`
 
-Steps:
+## 9.5.1 Steps:
 
 1. Determine settlement date.
 2. Calculate weighted balances up to that date.
 3. Determine outgoing member profit rate.
 4. Calculate employee and employer profit.
 5. Store settlement distribution.
+
+## 9.5.2 Profit Rate Determination for Final Settlement
+
+When a member leaves the organization and a **final settlement** is calculated, the system must determine the appropriate profit rate to apply to the member's weighted contribution balance.
+
+The profit rate is determined using the following logic.
+
+### Step 1 — Use the Last Declared Profit Rate
+
+The system first checks whether a **profit distribution has already been declared** for the relevant financial year.
+
+If a declared distribution exists, the **most recent declared profit percentage** is used.
+
+Source table:
+
+| Table | Purpose |
+|---|---|
+| FundProfitDist | Stores declared profit distribution percentages |
+
+The declared profit percentage is applied to the member’s weighted balances to determine the profit allocated during final settlement.
+
+Profit Allocation =  
+
+Weighted Contribution Balance × Declared Profit %
+
+### Step 2 — Use Historical Profit Rate from Fund Rule
+
+If no declared profit distribution exists for the current financial year, the system uses the **historical profit rate defined in the fund rule**.
+
+Source configuration:
+
+| Table | Purpose |
+|---|---|
+| FundRule | Stores historical or default profit rates used for settlement calculations |
+
+This historical rate acts as a fallback to ensure profit can still be calculated for outgoing members even when the annual distribution has not yet been declared.
+
+### Summary of Profit Rate Selection
+
+| Condition | Profit Rate Used |
+|---|---|
+| Declared profit distribution exists | Use the latest declared profit % from `FundProfitDist` |
+| No declared distribution exists | Use historical profit rate from `FundRule` |
+
+This approach ensures that outgoing members receive a fair profit allocation based on the most recent available profit rate.
 
 ---
 
