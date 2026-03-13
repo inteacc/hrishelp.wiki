@@ -659,35 +659,35 @@ PF loans are also closed.
 
 ---
 
-# 9.14 Profit Distribution Process Flow
+9.14 Profit Distribution Process Flow
 
 The following diagram shows the overall Provident Fund profit distribution and final settlement process.
 
-```mermaid
 flowchart LR
-    A[Member Contributions] --> B[Weighted Balance Calculation]
-    B --> C[Profit Rate Determination]
-    C --> D[Profit Allocation]
+    A[Member Contributions] --> B[Calculate Weighted Balance]
+    B --> C[Determine Profit Rate]
+    C --> D[Allocate Profit to Members]
     D --> E[Post Profit to Member Ledger]
 
-    E --> F{Outgoing Member?}
+    E --> F{Member Leaving}
 
     F -- No --> G[Membership Continues]
 
-    F -- Yes --> H[Final Settlement Profit Calculation]
-    H --> I[Entitlement Check]
+    F -- Yes --> H[Calculate Final Settlement Profit]
+    H --> I[Apply Entitlement Rules]
 
-    I --> J{Employer Contribution Payable?}
+    I --> J{Employer Contribution Eligible}
 
-    J -- Yes --> K[Add to Settlement]
-    J -- No --> L[Forfeit Employer Contribution]
+    J -- Yes --> K[Include Employer Contribution in Settlement]
+    J -- No --> L[Transfer Employer Contribution to Forfeiture]
 
     K --> M[Create Settlement Entries]
     L --> M
 
-    M --> N[Loan Recovery]
-    N --> O[Ledger Reversal]
-    O --> P[Membership Closure]
+    M --> N[Recover Outstanding Loan]
+    N --> O[Reverse Member Ledger Balances]
+    O --> P[Close Membership]
+
 
 
 
