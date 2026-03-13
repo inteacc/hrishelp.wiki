@@ -659,13 +659,9 @@ PF loans are also closed.
 
 ---
 
-
-If you want it even more presentation-style, this version is also clean and a bit more structured:
-
-```markdown
 # 9.14 Profit Distribution Process Flow
 
-The following diagram shows the overall Provident Fund profit distribution and final settlement process in a simplified and business-friendly format.
+The following diagram shows the overall Provident Fund profit distribution and final settlement process.
 
 ```mermaid
 flowchart LR
@@ -680,16 +676,19 @@ flowchart LR
 
     F -- Yes --> H[Final Settlement Profit Calculation]
     H --> I[Entitlement Check]
+
     I --> J{Employer Contribution Payable?}
 
     J -- Yes --> K[Add to Settlement]
     J -- No --> L[Forfeit Employer Contribution]
 
-    K --> M[Create GL and Settlement Entries]
+    K --> M[Create Settlement Entries]
     L --> M
+
     M --> N[Loan Recovery]
     N --> O[Ledger Reversal]
     O --> P[Membership Closure]
+
 
 
 
