@@ -659,34 +659,76 @@ PF loans are also closed.
 
 ---
 
-9.14 Profit Distribution Process Flow
+## 9.14 Profit Distribution Process Flow
 
-The following diagram shows the overall Provident Fund profit distribution and final settlement process.
+The profit distribution and final settlement process in the Provident Fund module follows the steps below.
 
-flowchart LR
-    A[Member Contributions] --> B[Calculate Weighted Balance]
-    B --> C[Determine Profit Rate]
-    C --> D[Allocate Profit to Members]
-    D --> E[Post Profit to Member Ledger]
+### Step 1 — Member Contributions Posted
+Employee and employer contributions are recorded in the member ledger during payroll processing. These transactions update the member contribution balances.
 
-    E --> F{Member Leaving}
+### Step 2 — Calculate Member Balances
+The system retrieves the member’s opening balances and contribution transactions within the distribution period.
 
-    F -- No --> G[Membership Continues]
+### Step 3 — Calculate Weighted Contribution Balances
+Weighted balances are calculated to reflect the duration each contribution remained in the fund. This ensures fair profit allocation based on both amount and time.
 
-    F -- Yes --> H[Calculate Final Settlement Profit]
-    H --> I[Apply Entitlement Rules]
+### Step 4 — Determine Profit Distribution Rate
+The system determines the profit rate by dividing the total distributable fund profit by the total weighted balances of all members.
 
-    I --> J{Employer Contribution Eligible}
+Profit Rate = Total Profit ÷ Total Weighted Fund Balance
 
-    J -- Yes --> K[Include Employer Contribution in Settlement]
-    J -- No --> L[Transfer Employer Contribution to Forfeiture]
+### Step 5 — Allocate Profit to Members
+Profit is allocated to each member proportionally based on their weighted employee and employer balances.
 
-    K --> M[Create Settlement Entries]
-    L --> M
+Allocated profit is calculated separately for:
 
-    M --> N[Recover Outstanding Loan]
-    N --> O[Reverse Member Ledger Balances]
-    O --> P[Close Membership]
+- Employee contribution
+- Employer contribution
+
+### Step 6 — Post Profit to Member Ledger
+Allocated profit is recorded in the member ledger using dividend transaction types.
+
+Typical transactions include:
+
+- FUND_DIVIDEND_EMPLOYEE
+- FUND_DIVIDEND_EMPLOYER
+
+These transactions update the member's account balance.
+
+### Step 7 — Check for Member Separation
+If the member continues employment, the updated balances remain in the fund.
+
+If the member is leaving the organization, the system proceeds with final settlement calculation.
+
+### Step 8 — Calculate Final Settlement Profit
+For outgoing members, profit is calculated up to the effective settlement date using the same weighted balance methodology.
+
+### Step 9 — Apply Contribution Entitlement Rules
+The system determines the member’s entitlement to employer contributions and profits based on predefined rules such as minimum membership period and separation type.
+
+### Step 10 — Determine Employer Contribution Eligibility
+If the member meets the eligibility criteria, employer contribution and employer profit are included in the final settlement.
+
+If the member does not meet the eligibility criteria, the employer contribution becomes forfeited.
+
+### Step 11 — Record Forfeited Employer Contribution
+Any forfeited employer contribution is transferred to the employer forfeiture account instead of being paid to the member.
+
+### Step 12 — Create Settlement Accounting Entries
+Accounting entries are generated to record the final settlement payable and any forfeiture amounts.
+
+### Step 13 — Recover Outstanding Fund Loans
+If the member has any outstanding fund loans, the loan balance is deducted from the settlement amount.
+
+### Step 14 — Reverse Member Ledger Balances
+Member contribution balances are reversed in the member ledger to close the account.
+
+### Step 15 — Close Membership
+After settlement processing is completed:
+
+- Member PF balance becomes zero
+- Membership status is updated to separated
+- Any remaining fund loan records are closed
 
 
 
