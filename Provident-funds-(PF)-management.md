@@ -331,6 +331,104 @@ This logic is implemented in:
 
 ---
 
+# 9.0 Profit Distribution
+
+## Table of Contents
+
+- 9.0 Profit Distribution Overview
+- 9.1 Member Contribution Structure
+- 9.2 Weighted Contribution Calculation
+- 9.3 Periodic Profit Distribution
+- 9.4 Posting Profit to Member Accounts
+- 9.5 Profit Distribution for Outgoing Members
+- 9.6 Final Settlement Calculation
+- 9.7 Contribution Entitlement Rules
+- 9.8 Employer Contribution Forfeiture
+- 9.9 Accounting for Forfeited Contributions
+- 9.10 Final Settlement Accounting Entries
+- 9.11 Member Ledger Closure
+- 9.12 Final Settlement Amount
+- 9.13 Membership Closure
+- 9.14 Profit Distribution Flow
+- 9.15 Example Profit Distribution Calculation
+
+---
+
+# 9.0 Profit Distribution Overview
+
+The Provident Fund module distributes investment profit to members based on their **weighted contribution balance**.
+
+Profit is not allocated simply based on closing balance. Instead, it considers the **balance amount and the duration the balance remained in the fund during the financial year**.
+
+The profit distribution process in the application follows these steps:
+
+1. Member contributions are recorded in the member ledger.
+2. Opening balances and current year balances are retrieved.
+3. Weighted balances are calculated for employee and employer contributions.
+4. The distribution rate is determined.
+5. Profit is allocated to each member based on weighted balances.
+6. Profit entries are posted to the member ledger.
+7. When a member leaves, final settlement profit is calculated.
+8. Entitlement rules determine which balances the member receives.
+9. Employer contribution may be forfeited depending on membership length.
+10. Accounting entries are created.
+11. Loans are recovered from settlement if applicable.
+12. Member PF balances are reversed.
+13. Membership status is updated to separated.
+
+Profit distribution occurs in three situations:
+
+1. Periodic distribution  
+2. Annual distribution  
+3. Final settlement distribution  
+
+Core principle:
+
+**Profit Share ∝ Weighted Contribution Balance**
+
+---
+
+# 9.1 Member Contribution Structure
+
+Each member maintains two contribution balances.
+
+| Contribution Type | Description |
+|---|---|
+| Employee Contribution | Deducted from employee salary |
+| Employer Contribution | Paid by employer |
+
+Balances are stored in:
+
+- `MemberAcctDetail`
+- `MemberAcctBalance`
+
+### Transaction Types
+
+| Transaction | Description |
+|---|---|
+| FUND_CONT_EMPLOYEE | Employee contribution |
+| FUND_CONT_EMPLOYER | Employer contribution |
+| FUND_DIVIDEND_EMPLOYEE | Profit allocated to employee contribution |
+| FUND_DIVIDEND_EMPLOYER | Profit allocated to employer contribution |
+| FUND_FINAL_SETTLE_EMPLOYEE | Settlement reversal employee balance |
+| FUND_FINAL_SETTLE_EMPLOYER | Settlement reversal employer balance |
+
+---
+
+# 9.2 Weighted Contribution Calculation
+
+Profit distribution uses **weighted balances**, not simple balances.
+
+Weighted contribution reflects the **time value of contributions during the financial year**.
+
+### Weighted Balance Formula
+
+Weighted Balance = Σ (Balance × Days Held) / 365
+
+### Algorithm
+
+
+
 # 9.3 Periodic Profit Distribution
 
 Periodic profit distribution is driven by the entity:
