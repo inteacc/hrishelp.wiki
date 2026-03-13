@@ -734,34 +734,82 @@ After settlement processing is completed:
 
 
 
-# 9.15 Profit Distribution Flow
+## 9.15 Example Profit Distribution Calculation
 
-```mermaid
-flowchart TD
+The following example illustrates how profit is distributed to members based on their balances.
 
-A[Member Contributions Posted] --> B[Calculate Weighted Balances]
-B --> C[Determine Profit Rate]
-C --> D[Allocate Profit to Members]
-D --> E[Post Profit to Member Accounts]
+### Example Fund Balances
 
-E --> F{Member Leaving?}
+Assume the Provident Fund has three members with the following balances.
 
-F -- No --> G[Continue Membership]
+| Member | Employee Contribution | Employer Contribution | Total Balance |
+|------|------|------|------|
+| Member A | 10,000 | 10,000 | 20,000 |
+| Member B | 15,000 | 15,000 | 30,000 |
+| Member C | 25,000 | 25,000 | 50,000 |
 
-F -- Yes --> H[Calculate Settlement Profit]
-H --> I[Apply Entitlement Rules]
+Total fund balance:
 
-I --> J{Employer Contribution Entitled?}
+20,000 + 30,000 + 50,000 = **100,000**
 
-J -- Yes --> K[Include Employer Contribution]
-J -- No --> L[Forfeit Employer Contribution]
+Total profit available for distribution:
 
-K --> M[Create Settlement Journal]
-L --> M
+**12,000**
 
-M --> N[Recover Loan]
-N --> O[Reverse Member Ledger]
-O --> P[Close Membership]
+---
+
+### Step 1 — Determine Profit Rate
+
+Profit Rate = Total Profit ÷ Total Fund Balance
+
+Profit Rate = 12,000 ÷ 100,000
+
+Profit Rate = **12%**
+
+---
+
+### Step 2 — Allocate Profit to Members
+
+Each member receives profit proportional to their total balance.
+
+| Member | Total Balance | Profit Rate | Profit Allocated |
+|------|------|------|------|
+| Member A | 20,000 | 12% | 2,400 |
+| Member B | 30,000 | 12% | 3,600 |
+| Member C | 50,000 | 12% | 6,000 |
+
+---
+
+### Step 3 — Split Profit Between Employee and Employer Portions
+
+If employee and employer contributions are equal, the profit is divided equally between them.
+
+Example for **Member A**:
+
+| Profit Type | Amount |
+|------|------|
+| Employee Profit | 1,200 |
+| Employer Profit | 1,200 |
+
+These amounts are recorded in the member ledger as:
+
+- FUND_DIVIDEND_EMPLOYEE
+- FUND_DIVIDEND_EMPLOYER
+
+---
+
+### Step 4 — Update Member Account Balances
+
+After profit distribution, the member balances become:
+
+| Member | Previous Balance | Profit | New Balance |
+|------|------|------|------|
+| Member A | 20,000 | 2,400 | 22,400 |
+| Member B | 30,000 | 3,600 | 33,600 |
+| Member C | 50,000 | 6,000 | 56,000 |
+
+These updated balances are stored in the member account tables and will be used in future profit distributions or final settlement calculations.
+
 
 
 # 9.16 Example Profit Distribution Calculation
