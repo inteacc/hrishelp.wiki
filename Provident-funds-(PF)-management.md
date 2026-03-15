@@ -44,40 +44,47 @@ You can also run it manually if needed.
 
 ## 2.2 Membership - manual mode
 
-From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create the membership of those employees.
+From the membership screen select the Employee fund (1) Existing and new employees (non-members) will be displayed automatically upon selection of the employee fund on your left-hand side table as they are new employees. You can select one or more employees and then click on "Add to member" (2). This will prompt a small window to input the Date of membership (3). After you enter the membership date, the system will automatically create workflow approval for the selected employees for membership.
  
 <img width="1697" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/22c6d223-279a-474c-a43c-584add4aeee8">
 
 ## 2.3 Membership - Approval
 In order to approve the PF membership, create workflow as defined in the workflow documentation with the following attributes:
 
+## 2.4 Upload membership
+This option is to upload new member when the approval is completed  offline i.e. without a workflow. Therefore, the employees uploaded as new members will have Active membership and the Process State will be APPROVED by default.
 
-## 2.2 Membership transfer
+In order to upload, first download the template by clicking on the excel download option.
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/833a319f-3112-4b4e-8de4-5896d73d29c3" />
+
+Once the template is populated with valid and confirmed members, you may upload them using the upload button.
+
+## 2.5 Membership transfer
 Membership is transferred only when the employee is transferred from one company to another within the same group. This is triggered automatically when a transfer is posted to the respective employee profile.
 
-## 2.3 Withdrawal of membership
+## 2.6 Withdrawal of membership
 A fund membership can be voluntarily withdrawn or terminated by the management or will be closed at the time of separation of the employee from the company.
 
 
-### 2.3.1 Partial withdrawal
+### 2.6.1 Partial withdrawal
 Provident fund can be withdrawn partially as follows which will be taken into consideration when the profit is distributed. This withdrawal is one way transaction, can't be returned to the trustee account anymore.
 
 <img width="1766" alt="image" src="https://github.com/user-attachments/assets/b5e3c5d8-60be-4fca-a292-a4a14f87bfe2">
 
 
-### 2.3.1 Permanent withdrawal
+### 2.6.2 Permanent withdrawal
 The members can optionally withdraw their own membership. This is permanent, can not be revoked.
 
 <img width="1765" alt="image" src="https://github.com/user-attachments/assets/dfb054cf-337e-49bc-8f37-974e48226415">
 
-### 2.3.2 Approval
+### 2.6.3 Approval
 
 <img width="1767" alt="image" src="https://github.com/user-attachments/assets/1d67b698-ce31-41ff-b8bf-e6c76ee7ee99">
 
 After the membership withdrawal (partial or full) is approved, Final settlement will be generated automatically and let accounts department process the payments. 
 
 
-### 2.3.3 Loan account when membership withdrawn
+### 2.6.4 Loan account when membership withdrawn
 When the membership withdraw or separation is approved the member's related PF loan accounts are also updated with the following status:
 1) The principal loan amount balance is taken into final settlement account
 2) The loan account(s) status is changed to "Fully paid and closed".
@@ -85,7 +92,7 @@ When the membership withdraw or separation is approved the member's related PF l
 <img width="916" alt="image" src="https://github.com/user-attachments/assets/e049afd2-d279-4c3a-b13e-4803e2175179" />
 
 
-## 2.4 Membership on hold or un-hold
+## 2.7 Membership on hold or un-hold
 For any special reasons (e.g. employee on suspension) the membership of the employee can be on-hold.
 
 ### Impact on payroll and deduction of PF contribution.
@@ -102,12 +109,12 @@ When Posted, the membership hold becomes effective and the member status becomes
 If you select the on-hold as secondment, the employer's contribution will continue even the membership is on-hold.
 
 
-### 2.4.1 Unhold
+### 2.7.1 Unhold
 When the membership needs to be resumed to be active, somply select the on-hold member(s) and click "Post unhold". This will unhold the member and the status of the member will become "Active".
 
 <img width="1079" alt="image" src="https://github.com/user-attachments/assets/670958e3-4d3f-4808-b910-295e17587086">
 
-## 2.5 Member Account Opening Balance
+## 2.8 Member Account Opening Balance
 
 Process overview:
 
