@@ -1108,6 +1108,10 @@ Journals can be created manually for accounting closing apart from payroll inter
 
 ### 11.1 Income/expense and Profit distribution
 
+Menu path: Accounts > Financial Statement > tab: Profit & Loss
+
+<img width="1267" alt="image" src="https://github.com/user-attachments/assets/dbc68d2f-eaf8-40dc-aec0-64495e393f1a" />
+
 
 # 20 Master data
 ## 20.1 Chart of account
