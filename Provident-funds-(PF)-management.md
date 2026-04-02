@@ -311,6 +311,172 @@ When approved, the following accounting entries are posted automatically:
 <img width="1235" alt="image" src="https://github.com/user-attachments/assets/4cc1ff54-ea4d-43bf-a583-df336cb09615" />
 
 
+## 6.4 Investment encashment
+
+### 6.4.1 Overview
+
+The Investment Encashment process allows users to:
+
+* Encash an investment (maturity or early withdrawal)
+* Calculate receivable amount (Principal + Interest − Tax)
+* Automatically generate:
+> * Income entries (provision reversal + actual income)
+> * Settlement journal (Bank vs Receivable)
+* Post transactions into Trust GL
+
+### 6.4.2 Key Concept
+
+The system separates accounting into two parts:
+
+1. Income Side (Automatic)
+
+Handled via: InvestIncomeDetail
+
+Includes:
+
+* Provisional income (earlier)
+* Provision reversal (during encashment)
+* Actual income recognition
+* Tax deduction
+
+
+2. Settlement Side (Encashment)
+
+Handled via: InvestEncashJournal
+
+
+Entries:
+
+* Dr Bank / Cash
+* Cr Receivable
+
+
+When to Use
+
+Use Investment Encashment when:
+
+* Investment reaches maturity
+* Investment is liquidated early
+* Final proceeds are received
+
+
+Navigation: Fund → Investment → Investment Encashment
+
+
+### 6.4.3 Step-by-Step Process
+
+#### Step 1: Create New Encashment
+* Click Create
+* Select:
+> * Employee Fund Profile
+> * Investment
+
+#### Step 2: Auto-Filled Data
+
+System automatically populates:
+
+* Principal Amount
+* Bank/Cash Account
+* Investment Type
+* Rate and other details
+
+
+#### Step 3: Calculate Amounts
+
+System calculates:
+
+Receivable Amount = Principal + Interest − Tax
+Amount Received   = Receivable Amount
+
+#### Step 4: Verify Values
+
+<html><head></head><body>
+Field | Description
+-- | --
+Principal | Original investment
+Interest | Calculated income
+Tax | TDS/VAT deduction
+Amount Received | Final settlement
+
+</body></html>
+
+
+#### Step 5: Save and approve
+
+## 6.4.4 What Happens on Approval
+
+After approval, system performs:
+
+1. Investment Update
+Marks investment as Encashed
+
+2. Income Processing
+
+System automatically:
+
+A. Reverses provisional income
+BookingType: PROVISION_REVERSAL
+B. Records actual income
+BookingType: ACTUAL
+
+
+3. Settlement Journal Creation
+
+Journal created:
+
+Dr Bank / Cash        → Amount Received
+Cr Receivable         → Amount Received
+
+4. Trust GL Posting
+
+System posts to:
+
+Trust GL (TrustGlTranDetail)
+
+From:
+
+InvestEncashJournal
+
+
+### 6.4.5 Data Flow Summary
+
+Encashment Approved
+        ↓
+Reverse Provisional Income
+        ↓
+Create Actual Income Entries
+        ↓
+Create Settlement Journal
+        ↓
+Post to Trust GL
+
+
+5. Accounting: 
+Income side
+Dr Income Receivable (old)
+Cr Income
+
+Reversed:
+
+Dr Income
+Cr Income Receivable
+
+Actual:
+
+Dr Income Receivable 10,000
+Cr Income            10,000
+
+Tax:
+
+Dr Tax Expense 2,000
+Cr Income Receivable 2,000
+
+
+Settlement side:
+Dr Bank / Cash 108,000
+Cr Receivable  108,000
+
+
 # 7.0 Loan
 
 Loan process overview:
