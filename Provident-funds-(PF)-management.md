@@ -402,6 +402,10 @@ Amount Received | Final settlement
 
 
 #### Step 5: Save and approve
+When saved and approved. The encashment status is changed and related journals are processed. However, the application also checks if there is any unapproved provision/entries in investment income details screen. The system will restrict encashment approval until unaproved provisions are cleared. This prevents accurate reversal of provisions when actual interest/profit is booked in accounts.
+
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/423c1dde-a715-40a9-9a42-965242e22b10" />
+
 
 ## 6.4.4 What Happens on Approval
 
