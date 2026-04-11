@@ -311,17 +311,55 @@ The **Job Appointments** screen is used to view and maintain created job appoint
 
 # 8.0 On-boarding
 
+Onboarding starts after the job appointment is issued. The onboarding process is controlled by onboarding checklist setup and employee onboarding checklist records.
 
-## 8.1 On-boarding configuration
+## 8.1 Onboarding configuration
 
+Before onboarding can be tracked for employees, configure the onboarding checklist master data.
 
-## 8.2 On-boarding Tasks generation
+Create the onboarding activities from the **Onboard Activities** screen. Each activity represents one onboarding item, such as asset handover, document collection, access setup, or orientation. An activity can also be marked as equipment-related if applicable.
 
+Create onboarding checklist timing from the **Onboard Chklist Times** screen. The timing defines how many days from the planned hire or joining date the activity should be completed.
 
-## 8.3 On-boarding task tracking
+Create an onboarding checklist profile from the **Onboard Chklist Profiles** screen. Add the required onboarding checklist lines under the profile. Each line connects an onboarding activity with its timing, action owner, additional information, and active status.
 
+The onboarding checklist profile is then linked with the hiring configuration. When onboarding is created for an employee, the system uses the configured checklist profile to prepare the employee’s onboarding task lines.
+
+## 8.2 Onboarding task generation
+
+Open the **Onboard checklist for employees** screen and create a new onboarding checklist for the appointed employee.
+
+Select the job appointment. The system fills the employee profile from the job appointment and sets the planned joining date from the employee profile.
+
+After the job appointment and planned joining date are available, click **Refresh** in the checklist line table. The system loads the onboarding checklist lines from the configured checklist profile and creates employee-specific onboarding task lines.
+
+For each generated line, the system calculates the planned completion date from the planned joining date and the checklist timing setup. If an action owner is configured in the checklist line, the system also assigns that owner to the employee onboarding task line.
+
+When the employee onboarding checklist is saved, the system generates an onboarding activity number and marks the related job appointment as **Onboard planned**.
+
+## 8.3 Onboarding task tracking
+
+Use the **Onboard checklist for employees** screen to track onboarding tasks for the appointed employee.
+
+Each onboarding task line represents one activity that must be completed for the employee. The checklist line shows the onboarding activity, description, action owner, planned completion date, actual completion date, and assigned owner.
+
+To update task progress, open the employee onboarding checklist and edit the relevant checklist line. Enter the actual completion date when the task is completed. The checklist can be saved and updated as onboarding progresses.
+
+When onboarding is fully completed, update the onboarding completion date in the employee onboarding checklist header.
+
+If the employee onboarding checklist is deleted, the system resets the related job appointment so that **Onboard planned** is no longer marked.
 
 ## 8.4 Joining report
+
+The joining report is recorded from the **Hired joining reports** screen.
+
+Create a joining report when the appointed employee actually joins. Select the employee profile and enter the actual joining date. The system generates the joining report number and report date when the record is saved.
+
+After the joining report is saved, the system updates the employee profile with the actual joining date and changes the employee status to **Active employment**. The system also updates the employee’s job position as filled.
+
+If a joining report is deleted, the system reverses the joining update. The employee profile is returned to **Not joined yet**, the actual joining date is cleared, and the job position is moved back to fill-in-progress status.
+
+
 
 
 # 20.0 Master Data and Systems Configuration
