@@ -90,16 +90,223 @@ The candidates will be selected or put in pipelines (waiting list) from the next
 ## 6.2 Approval of selected candidates
 
 
+After the selection decision is completed, the selected candidates must be approved before the hiring process continues to job offer and appointment.
+
+### Selection record
+
+Open the **Selections** screen and select the required selection record.
+
+The selection record contains:
+
+| Field | Description |
+| --- | --- |
+| Selection no | Auto-generated selection number |
+| Selection date | Date of the selection record |
+| Hiring request | Hiring request linked with the selection |
+| Hiring plan | Hiring plan linked with the selection |
+| Pipeline selection | Indicates whether this is a pipeline selection |
+| Process state | Current approval status of the selection |
+
+### Candidate lines
+
+Each candidate line contains:
+
+| Field | Description |
+| --- | --- |
+| Job application | Candidate application record |
+| Hiring request line | Position/request line for which the candidate is selected |
+| Selection decision | Final selection, pipeline, or rejected |
+| Score | Average interview assessment score |
+| Selection date | Candidate selection date |
+| Salary amount | Proposed salary amount |
+| Other benefits | Proposed benefits or additional offer details |
+| Comment | Selection notes or remarks |
+| Job offer | Linked job offer, if created |
+| Job appointment | Linked job appointment, if created |
+
+### Selection decisions
+
+| Decision | Meaning |
+| --- | --- |
+| Final selection | Candidate is selected for the position |
+| Pipeline | Candidate is kept in the waiting list for later use if the selected candidate declines or does not continue |
+| Rejected | Candidate is not selected |
+
+### Validation rules
+
+Before saving, the system validates the candidate lines:
+
+- A candidate marked as **Final selection** must be linked with a hiring request line.
+- The system does not allow more than one **Final selection** candidate for the same hiring request line.
+- Candidate lines must have a valid hiring request line and selection decision.
+
+### Direct approval
+
+If workflow is not used, approval can be completed directly from the **Selections** list.
+
+Steps:
+
+1. Open the **Selections** screen.
+2. Select a selection record with **Draft** process state.
+3. Click **Approve**.
+4. The system changes the process state from **Draft** to **Approved**.
+
+### Workflow approval
+
+If an **Employee Selection** workflow is configured, approval is completed through workflow.
+
+Steps:
+
+1. Open the selection record.
+2. Review the candidate lines and selection decisions.
+3. Click **Initiate Workflow**.
+4. The system creates workflow tasks for the configured approvers.
+5. The process state changes to **Approval in Progress**.
+6. While the workflow is in progress, the selection record becomes read-only.
+7. The workflow task table shows assigned approvers, task status, action date, comments, and workflow status.
+8. After workflow completion, the selection is approved through the workflow process.
+
+### System updates after selection
+
+When a non-pipeline selection is created, the system links the selection with the related hiring request.
+
+When a candidate is linked to a hiring request line, the system also updates that hiring request line with the selected candidate.
+
+If all hiring request lines under the hiring request have selected candidates, the system closes the hiring request for further selection and hiring plan generation
+
+
 # 7.0 Job Offer and Job Appointment
 
 
 ## 7.1 Job offer
 
+After the selected candidate is approved, HR can create the job offer from the **Job Offers** screen.
+
+### Create job offer
+
+Click **Create** to open a new job offer. Select the company first, then select the approved candidate from the **Selection candidate** field.
+
+The system only loads candidates whose selection is already **Approved** and whose selection decision is **Final selection**.
+
+When the selection candidate is selected, the system automatically fills in the candidate name, hiring request line, negotiated salary, and other benefit information from the selection record.
+
+When the hiring request line is selected, the system fills in the company, operating location, and department from the related job position.
+
+Review the offer information and enter the required offer details, such as employee grade, sub grade, total annual salary, monthly gross salary, other benefits, and last joining date. Additional benefit lines can be added from the benefit table if required.
+
+### Save job offer
+
+New job offers are created with **Not offered yet** status and **Approved** process state.
+
+After saving the job offer, the system links the offer with the selected candidate and also updates the related hiring request line with the job offer information.
+
+### Generate offer letter
+
+To generate the offer letter:
+
+1. Go to the **Job Offers** list.
+2. Select the job offer.
+3. Click **Offer Letter**.
+
+### Update offer status
+
+After the offer is communicated to the candidate, use **Update Offer Status** from the **Job Offers** list to update the candidate response.
+
+The available statuses are:
+
+- **Not offered yet**
+- **Offered**
+- **Accepted**
+- **Joined**
+- **Declined**
+
+A status note can also be entered during this update.
+
+### Next steps
+
+If the candidate accepts the offer, the offer can be used for employee profile creation and then job appointment.
+
+If the candidate declines the offer, the system removes the selected candidate from the hiring request line. If pipeline candidates are available, the hiring request is opened for pipeline selection. If no pipeline candidate is available, the hiring request is opened for a new hiring plan
+
 
 ## 7.2 Job Offer approval
 
+Job offer approval is managed through the job offer **Process state**. A new job offer is created in **Draft** state.
+
+If a **Job Offer** workflow is configured, the job offer must be submitted to workflow for approval. If no Job Offer workflow is configured, the job offer can be approved directly from the **Job Offers** list.
+
+### Workflow approval
+
+Open the job offer record and review the offer details.
+
+Click **Initiate Workflow** to submit the job offer for approval. The system saves the job offer, creates workflow tasks for the configured approvers, and changes the process state to **Approval in Progress**.
+
+While the job offer is in **Approval in Progress** state, the job offer record becomes read-only. The workflow task table shows the approval steps, approvers, task status, action date, comments, and workflow status.
+
+After the workflow is completed, the job offer process state becomes **Approved**.
+
+### Direct approval
+
+If no **Job Offer** workflow is configured, the system shows the **Approve** action in the **Job Offers** list.
+
+To approve directly:
+
+1. Open the **Job Offers** screen.
+2. Select a job offer in **Draft** state.
+3. Click **Approve**.
+4. The system changes the process state from **Draft** to **Approved**.
+
+### After approval
+
+After the job offer is approved, HR can generate the offer letter and communicate the offer to the candidate.
+
+The next step is to update the offer status from the **Job Offers** list using **Update Offer Status**. The offer status can be updated as **Offered**, **Accepted**, **Declined**, or other available offer statuses based on the candidate response.
+
+If the candidate accepts the offer, the offer can be used to create the employee profile and job appointment. If the candidate declines the offer, the system removes the selected candidate from the hiring request line and reopens the hiring request for pipeline selection or a new hiring plan, depending on whether pipeline candidates are available
+
+
 
 ## 7.3 Job Appointment
+
+Job appointment is created after the candidate accepts the job offer and the employee profile is created.
+
+From the **Job Offers** screen, select the accepted job offer and click **Create Job Appointment**. The system allows job appointment creation only when the job offer status is **Accepted**.
+
+Before creating the job appointment, the employee profile must already exist. If the employee profile is not created, the system shows a message to create the employee profile first.
+
+### Create job appointment
+
+To create the job appointment:
+
+1. Open the **Job Offers** screen.
+2. Select the job offer.
+3. Make sure the job offer status is **Accepted**.
+4. Make sure the employee profile is already created.
+5. Click **Create Job Appointment**.
+6. Review the appointment information.
+7. Save the job appointment.
+
+When the job appointment is created from the job offer, the system automatically fills in the job offer, employee profile, company, appointment date, hiring request line, onboarding planned status, and selected candidate.
+
+### System updates after saving
+
+After the job appointment is saved, the system automatically generates the appointment number.
+
+The system also updates the related records:
+
+- The selected candidate is linked with the job appointment.
+- The employee profile is marked as job appointment issued.
+- The hiring request line is linked with the job appointment.
+
+### Onboarding link
+
+When the job appointment is saved, the system checks the hiring rule configuration for the employee’s job profile.
+
+If an onboarding checklist profile is configured in the hiring rule, the system prepares onboarding checklist information for the appointed employee.
+
+### Job Appointments screen
+
+The **Job Appointments** screen is used to view and maintain created job appointments. The list shows the appointment number, appointment date, hiring request line, company, and onboarding planned status
 
 
 # 8.0 On-boarding
