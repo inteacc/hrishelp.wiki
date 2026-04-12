@@ -42,17 +42,118 @@ This plan can be fine-tuned by the authorized user.
 <img width="1786" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/17621480-bf34-4ca5-aafc-5e73eb7d986f">
 
 
-# 4.0 Hiring process steps tracker
-Hiring steps in the hiring plan are generated automatically when a hiring plan is created. It is created based on the hiring plan configuration used. when a hiring plan is created the first activity is updated as "ready for action" = true while all other action items are updated as false. When a user updates the finish date of the activity, it automatically updates the next action "ready for action" and brings in the "toDo" list of the HR coordinator.
+# 4.0 Hiring Process Tracking
 
 
-When the user loads this screen, the system automatically displays only those tasks which is owned by the user as HR coordinator and it is ready for action by default.
+Hiring process tracking is driven by the **On/Offboard Activity**, **On/Offboard Checklist**, **Process Map**, and **Employee On/Offboard Activity Status** setup.
 
+This setup controls which activities are generated for an employee, who owns each activity, when each activity should start and finish, and how the activity moves through the task status lifecycle.
 
-<img width="1796" alt="image" src="https://github.com/inteacc/hrishelp/assets/96451852/2fdd0ba9-2970-4bbe-a4f6-72ef9ee7025b">
+### Activity setup
 
+Create the activity master from the **On/Offboard Activities** screen.
 
-The hiring steps which are not an interview or not a test can be updated directly from the tracker. However, if the hiring plan step is related to an interview or test then the "Update" button will not open the status update screen rather the user will get information that it is not editable directly from the tracker. The completion status is integrated with the status of the respective test scheduled. When all tests of the hiring process step are complete, the hiring process step status will automatically be updated.
+Each activity is defined as either:
+
+- **Onboard**
+- **Offboard**
+
+For hiring, the system uses activities marked as **Onboard**.
+
+An activity can be configured as a normal activity or as an interview-related activity. If the activity is interview-related, an interview profile can be assigned in the checklist line.
+
+Activities also define how sequencing works:
+
+- **Depend on effective date**: the activity schedule is based on a key date, such as planned joining date for onboarding.
+- **Depend on other activities**: the activity can start only after the selected predecessor activities are completed.
+
+If an activity depends on other activities, add the predecessor activities in the dependent activity list.
+
+### Checklist setup
+
+Create the process template from the **On/Offboard Checklists** screen.
+
+For hiring onboarding, create a checklist with **Onboard** type. Add the checklist lines in the required sequence.
+
+Each checklist line defines:
+
+- The onboarding activity to perform.
+- The sequence of the activity.
+- The standard duration in days.
+- The days from the previous activity or base date.
+- The action owner.
+- The interview profile, if the activity is interview-related.
+
+The checklist line timing is used to calculate planned start and planned finish dates when employee activity status records are generated.
+
+### Process map setup
+
+Use the **Onboard Process Map** screen to connect an onboarding checklist with the employee group and company.
+
+The onboard process map is maintained by:
+
+- Company
+- Employee group
+- Onboard checklist
+
+Click **Refresh** to create missing company and employee group combinations. Then use **Update** to assign the correct onboard checklist to the selected process map rows.
+
+During hiring, the system uses this map to decide which onboarding checklist should be generated for the appointed employee.
+
+### Activity status generation
+
+When a **Job Appointment** is saved, the system checks the appointed employee’s company and employee group.
+
+If an **Onboard Process Map** exists for that company and employee group, and the map has an onboard checklist assigned, the system loads the checklist lines and creates employee-specific activity status records.
+
+Each generated activity status record is linked with:
+
+- Employee profile
+- Onboard activity
+- Onboard type
+- Action owner
+- Interview profile, if applicable
+- Planned start date
+- Planned finish date
+- Task status
+
+If the activity depends on other activities, the task status is set to **Waiting for other action**.
+
+If the activity does not depend on other activities, the task status is set to **Ready to start**.
+
+If the employee profile has a planned joining date, the system calculates planned dates from that planned joining date, the checklist line offset, and the standard duration.
+
+After onboarding activity status records are generated, the related job appointment is marked as **Onboard planned**.
+
+### Activity status tracking
+
+Use the **Employee On/Offboard Activity Status** screen to track the generated hiring onboarding tasks.
+
+The task status lifecycle is:
+
+- **Waiting for other action**
+- **Ready to start**
+- **In progress**
+- **Complete**
+
+When an action owner starts a ready task, the system changes the task status to **In progress** and sets the actual start date.
+
+When a task is completed, the system sets the actual finish date, changes the task status to **Complete**, and stores the username of the user who completed it.
+
+If a completed task is a predecessor for other activities, the system checks the dependent activities. When all predecessor activities are complete, the dependent task is moved to **Ready to start**.
+
+The system can also recalculate the dependent task’s planned start and planned finish dates from the latest predecessor finish date, the checklist line offset, and the standard duration.
+
+### Role-based tracking
+
+The activity status screen supports different tracking views depending on the user role.
+
+- **Action owner** can start and update assigned tasks.
+- **Manager** can assign or review tasks for employees under the manager.
+- **HR business partner** can track tasks for employees under the HRBP scope.
+- **HR** can track tasks for authorized companies.
+
+The screen can be filtered by task status so users can focus on waiting, ready, in-progress, or completed activities
 
 
 # 5.0 Interview and assessment
