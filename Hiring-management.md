@@ -49,7 +49,7 @@ Hiring process tracking is driven by the **On/Offboard Activity**, **On/Offboard
 
 This setup controls which activities are generated for an employee, who owns each activity, when each activity should start and finish, and how the activity moves through the task status lifecycle.
 
-### Activity setup
+## 4.1 Activity setup
 
 Create the activity master from the **On/Offboard Activities** screen.
 
@@ -69,9 +69,13 @@ Activities also define how sequencing works:
 
 If an activity depends on other activities, add the predecessor activities in the dependent activity list.
 
-### Checklist setup
+## 4.2 Checklist setup
 
 Create the process template from the **On/Offboard Checklists** screen.
+
+Menu path: Master data > Organization / On/Offboard checklist
+
+<img width="1261" alt="image" src="https://github.com/user-attachments/assets/b7857896-640d-456c-8249-1d7ea3fd3d86" />
 
 For hiring onboarding, create a checklist with **Onboard** type. Add the checklist lines in the required sequence.
 
@@ -86,7 +90,7 @@ Each checklist line defines:
 
 The checklist line timing is used to calculate planned start and planned finish dates when employee activity status records are generated.
 
-### Process map setup
+## 4.3 Process map setup
 
 Use the **Onboard Process Map** screen to connect an onboarding checklist with the employee group and company.
 
@@ -100,7 +104,7 @@ Click **Refresh** to create missing company and employee group combinations. The
 
 During hiring, the system uses this map to decide which onboarding checklist should be generated for the appointed employee.
 
-### Activity status generation
+## 4.4 Activity status generation
 
 When a **Job Appointment** is saved, the system checks the appointed employee’s company and employee group.
 
@@ -125,7 +129,7 @@ If the employee profile has a planned joining date, the system calculates planne
 
 After onboarding activity status records are generated, the related job appointment is marked as **Onboard planned**.
 
-### Activity status tracking
+## 4.5 Activity status tracking
 
 Use the **Employee On/Offboard Activity Status** screen to track the generated hiring onboarding tasks.
 
