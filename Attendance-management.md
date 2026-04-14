@@ -160,12 +160,202 @@ After create the background job rule above, create and schedule Quartz job as ex
 For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
 
 Here is a simple two steps process
-### 8.1 Create a work schedule 
+### 8.1 Employee Schedule Assignment and Work Calendar Update 
 ### 8.2 Generate a work calendar
 
 Select the "Workshift" view or "Day type" view. Then select the year and month to display 1 full-month's data:
 
-## 8.1 Employee work calendar schedule
+## 8.1 Employee Schedule Assignment and Work Calendar Update
+
+## Overview
+
+Employee attendance is calculated using historical schedule data stored in `EmplScheduleAssignment`.
+
+The schedule assignment history is used by the work calendar update procedure to decide which work shift, roster/rotation rule, holiday calendar, and attendance tracking type should apply from a specific effective date.
+
+This design allows attendance to be recalculated correctly when employee schedule settings change over time.
+
+## Main Concepts
+
+### Employee Profile
+
+The Employee Profile stores the current schedule-related values, such as:
+
+- Work Shift
+- Work Shift Rotated
+- Work Shift Rotate Rule
+- Schedule Work Calendar
+- Holiday Calendar
+- Attendance Tracking Type
+- Related effective dates
+
+### Empl Schedule Assignment
+
+`Empl Schedule Assignment` stores the effective-dated schedule history for an employee.
+
+Each row represents a schedule state from `Effective Date From`.
+
+The work calendar update process reads these rows to determine which schedule applies on each duty date.
+
+### Work Calendar
+
+The work calendar stores generated or manually planned daily work calendar rows for employees.
+
+For roster employees, the work calendar may be planned manually by month. In that case, automatic regeneration must be controlled carefully so manual planning is not overwritten unexpectedly.
+
+## Schedule Change Logging
+
+When schedule-related data is changed in Employee Profile, the system writes an entry into `Empl Schedule Assignment`.
+
+Schedule-related fields include:
+
+- Work Shift
+- Work Shift Rotated
+- Work Shift Rotate Rule
+- Schedule Work Calendar
+- Work Shift Effective Date
+- Holiday Calendar
+- Holiday Calendar Effective Date
+- Attendance Tracking Type
+- Attendance Tracking Type Effective Date
+
+## Effective Date Behavior
+
+### Value Change With Effective Date
+
+If a value changes together with its effective date, the system treats it as a new historical schedule change.
+
+Example:
+
+- Existing work shift: `A`
+- Existing effective date: `2026-03-01`
+- New work shift: `B`
+- New effective date: `2026-04-02`
+
+Result:
+
+- The old row remains for `2026-03-01`
+- A new row is created or updated for `2026-04-02`
+
+This preserves schedule history over time.
+
+### Effective Date Only Change
+
+If only the effective date changes and the schedule value does not change, the system treats this as a correction of the effective date.
+
+Example:
+
+- Existing work shift: `B`
+- Existing effective date: `2026-04-02`
+- New effective date: `2026-04-05`
+- Work shift remains `B`
+
+Result:
+
+- The existing assignment row is moved from `2026-04-02` to `2026-04-05`, when possible
+
+This avoids keeping an incorrect historical date when the user is only correcting the effective date.
+
+## Work Calendar Regeneration
+
+The system may regenerate the employee work calendar after schedule changes, but only under controlled conditions.
+
+### Non-Roster Employees
+
+For non-roster employees, the work calendar can be automatically regenerated when schedule changes affect the calendar.
+
+This applies when the employee is not using roster/rotation planning.
+
+The regeneration is:
+
+- Employee-specific
+- Started from the affected effective date
+- Limited to the employee’s maximum existing work calendar date
+- Capped at the current year end
+- Blocked if payroll is already ready for payment
+
+### Roster Employees
+
+For roster employees, automatic work calendar regeneration is skipped.
+
+Roster employees are identified by:
+
+- `Work Shift Rotated = true`
+
+Reason:
+
+Roster employees are normally planned by month. Users may manually position the effective date so that one shift ends on a specific weekday and the next shift starts on the following day.
+
+Automatic regeneration could overwrite or disturb this planned monthly roster. Therefore, the system logs the schedule history but does not automatically regenerate the work calendar for roster employees.
+
+Users should apply the work calendar from the work calendar screen after verifying the correct effective date and rotation alignment.
+
+## Switching Between Roster and Non-Roster
+
+### Roster to Non-Roster
+
+When an employee is changed from roster to non-roster:
+
+- The schedule assignment history is updated
+- The employee is now treated as non-roster
+- The work calendar can be automatically regenerated from the work shift effective date
+- Payroll readiness and date range rules still apply
+
+### Non-Roster to Roster
+
+When an employee is changed from non-roster to roster:
+
+- The schedule assignment history is updated
+- Automatic work calendar regeneration is skipped
+- The roster should be applied from the work calendar screen after the user confirms the effective date and rotation alignment
+
+## Payroll Protection
+
+Before automatic work calendar regeneration, the system checks whether payroll is ready for payment.
+
+If payroll is ready for payment for the affected period, the work calendar update is skipped.
+
+This prevents changes to attendance-related calendar data after payroll has reached a protected stage.
+
+## Work Calendar Date Range
+
+When automatic regeneration is allowed, the system determines the range as follows:
+
+- `dateFrom` = affected effective date
+- If the effective date was changed, `dateFrom` = earlier of old effective date and new effective date
+- `dateTo` = maximum existing duty date in the employee’s work calendar
+- `dateTo` cannot be later than the current year end
+- If the employee has no existing work calendar rows, regeneration is skipped
+- If `dateTo` is earlier than `dateFrom`, regeneration is skipped
+
+## Recommended User Process
+
+### For Non-Roster Employees
+
+1. Update the work shift or related schedule data.
+2. Set the correct effective date.
+3. Save the employee profile.
+4. The system logs the schedule assignment history.
+5. If allowed, the system updates the work calendar automatically.
+
+### For Roster Employees
+
+1. Update the roster/rotation-related schedule data.
+2. Set the intended effective date.
+3. Save the employee profile.
+4. The system logs the schedule assignment history.
+5. Open the work calendar screen.
+6. Review the monthly roster alignment.
+7. Apply or regenerate the work calendar from the work calendar screen when the effective date and rotation alignment are correct.
+
+## Important Notes
+
+- `EmplScheduleAssignment` is not only an audit log. It is used by the attendance work calendar update process.
+- Each employee can have only one assignment row for the same effective date.
+- If two changes are saved with the same effective date, the existing row for that date is updated.
+- To preserve separate historical changes, use distinct effective dates.
+- Roster employee calendar generation should be handled from the work calendar screen, not automatically from Employee Profile save
+
 
 ### 8.1.1 Multiple optional filters to maintain the work calendar easily.
 
