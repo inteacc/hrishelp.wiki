@@ -158,7 +158,9 @@ Make all related changes in the following screen:
 #### Attendance > Empl Schedule Data Change
 
 Select the employee and click the button related to the data you want to change.
-<img width="1254" alt="image" src="https://github.com/user-attachments/assets/99066732-09de-480b-83c8-4f3b01156642" />
+
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/03ac043b-9731-4f26-b822-ed96d99fa86c" />
+
 
 Once saved, this change will save data in two different places in the database:
 #### Employee Profile
