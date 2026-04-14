@@ -141,31 +141,28 @@ You will see all the records have been generated
 
 
 # 8.0 Work calendar
-The HR admin user(s) should create work calendar for the upcoming month9s) or for the full year with a very simple steps or this can be scheduled as background job in Quartz module.
+The HR admin user(s) should create work calendar for the upcoming months) or for the full year with a very simple steps or this can be scheduled as background job in Quartz module.
 
-1 - Through Work schedule
-Step 1: Create the default work calendar - Employee work calendar schedule
-Step 2: Process the work calendar
-
-2 - Through background job
-Schedule a crob job under Quartz module
-
-<img width="1346" alt="image" src="https://github.com/user-attachments/assets/1ab64084-541e-441e-8834-d7ba1cc76f63">
-
-
-After create the background job rule above, create and schedule Quartz job as explained in [admin module](https://github.com/inteacc/hrishelp/wiki/System-administration-and-technical-guide#30-background-job)
-
-
-
-For employees who are marked as "Schedule work calendar" in the Employee profile (tab: Leave and attend config), an automated work calendar can be scheduled and maintained from time to time. This work calendar will give the flexibility to change the work shift, or roster if any, change weekends of the employees, etc.
+The Work Calendar is maintained only for those employees who has "Schedule work calendar" active in employee profile.
 
 Here is a simple two steps process
 ### 8.1 Employee Schedule Assignment and Work Calendar Update 
-### 8.2 Generate a work calendar
+### 8.2 Generate and Maintain the Work Calendar
 
 Select the "Workshift" view or "Day type" view. Then select the year and month to display 1 full-month's data:
 
 ## 8.1 Employee Schedule Assignment and Work Calendar Update
+
+Make all related changes in the following screen:
+
+#### Attendance > Empl Schedule Data Change
+
+Select the employee and click the button related to the data you want to change.
+<img width="1254" alt="image" src="https://github.com/user-attachments/assets/99066732-09de-480b-83c8-4f3b01156642" />
+
+Once saved, this change will save data in two different places in the database:
+#### Employee Profile
+#### Empl Schedule Assignment
 
 ## Overview
 
@@ -357,7 +354,9 @@ When automatic regeneration is allowed, the system determines the range as follo
 - Roster employee calendar generation should be handled from the work calendar screen, not automatically from Employee Profile save
 
 
-### 8.1.1 Multiple optional filters to maintain the work calendar easily.
+## 8.2 Work Calendar
+
+### 8.2.1 Multiple optional filters to maintain the work calendar easily.
 
 <img width="871" alt="image" src="https://github.com/user-attachments/assets/7eb792c1-06fc-41fd-9496-0e3ee1ca1243" />
 
@@ -370,66 +369,16 @@ When automatic regeneration is allowed, the system determines the range as follo
 And then save to execute to step 2 below:
 
 
-### 8.1.2 Update Shifts
-
-### 8.1.3 Update day types
-
-### 8.1.4 Import/Upload from excel
-
-### 8.1.5 Export to excel
-
-
-## 8.2 Process employee work calendar schedule
+## 8.2.2 Process employee work calendar schedule
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/1ce4a6a1-9e01-45d2-ac7e-f86aaff2a02a">
 
 Select the work calendar schedule to be processed and then click on the button "Process". This will generate individual employee's daily work schedule as per the default work-shift defined for the employees by integrating the holiday calendar.
 
 
-## 8.3 Changes to work-shift and weekend
-Use the employee work calendar screen to visualize in a monthly table.
+## 8.2.3 Work calendar view
 
-<img width="1425" alt="image" src="https://github.com/user-attachments/assets/e743cbc5-efa5-4dcb-8994-2412d16ba0d5">
-
-
-If you need to change to one or more employees weekend of shift, simply select them (check box) and click on the respective button to popup the selection option. Once you confirm, the will update the respective employee's work calendar.
-
-<img width="738" alt="image" src="https://github.com/user-attachments/assets/8de67688-143d-4bf5-843f-bcef2665a7c1">
-
-As employees are transferred from one company to another, one operating location to another or even departments, this may require changes in work shift, rotation rule, work schedule, or even holiday calendar e.g. number of weekends in a week etc.
-
-### 8.3.1 Change in workshift
-In this example, the employee's workShift has been changed with effect from 05 Jan 2026.
-
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/d57cbee8-3baf-4184-ac9b-d10dced22d55" />
-
-When you save the changes, and if you go to the EmplScheduleAssignment table, you will see the following log:
-
-path: Attendance > Empl Schedule Assignments
-You will find all the change history in employee master data regarding wprkshift, Holiday calendar etc. with effective date.
-
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/1acaff01-bebd-454e-9e97-1104c67c154f" />
-
-Now go to Work Calendar, after you override with default for the employee, the calendar will reflect exactly how it is supposed to be with the effective dates:
-
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/80e249c0-308c-48b3-8854-9e4828c37fef" />
-
-
-If you run Attendance summary daily, it will reflect the new schedule based on the effective date too.
-
-### 8.3.2 Change in Holiday calendar
-Change the holiday calendar of the employee with effective date say 15 Jan 2025. e.g. earlier the employee had 1 weekend and as per new holiday calendar assigned have 2 weekend days in a week. 
-
-<img width="898" alt="image" src="https://github.com/user-attachments/assets/a2e0a08b-d354-4525-a149-25e5b6d3702e" />
-
-change reflected in Work Calendar:
-
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/3c19cb11-b8bc-40d7-bcd5-55851d04290f" />
-
-
-## 8.4 Work calendar view
-
-### 8.4.1 New employee with "Schedule work calendar"
+### New employee with "Schedule work calendar"
 If any employee is joined in any day of the month as below:
 
 <img width="1600" alt="image" src="https://github.com/user-attachments/assets/6eb32fa7-e596-4b99-9c18-703855ce14ff" />
@@ -446,12 +395,12 @@ After you override the default work calendar of this employee where the workshit
 
 
 
-### 8.4.1 Workshift view
+### 8.2.4 Workshift view
 Select employee(s) and then click to update the current workshift to the workshift you select.
 
 <img width="1426" alt="image" src="https://github.com/user-attachments/assets/69da2c68-427d-4fb7-ab4b-38ed5109b1b6">
 
-### 8.4.2 Weekend view
+### 8.2.5 Weekend view
 Select employee(s) and then click to update the current work-day or weekend to the day type you select.
 
 <img width="1425" alt="image" src="https://github.com/user-attachments/assets/107991fa-064d-446c-a535-a0fb63d52001">
