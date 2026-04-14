@@ -163,8 +163,8 @@ Select the employee and click the button related to the data you want to change.
 
 
 Once saved, this change will save data in two different places in the database:
-#### Employee Profile
-#### Empl Schedule Assignment
+* Employee Profile
+* Empl Schedule Assignment
 
 ## Overview
 
