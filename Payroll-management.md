@@ -382,24 +382,30 @@ Create the rule for each employee category as it may vary even further e.g. Empl
 <img width="1479" alt="image" src="https://github.com/user-attachments/assets/04cfe56e-e532-44c6-84b7-114b28edbf02" />
 
 
-### 9.2 Leave encashment order
+### 9.2 Allowance Rate
+Create/Maintain Allowance Rate for Leave Encashment.
+
+<img width="1258" alt="image" src="https://github.com/user-attachments/assets/b22317b1-6185-4180-b2ae-5b5851d9ee97" />
+
+
+### 9.3 Leave encashment order
 
 Create encashment order to process the payment.
 
 <img width="1484" alt="image" src="https://github.com/user-attachments/assets/d73a4126-829e-46a4-ad30-4dbae394c00e" />
 
-### 9.3 Leave encashment calc
+### 9.4 Leave encashment calc
 
 <img width="1480" alt="image" src="https://github.com/user-attachments/assets/d442f42d-99b5-4e09-b447-c112a8acc157" />
 
 
-### 9.4 Leave encashment payment
+### 9.5 Leave encashment payment
 After the leave encashment calculation is done and approved, it is ready for creation of payment by the authorized user(s).
 
 <img width="1494" alt="image" src="https://github.com/user-attachments/assets/78c917d0-20eb-45bc-ba08-fbc3687c88f4" />
 
 
-### 9.5 Configuration of Leave encash rule
+### 9.6 Configuration of Leave encash rule
 
 Maintain the rules in "Payroll rule" of the company.
 
@@ -409,10 +415,10 @@ The payment can be integrated with the regular payroll process that automaticall
 
 If the separate payment option is selected in the payroll rule, it will not be included in the payroll calculation, will be ready for payment outside the payroll.
 
-### 9.6 Leave encashment - Allowance Rate
+### 9.7 Leave encashment - Allowance Rate
 If you want to process leave encashment with salary, you have to maintain specific Allowance Rate for leave Encashment.
 
-### 9.7 Calc Method
+### 9.8 Calc Method
 The calculation method of leave encashment is driven through the following sequence.
 1) If Allowance Rate for Leave Encashment is maintained (with AllowanceCalcOn.LeaveEncasDays), the system automatically picks the calc method defined there for the respective employee category and employee group. 
 
