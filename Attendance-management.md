@@ -662,6 +662,9 @@ Go to Attend Config to maintain at Operating location level (Master data > Leave
 
 <img width="1764" alt="image" src="https://github.com/user-attachments/assets/963b9986-0926-4c7a-b791-d021787f5fa5">
 
+## 22.4 Attendance Tracking type and Attendance summary
+When the selected option is Manual Attendance Exception only, at the time of processing the daily attendance summary, the system considers every working day "Present" unless otherwise manually entered.
+
 
 # 24.0 Late and absent penalty
 Define the late and absent penalty (or no penalty) at the employee category & employee group level:
