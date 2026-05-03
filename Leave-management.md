@@ -246,195 +246,207 @@ Here, let's discuss what those fields mean.
 
 
 
-<h1 data-section-id="7203kd" data-start="254" data-end="316">10.2.4.1 Leave Entitlement Calculation (Entitle Calc Method)</h1>
-<hr data-start="318" data-end="321">
-<h2 data-section-id="v7scl5" data-start="323" data-end="337">1. Overview</h2>
-<p data-start="339" data-end="422">The <strong data-start="343" data-end="371">Leave Entitlement Engine</strong> in the system is controlled by two key parameters:</p>
-<ul data-start="424" data-end="572">
-<li data-section-id="x6y0vb" data-start="424" data-end="491">
-<strong data-start="426" data-end="449">ENTITLE_CALC_METHOD</strong> → Defines <em data-start="460" data-end="466">when</em> entitlement is applied
-</li>
-<li data-section-id="sm45v7" data-start="492" data-end="572">
-<strong data-start="494" data-end="528">LEAVE_ENTITLE_CALC_METHOD_RULE</strong> → Defines <em data-start="539" data-end="544">how</em> entitlement is calculated
-</li>
-</ul>
-<p data-start="574" data-end="634">Together, they form a <strong data-start="596" data-end="633">complete entitlement policy model</strong>.</p>
-<hr data-start="636" data-end="639">
-<h2 data-section-id="145w99q" data-start="641" data-end="699">2. Entitlement Calculation Method (ENTITLE_CALC_METHOD)</h2>
-<h3 data-section-id="a3fmzk" data-start="701" data-end="720">Enum Definition</h3>
-<ul data-start="722" data-end="812">
-<li data-section-id="1dd17d" data-start="722" data-end="740">
-IMMEDIATE (10)
-</li>
-<li data-section-id="htlfvp" data-start="741" data-end="766">
-PRO_RATA_MONTHLY (20)
-</li>
-<li data-section-id="1p0d1g0" data-start="767" data-end="794">
-SWITCH_AFTER_EVENT (30)
-</li>
-<li data-section-id="k7zs0i" data-start="795" data-end="812">
-YEAR_END (40)
-</li>
-</ul>
-<hr data-start="814" data-end="817">
-<h3 data-section-id="1glda6y" data-start="819" data-end="841">2.1 IMMEDIATE (10)</h3>
-<p data-start="843" data-end="920"><strong data-start="843" data-end="858">Description</strong><br data-start="858" data-end="861">
-Full entitlement is granted at the start of the leave year.</p>
-<p data-start="922" data-end="934"><strong data-start="922" data-end="934">Behavior</strong></p>
-<ul data-start="935" data-end="991">
-<li data-section-id="r0jj6u" data-start="935" data-end="970">
-No dependency on service length
-</li>
-<li data-section-id="1hyln4c" data-start="971" data-end="991">
-No accrual logic
-</li>
-</ul>
-<p data-start="993" data-end="1021"><strong data-start="993" data-end="1003">Result</strong><br data-start="1003" data-end="1006">
-ENTITLED = FULL</p>
-<hr data-start="1023" data-end="1026">
-<h3 data-section-id="1lx1rph" data-start="1028" data-end="1057">2.2 PRO_RATA_MONTHLY (20)</h3>
-<p data-start="1059" data-end="1113"><strong data-start="1059" data-end="1074">Description</strong><br data-start="1074" data-end="1077">
-Leave is earned gradually over time.</p>
-<p data-start="1115" data-end="1127"><strong data-start="1115" data-end="1127">Behavior</strong></p>
-<ul data-start="1128" data-end="1171">
-<li data-section-id="7kn3yn" data-start="1128" data-end="1171">
-Based on:
-<ul data-start="1142" data-end="1171">
-<li data-section-id="ex2qaz" data-start="1142" data-end="1152">
-Months
-</li>
-<li data-section-id="1sb87k6" data-start="1155" data-end="1171">
-Working days
-</li>
-</ul>
-</li>
-</ul>
-<p data-start="1173" data-end="1208"><strong data-start="1173" data-end="1183">Result</strong><br data-start="1183" data-end="1186">
-ENTITLED = ACCUMULATED</p>
-<hr data-start="1210" data-end="1213">
-<h3 data-section-id="11hljjl" data-start="1215" data-end="1246">2.3 SWITCH_AFTER_EVENT (30)</h3>
-<p data-start="1248" data-end="1315"><strong data-start="1248" data-end="1263">Description</strong><br data-start="1263" data-end="1266">
-Entitlement method changes after a defined event.</p>
-<p data-start="1317" data-end="1334"><strong data-start="1317" data-end="1334">Switch Timing</strong></p>
-<ul data-start="1335" data-end="1401">
-<li data-section-id="1xevs4k" data-start="1335" data-end="1366">
-AFTER_JOB_CONFIRMATION (10)
-</li>
-<li data-section-id="1rtjw5z" data-start="1367" data-end="1401">
-AFTER_COMPLETING_ONE_YEAR (20)
-</li>
-</ul>
-<p data-start="1403" data-end="1415"><strong data-start="1403" data-end="1415">Behavior</strong></p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Stage | Method
--- | --
-Before event | Pro-rata
-After event | Full entitlement
+# 📘 10.2.4 Leave Profile Configuration
 
-</div></div>
-<hr data-start="4624" data-end="4627">
-<h2 data-section-id="12c704f" data-start="4629" data-end="4675">9. Year-End Processing Behavior (Important)</h2>
-<p data-start="4677" data-end="4695">For YEAR_END (40):</p>
-<ul data-start="4697" data-end="4901">
-<li data-section-id="19fdast" data-start="4697" data-end="4759">
-No entitlement is calculated during the current leave year
-</li>
-<li data-section-id="ywrjjx" data-start="4760" data-end="4827">
-Entitlement is calculated at the end of the previous leave year
-</li>
-<li data-section-id="1s46vjr" data-start="4828" data-end="4901">
-The calculated value is stored in:<br data-start="4864" data-end="4867">
-DAYS_ENTITLED_AT_PREV_YEAR_END
-</li>
-</ul>
-<p data-start="4903" data-end="4929">During the new leave year:</p>
-<p data-start="4931" data-end="5005">ENTITLED = 0<br data-start="4943" data-end="4946">
-BALANCE = OPENING + DAYS_ENTITLED_AT_PREV_YEAR_END − USED</p>
-<hr data-start="5007" data-end="5010">
-<h2 data-section-id="1a3mta2" data-start="5012" data-end="5052">10. Switch Method Behavior (Detailed)</h2>
-<p data-start="5054" data-end="5082">For SWITCH_AFTER_EVENT (30):</p>
-<ul data-start="5084" data-end="5222">
-<li data-section-id="f1wzmp" data-start="5084" data-end="5142">
-The system evaluates the switch condition per employee
-</li>
-<li data-section-id="2k4lw" data-start="5143" data-end="5222">
-Switch is triggered based on:
-<ul data-start="5177" data-end="5222">
-<li data-section-id="3pb0pf" data-start="5177" data-end="5198">
-Confirmation date
-</li>
-<li data-section-id="e3wkic" data-start="5201" data-end="5222">
-OR Service length
-</li>
-</ul>
-</li>
-</ul>
-<h3 data-section-id="1yohfm2" data-start="5224" data-end="5236">Behavior</h3>
-<ul data-start="5238" data-end="5323">
-<li data-section-id="1mjyn3f" data-start="5238" data-end="5279">
-Before switch → Pro-rata rule applies
-</li>
-<li data-section-id="yp1i38" data-start="5280" data-end="5323">
-After switch → Full entitlement applies
-</li>
-</ul>
-<h3 data-section-id="fh0v9c" data-start="5325" data-end="5338">Important</h3>
-<ul data-start="5340" data-end="5457">
-<li data-section-id="1un9cgv" data-start="5340" data-end="5381">
-Switching happens once per leave year
-</li>
-<li data-section-id="1tm1vt0" data-start="5382" data-end="5457">
-System must ensure:
-<ul data-start="5406" data-end="5457">
-<li data-section-id="r57eat" data-start="5406" data-end="5431">
-No double entitlement
-</li>
-<li data-section-id="oqipjn" data-start="5434" data-end="5457">
-No entitlement loss
-</li>
-</ul>
-</li>
-</ul>
-<hr data-start="5459" data-end="5462">
-<h2 data-section-id="1m6m4tj" data-start="5464" data-end="5490">11. System Dependencies</h2>
-<p data-start="5492" data-end="5531">The entitlement calculation depends on:</p>
-<ul data-start="5533" data-end="5685">
-<li data-section-id="1m4ifwc" data-start="5533" data-end="5558">
-Employee joining date
-</li>
-<li data-section-id="3pb0pf" data-start="5559" data-end="5580">
-Confirmation date
-</li>
-<li data-section-id="ov8l0s" data-start="5581" data-end="5609">
-Leave year configuration
-</li>
-<li data-section-id="1ypwgv9" data-start="5610" data-end="5653">
-Attendance data (for working days rule)
-</li>
-<li data-section-id="1mo4rs8" data-start="5654" data-end="5685">
-Leave profile configuration
-</li>
-</ul>
-<hr data-start="5687" data-end="5690">
-<h2 data-section-id="h3iqcb" data-start="5692" data-end="5720">12. Leave Balance Formula</h2>
-<p data-start="5722" data-end="5759">Final leave balance is calculated as:</p>
-<p data-start="5761" data-end="5788">BALANCE_DAYS =<br data-start="5775" data-end="5778">
- OPENING</p>
-<ul data-start="5789" data-end="5951">
-<li data-section-id="12b4bq9" data-start="5789" data-end="5801">
-ENTITLED
-</li>
-<li data-section-id="1yi2wl" data-start="5802" data-end="5836">
-DAYS_ENTITLED_AT_PREV_YEAR_END
-</li>
-<li data-section-id="1mijx5m" data-start="5837" data-end="5951">
-ADJUSTMENT<br data-start="5849" data-end="5852">
-− LEAVE_APPROVED<br data-start="5868" data-end="5871">
-− INPROCESS_DAYS<br data-start="5887" data-end="5890">
-− DAYS_ENCASHED<br data-start="5905" data-end="5908">
-− LATE_DEDUCT_DAYS<br data-start="5926" data-end="5929">
-− ABSENT_DEDUCT_DAYS</li></ul>
+---
 
+#### 10.2.4.1 Leave Entitlement Calculation (Entitle Calc Method)
+
+#### 10.2.4.1.1 Overview
+
+The Leave Entitlement Engine in the system is controlled by two key parameters:
+
+- ENTITLE_CALC_METHOD → Defines when entitlement is applied  
+- LEAVE_ENTITLE_CALC_METHOD_RULE → Defines how entitlement is calculated  
+
+Together, they form a complete entitlement policy model.
+
+---
+
+#### 10.2.4.1.2 Entitlement Calculation Method (ENTITLE_CALC_METHOD)
+
+- IMMEDIATE (10)  
+- PRO_RATA_MONTHLY (20)  
+- SWITCH_AFTER_EVENT (30)  
+- YEAR_END (40)  
+
+---
+
+#### 10.2.4.1.3 Entitlement Journey Table
+
+| Method | Rule | Start of Year | During Year | Event Impact | Year-End | Next Year | Final Behavior |
+|--------|------|--------------|-------------|--------------|----------|-----------|----------------|
+| IMMEDIATE (10) | FULL (10) | Full entitlement granted | No change | N/A | No special handling | Carry forward | Stable full entitlement |
+| PRO_RATA (20) | MONTH (20) | Partial | Accumulates monthly | N/A | Final prorated value | Carry forward | Gradual accrual |
+| PRO_RATA (20) | WORKING DAYS (30) | Partial | Dynamic accrual | N/A | Based on worked days | Carry forward | Attendance-based accrual |
+| SWITCH (30) | MONTH → FULL | Partial | Accumulates | Switch applies | Stabilized | Carry forward | Accrual → Full |
+| YEAR_END (40) | FORCE (50) | Zero | Zero | N/A | Calculated | Applied next year | Deferred entitlement |
+
+---
+
+#### 10.2.4.1.4 Calculation Flow
+
+IF METHOD = IMMEDIATE → ENTITLED = FULL  
+
+IF METHOD = PRO_RATA → APPLY RULE  
+
+IF METHOD = SWITCH → BEFORE: PRO_RATA, AFTER: FULL  
+
+IF METHOD = YEAR_END → ENTITLED = 0, USE PREVIOUS YEAR VALUE  
+
+---
+
+#### 10.2.4.1.5 Key Fields
+
+| Field | Description |
+|------|------------|
+| OPENING | Brought forward leave |
+| ENTITLED | Current entitlement |
+| DAYS_ENTITLED_AT_PREV_YEAR_END | Year-end entitlement |
+| BALANCE_DAYS | Final leave balance |
+
+---
+
+#### 10.2.4.2 Leave Balance Calculation
+
+#### 10.2.4.2.1 Overview
+
+Leave balance is dynamically calculated based on entitlement, usage, and adjustments.
+
+---
+
+#### 10.2.4.2.2 Balance Formula
+
+BALANCE_DAYS =  
+OPENING  
++ ENTITLED  
++ DAYS_ENTITLED_AT_PREV_YEAR_END  
++ ADJUSTMENT  
+− LEAVE_APPROVED  
+− INPROCESS_DAYS  
+− DAYS_ENCASHED  
+− LATE_DEDUCT_DAYS  
+− ABSENT_DEDUCT_DAYS  
+
+---
+
+#### 10.2.4.2.3 Components
+
+| Component | Description |
+|----------|------------|
+| OPENING | Brought forward from previous year |
+| ENTITLED | Current year entitlement |
+| ADJUSTMENT | Manual/system adjustments |
+| LEAVE_APPROVED | Approved leave days |
+| INPROCESS_DAYS | Pending leave |
+| DAYS_ENCASHED | Encashed leave |
+| DEDUCTIONS | Late / absent deductions |
+
+---
+
+#### 10.2.4.3 Leave Application Rules
+
+#### 10.2.4.3.1 Overview
+
+Defines how employees apply, modify, and process leave requests.
+
+---
+
+#### 10.2.4.3.2 Lifecycle
+
+| Stage | Action |
+|------|--------|
+| Draft | Application created |
+| Submitted | Sent for approval |
+| Approved | Leave deducted |
+| Rejected | No impact |
+| Cancelled | Balance restored |
+| Reversed | Adjustment applied |
+
+---
+
+#### 10.2.4.3.3 Key Rules
+
+- Cannot exceed available balance  
+- Cannot apply for restricted leave types  
+- Date overlap validation required  
+- Payroll lock may restrict modification  
+
+---
+
+#### 10.2.4.4 Leave Encashment Rules
+
+#### 10.2.4.4.1 Overview
+
+Defines how unused leave can be converted into monetary value.
+
+---
+
+#### 10.2.4.4.2 Eligibility
+
+- Based on leave type  
+- Employee category/group  
+- Minimum days requirement  
+- Maximum encashment limit  
+
+---
+
+#### 10.2.4.4.3 Calculation
+
+ENCASHABLE_DAYS = MIN(AVAILABLE_BALANCE, MAX_LIMIT)  
+
+---
+
+#### 10.2.4.4.4 Key Rules
+
+- Only eligible leave types allowed  
+- Cannot exceed configured maximum  
+- Must meet minimum criteria  
+- Processed during payroll or manually  
+
+---
+
+#### 10.2.4.5 Leave Adjustment Rules
+
+#### 10.2.4.5.1 Overview
+
+Used to manually or automatically adjust leave balances.
+
+---
+
+#### 10.2.4.5.2 Adjustment Types
+
+| Type | Description |
+|------|------------|
+| Addition | Extra leave granted |
+| Deduction | Leave reduced |
+| Correction | Fix incorrect balance |
+
+---
+
+#### 10.2.4.5.3 Sources
+
+- Manual HR adjustment  
+- System corrections  
+- Data migration  
+- Reversal of transactions  
+
+---
+
+#### 10.2.4.5.4 Key Rules
+
+- Must be auditable  
+- Must not create negative balance (unless allowed)  
+- Should reflect immediately in balance  
+
+---
+
+#### Notes
+
+- All modules are interdependent  
+- Entitlement feeds balance  
+- Balance controls application  
+- Encashment and adjustments modify balance  
 
 
 
