@@ -203,7 +203,8 @@ As you may have noticed in the screenshot above, one leave profile generally hol
 
 To Create or modify the details configuration of a leave type, click on the create or edit button that will bring the following screen to maintain the leave type within the leave profile.
 
-<img width="1203" alt="image" src="https://github.com/user-attachments/assets/085f4846-4bb2-4e42-aecd-6c005cfeec05">
+<img width="804" alt="image" src="https://github.com/user-attachments/assets/f26d3784-db60-47fe-ae4f-301ca5de8ba8" />
+
 
 
 Select the leave type and the characteristics of the leave type you want to configure with.
@@ -241,6 +242,191 @@ Here, let's discuss what those fields mean.
 | 27  | **Compen leave exp duration**      | Use this field to define the maximum number of calendar days for expiry of the weekend/holiday worked to claim the compensatory leave.                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | 28  | **Update leave bal ch holiday cal**      | When checked, if an employee transfers from 5 days a week to 6 days a week (or vice versa), the system will recalculate the leave due days for the respective employee.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | 29  | **Workflow**      | Select the respective leave type's workflow here when you want the specific leave type will have the spepcific workflow. If you do not select the workflow in this field, the system will use the workflow of the respective category automatically which will be common across all leave types.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+
+
+#### 10.2.4.1 Leave Entitlement Calculation (Entitle Calc method)
+#### 1 Overview
+
+The Leave Entitlement Engine in the system is controlled by two key parameters:
+
+ENTITLE_CALC_METHOD → Defines when entitlement is applied
+LEAVE_ENTITLE_CALC_METHOD_RULE → Defines how entitlement is calculated
+
+Together, they form a complete entitlement policy model.
+
+#### 2. Entitlement Calculation Method (ENTITLE_CALC_METHOD)
+Enum Definition
+Enum: EntitleCalcMethod
+----------------------------------------
+IMMEDIATE                (10)
+PRO_RATA_MONTHLY         (20)
+SWITCH_AFTER_EVENT       (30)
+YEAR_END                 (40)
+
+2.1 IMMEDIATE (10)
+Description:
+
+Full entitlement granted at the start of the leave year
+
+Behavior:
+
+No dependency on service length
+No accrual logic
+
+Result:
+ENTITLED = FULL
+
+2.2 PRO_RATA (20)
+
+Description:
+
+Leave is earned gradually over time
+
+Behavior:
+
+Based on:
+Months OR
+Working days
+
+Result:
+ENTITLED = ACCUMULATED
+
+2.3 SWITCH_AFTER_EVENT (30)
+
+Description:
+
+Entitlement method changes after a defined event
+
+📌 Switch Timing Enum
+Enum: EntitleCalcMethodSwitchTime
+----------------------------------------
+AFTER_JOB_CONFIRMATION   (10)
+AFTER_COMPLETING_ONE_YEAR (20)
+
+Behavior:
+<html><head></head><body>
+Stage | Method
+-- | --
+Before event | Pro-rata
+After event | Full entitlement
+
+</body></html>
+
+🔸 2.4 YEAR_END (40)
+
+Description:
+
+Entitlement is not granted during current year
+Calculated at previous year-end
+
+Behavior:
+ENTITLED = 0
+
+Stored in: DAYS_ENTITLED_AT_YEAR_END
+
+
+3. Entitlement Calculation Rule (LEAVE_ENTITLE_CALC_METHOD_RULE)
+📌 Enum Definition
+Enum: LeaveEntitleCalcMethodRule
+---------------------------------------------------------
+FULL_ENTITLEMENT                        (10)
+PRORATA_BY_MONTH_JOINING                (20)
+PRORATA_BY_WORKING_DAYS                (30)
+FORCE_PREVIOUS_YEAR_END_CALCULATION     (50)
+
+
+3.1 FULL_ENTITLEMENT (10)
+ENTITLED = CONFIGURED LEAVE DAYS
+
+🔸 3.2 PRORATA_BY_MONTH (20)
+ENTITLED = (Remaining Months / 12) × Annual Leave
+
+🔸 3.3 PRORATA_BY_WORKING_DAYS (30)
+ENTITLED = (Worked Days / Total Days) × Annual Leave
+
+🔸 3.4 FORCE_PREVIOUS_YEAR_END (50)
+ENTITLED = 0 (Current Year)
+Use previous year calculated entitlement
+
+
+<h2 data-section-id="t3s43p" data-start="2754" data-end="2789">🔹 4. Method + Rule Relationship</h2>
+
+<html><head></head><body>
+Method | Allowed Rules
+-- | --
+IMMEDIATE (10) | FULL (10)
+PRO_RATA (20) | MONTH (20), WORKING DAYS (30)
+SWITCH (30) | Before: (20/30), After: (10)
+YEAR_END (40) | FORCE (50)
+
+</body></html>
+
+
+5. Decision Matrix
+
+<html><head></head><body>
+Method ↓ / Rule → | FULL (10) | MONTH (20) | WORKING DAYS (30) | YEAR-END (50)
+-- | -- | -- | -- | --
+IMMEDIATE (10) | ✅ | ❌ | ❌ | ❌
+PRO_RATA (20) | ❌ | ✅ | ✅ | ❌
+SWITCH (30) | ✅ (after) | ✅ (before) | ⚠️ | ❌
+YEAR_END (40) | ❌ | ❌ | ❌ | ✅
+
+</body></html>
+
+
+🔹 6. Calculation Flow
+
+IF METHOD = 10 (IMMEDIATE)
+    → ENTITLED = FULL
+
+ELSE IF METHOD = 20 (PRO_RATA)
+    → APPLY RULE:
+        20 → MONTH PRORATA
+        30 → WORKING DAYS
+
+ELSE IF METHOD = 30 (SWITCH)
+    → CHECK EVENT:
+        BEFORE → PRORATA
+        AFTER  → FULL
+
+ELSE IF METHOD = 40 (YEAR_END)
+    → ENTITLED = 0
+    → USE PREVIOUS YEAR ENTITLEMENT
+
+
+🔹 7. Key Fields Impacted
+
+<html><head></head><body>
+Field | Description
+-- | --
+OPENING | Brought forward leave
+ENTITLED | Current entitlement
+DAYS_ENTITLED_AT_PREV_YEAR_END | Year-end entitlement
+DAILY_DAYS_EARNED | Accrual tracking
+BALANCE_DAYS | Final leave balance
+
+</body></html>
+
+🔹 8. Scenario Mapping
+
+<html><head></head><body>
+Scenario | Method | Rule | Result
+-- | -- | -- | --
+Permanent employee | IMMEDIATE | FULL | Full leave
+Mid-year joiner | PRO_RATA | MONTH | Partial leave
+Attendance-based | PRO_RATA | WORKING DAYS | Accurate accrual
+Probation → confirmed | SWITCH | MONTH → FULL | Gradual → Full
+Earned leave system | YEAR_END | FORCE | Next-year entitlement
+
+</body></html>
+
+
+
+
+
+
+
 
 ### 10.2.5 Auto-reschedule loan
 
