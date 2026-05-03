@@ -2,31 +2,32 @@
 
 ## **10.2.1 Attendance Module Flow**
 
+## **10.2.1 Attendance Module Flow**
 
 | **Stage** | **Process** | **Description** | **Key Rules** |
 |----------|------------|-----------------|--------------|
 | Master Setup | Holiday Configuration | Define holiday, assign to holiday calendar, and build holiday calendar detail | Holiday calendar must exist before attendance processing; weekend and half-day must be defined |
-| Master Setup | Workshift Setup | Configure shift start/end, break time, grace time, late/early rules, OT rounding | Break time affects OT; grace affects late calculation |
-| Master Setup | Attendance Tracking Setup | Define tracking type: Not Monitored / Standard Monitored / Exception Only | Exception-only = Present by default unless exception entered |
+|  | Workshift Setup | Configure shift start/end, break time, grace time, late/early rules, OT rounding | Break time affects OT; grace affects late calculation |
+|  | Attendance Tracking Setup | Define tracking type: Not Monitored / Standard Monitored / Exception Only | Exception-only = Present by default unless exception entered |
 | Employee Setup | Employee Profile Configuration | Assign work shift, holiday calendar, schedule work calendar flag, tracking type, OT entitlement | Missing setup leads to incorrect attendance calculation |
 | Schedule Assignment | Employee Schedule Assignment | Maintain effective-dated schedule records | Same effective date = update; new date = new row; system uses latest valid record |
-| Schedule Assignment | Roster Decision | Determine whether employee is roster-based | Non-roster → auto-generate calendar; roster → manual maintenance |
+|  | Roster Decision | Determine whether employee is roster-based | Non-roster → auto-generate calendar; roster → manual maintenance |
 | Work Calendar | Work Calendar Generation | Generate daily work calendar based on shift, holiday, and assignment | Must exist before attendance processing; acts as base input |
 | Attendance Input | Machine Log | Capture biometric/device attendance logs | Raw input; may be overridden by corrections |
-| Attendance Input | Temporary Card | Manual temporary attendance capture | Used when device is unavailable |
-| Attendance Input | Attendance Missed Application | Employee submits missing attendance request | Overrides missing logs upon approval |
-| Attendance Input | Manual Attendance Entry | Direct manual entry by admin | Highest priority input |
-| Attendance Input | Exception-only Attendance | Attendance recorded only for exceptions | Default present if no exception |
-| Attendance Input | Outstation Duty | Employee working outside office | Treated as present |
-| Attendance Input | Work Away Office | Remote work entry | Treated as present |
-| Attendance Input | Leave / Suspension / Holiday Adjustment | Leave, suspension, special holiday, weekend swap | Overrides attendance status |
+|  | Temporary Card | Manual temporary attendance capture | Used when device is unavailable |
+|  | Attendance Missed Application | Employee submits missing attendance request | Overrides missing logs upon approval |
+|  | Manual Attendance Entry | Direct manual entry by admin | Highest priority input |
+|  | Exception-only Attendance | Attendance recorded only for exceptions | Default present if no exception |
+|  | Outstation Duty | Employee working outside office | Treated as present |
+|  | Work Away Office | Remote work entry | Treated as present |
+|  | Leave / Suspension / Holiday Adjustment | Leave, suspension, special holiday, weekend swap | Overrides attendance status |
 | Processing | Step 1: Data Integration | Combine attendance logs with work calendar | Missing logs may result in absent |
-| Processing | Step 2: Attendance Calculation | Calculate present, absent, late, early out, leave, holiday, weekend, OT | Based on shift, rules, tracking type, and calendar |
+|  | Step 2: Attendance Calculation | Calculate present, absent, late, early out, leave, holiday, weekend, OT | Based on shift, rules, tracking type, and calendar |
 | Output | Attendance Summary View | Final daily attendance status | Used for reporting and review |
-| Output | Late Notification | Generate late alerts | Based on late rules |
-| Output | Overtime Calculation | Compute overtime hours | Based on OT rules and eligibility |
-| Output | Late / Absent Penalty | Apply penalty rules | Driven by company policy |
-| Output | Payroll Attendance Input | Feed attendance data into payroll | Critical for salary calculation |
+|  | Late Notification | Generate late alerts | Based on late rules |
+|  | Overtime Calculation | Compute overtime hours | Based on OT rules and eligibility |
+|  | Late / Absent Penalty | Apply penalty rules | Driven by company policy |
+|  | Payroll Attendance Input | Feed attendance data into payroll | Critical for salary calculation |
 | Control | Payroll Protection | Lock attendance after payroll stage | Prevents modification after payroll processing |
 
 
